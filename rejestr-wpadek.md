@@ -51,13 +51,16 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-15 — sesja `3ee5e938-c539-47a6-b409-8b05950538b5` (baza SQL — zaległe pytania i działania)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — zarządzanie, pytania i meldunki do użytkownika, zlecenia dla pomocników, publikacja rejestru. Wpisy 1, 6, 7 i meldunki z wpisu 5 dotyczą jej; zlecenie dwóch testów naraz z wpisu 3 też.
+- Sesja prowadząca: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — zarządzanie, pytania i meldunki do użytkownika, zlecenia dla pomocników, publikacja rejestru. Wpisy 1, 6, 7, 8 i meldunki z wpisu 5 dotyczą jej; zlecenie dwóch testów naraz z wpisu 3 też.
 - Pomocnik Claude Opus, effort high — „Prawo: import ustawy o VAT”: polecenie importu, import na produkcji, plik naprawczy 105 (wpisy 2, 4 i pętla czekania z wpisu 5).
 - Pomocnik Claude Opus, effort high — „Panel: pogorszenia etapu 5”.
 - Pomocnik Claude Opus, effort high — „Potok: struktura.py tabele”, potem plik 106, alarmy w Grafanie i próby na kopii (za krótki limit czasu z wpisu 3).
 - Pomocnik Claude Opus, effort high — „Orzeczenia: źródła i rozmiar” (rozpoznanie w sieci).
 - Pomocnik Claude Opus, effort high — „Prawo: poprawki po recenzji 105”.
+- Pomocnik Claude Opus, effort high — „Bramka wgrywania: rozróżnianie alarmów” (skrypt wgrywający, skill, wgranie na produkcję).
 - Adapter z wpisu 2 powstał w sesji z 2026-12-11; modelu i effortu tamtej sesji nie odczytano.
+
+8\. **15:00** — odpowiedzi dwóch pomocników areny (14:52 i 14:53) leżały w skrzynce, a ja przez 7 minut meldowałem użytkownikowi „czekam na dwóch”. Ustawiłem czekanie na trzy pliki naraz, wbrew własnej procedurze (kończyć na pierwszej nowej wiadomości i czytać skrzynkę po każdym kroku), a trzecia odpowiedź przyszła inną drogą, więc licznik nigdy by nie doszedł do trzech. Skrzynkę przeczytałem dopiero, gdy użytkownik napisał, że widzi obie odpowiedzi. Skutek: wgranie na produkcję opóźnione o 7 minut bez powodu; użytkownik znów musiał mnie pilnować.
 
 7\. **13:28** — główny tytuł publicznego repozytorium i jego krótki opis dałem tylko po polsku; angielski tytuł stał dopiero niżej, w drugiej części opisu. Polecenie brzmiało: wersja polska i wierna kopia angielska. Skutek: czytelnik angielski widział na górze tylko polski tytuł; użytkownik musiał to wytknąć zrzutem ekranu.
 
