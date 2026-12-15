@@ -54,7 +54,7 @@ address. What goes out is read before it is pushed.
 ## 2026-12-15 — session `3ee5e938-c539-47a6-b409-8b05950538b5` (SQL database — outstanding questions and actions)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — management, questions and reports to the user, assignments for the helpers, publication of the log. Entries 1, 6–13 and the reports from entry 5 refer to it; so does the assignment of two tests at once from entry 3.
+- Lead session: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — management, questions and reports to the user, assignments for the helpers, publication of the log. Entries 1, 6–14 and the reports from entry 5 refer to it; so does the assignment of two tests at once from entry 3.
 - Helper Claude Opus, effort high — “Law: import of the VAT act”: the import command, the import on production, repair file 105 (entries 2, 4 and the waiting loop from entry 5).
 - Helper Claude Opus, effort high — “Panel: regressions of stage 5”.
 - Helper Claude Opus, effort high — “Pipeline: struktura.py tables”, then file 106, the Grafana alarms and the trials on the copy (the too-short time limit from entry 3).
@@ -68,6 +68,11 @@ address. What goes out is read before it is pushed.
 - Helper Claude Opus, effort high — “Stage 6: court rulings — layout and SAOS import”.
 - Helper Claude Opus, effort high — “Upload gate: telling alarms apart” (the upload script, the skill, the upload to production).
 - The adapter from entry 2 was built in the session of 2026-12-11; the model and effort of that session were not read.
+
+14\. **17:57** — I told the user that no helper was working, while the helper for the fixes of file 105 had had, since 13:43, two orphaned loops waiting for a file that never came into being; the user noticed it, not I.
+   - Model and effort: Claude Fable 5.2, effort medium (report); Claude Opus, effort high (loops).
+   - User's time: a few minutes; the loops ran for 4 hours 13 minutes.
+   - Tokens: not read (the loops themselves used no tokens).
 
 13\. **17:47** — I told the user that a third trial was running despite the limit of two; there were two trials, and I had counted three log files instead of reading them, and three times I moved the finishing time that I had stated as a fact.
    - Model and effort: Claude Fable 5.2, effort medium.
