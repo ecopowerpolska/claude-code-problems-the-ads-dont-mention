@@ -5,15 +5,43 @@
 File started on 2026-12-14 at the user's instruction. Every slip, error and action against an instruction goes here:
 date, time (local time of the Z440 machine), session and what was done wrong. It applies to all projects on the Z440.
 
-**How to add entries:** a new entry at the end of your session's section, right after the mistake, without waiting for “save”.
-Template: `N. **HH:MM** — what I did wrong; consequence for the user.` The time comes from a reading, not from memory.
-A new session gets its own heading `## YYYY-MM-DD — session <identifier> (<topic>)`,
-and below it a “Model and effort” line — the model and effort of the lead session and of the helpers, read from the session record.
-Entries are not removed and not softened.
-**Every entry says “the user”, never the name** (the user's instruction, 2026-12-15).
-**The log is public** (the user's instruction, 2026-12-15): https://github.com/ecopowerpolska/claude-code-problems-the-ads-dont-mention —
-after every entry a copy of this file goes there as `rejestr-wpadek.md` (the Polish original) together with a faithful translation
-of the entry in `mistake-log.en.md`; working copy of the repository: `~/.local/share/potwor/problemy-z-claude-o-ktorych-reklamy-nie-mowia/`.
+## How to keep the log — the complete set for every new session
+
+**1. What counts as a mistake:** an error in the work, an action against an instruction or without consent, untrue
+information, an instruction not carried out, the user's time wasted. Also a mistake of a helper (subagent) that the session was leading.
+
+**2. When:** right after the mistake, without waiting for “save” and without asking. Entries are not removed and not softened.
+
+**3. Where:** this file — `/home/ecopower/projekty/test-claude/potwor/docs/rejestr-wpadek-claude.md` — at the end of
+your session's section. A new session gets its own heading `## YYYY-MM-DD — session <session identifier> (<topic>)`.
+
+**4. Entry template:** `N. **HH:MM** — what I did wrong; consequence for the user.` The time comes from a reading (`date '+%H:%M'`),
+not from memory. Numbers and names come from readings. **One writes “the user”, never the name.**
+
+**5. Model and effort — who did what:** below the session heading there is a list: the lead session (model, effort,
+what it did, which entries refer to it) and every helper separately (model, effort, task name, which entries refer to it).
+The data is taken from the session record `~/.claude/projects/<project directory>/<session identifier>.jsonl`: the model and effort
+of the lead session from the `model` and `effort` fields of the responses, the helpers from the calls of the `Agent` tool (fields `subagent_type`,
+`model`, `description`). Every run is counted once — by the call identifier, not by the number of occurrences
+in the file. What was not read is stated plainly as “not read”. The list is extended when a new helper is added.
+
+**6. The log is public** (the user's instruction, 2026-12-15):
+https://github.com/ecopowerpolska/claude-code-problems-the-ads-dont-mention
+- `rejestr-wpadek.md` — a faithful copy of this file (the Polish original);
+- `mistake-log.en.md` — a faithful English translation: the same layout, numbering and number of entries, nothing omitted;
+- `README.md` — the title, description and links to both versions in BOTH languages (English first), with the statement
+  that the log is kept by a Claude Code user, not by Anthropic.
+Working copy of the repository: `~/.local/share/potwor/problemy-z-claude-o-ktorych-reklamy-nie-mowia/`
+(commit author: the account with GitHub's substitute address, without the name and private email address).
+
+**7. After EVERY entry, in the same turn:** (a) the entry in this file; (b) the same entry translated at the end of
+`mistake-log.en.md`; (c) a copy of this file to `rejestr-wpadek.md` in the working copy; (d) `git add` of the three files
+by name, commit, `git push`; (e) a check without logging in: the number of entries (`grep -c -E '^[0-9]+\. \*\*'`)
+in the Polish and English versions on GitHub equals the number in this file. A change to this header = the same change
+in the header of `mistake-log.en.md`.
+
+**8. What must not be published:** values of secrets, passwords, keys, customer data, the user's name and email
+address. What goes out is read before it is pushed.
 
 ---
 

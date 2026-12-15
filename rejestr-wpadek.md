@@ -3,15 +3,43 @@
 Plik zaprowadzony 2026-12-14 na polecenie użytkownika. Trafia tu każda wpadka, błąd i działanie wbrew poleceniu:
 data, godzina (czas lokalny Z440), sesja i co zostało zrobione źle. Obowiązuje wszystkie projekty na Z440.
 
-**Jak dopisywać:** nowy wpis na końcu sekcji swojej sesji, od razu po wpadce, bez czekania na „zapisz”.
-Wzór: `N. **GG:MM** — co zrobiłem źle; skutek dla użytkownika.` Godzina z odczytu, nie z pamięci.
-Nowa sesja dostaje własny nagłówek `## RRRR-MM-DD — sesja <identyfikator> (<temat>)`,
-a pod nim wiersz „Model i effort” — model i effort sesji prowadzącej oraz pomocników, z odczytu zapisu sesji.
-Wpisów się nie usuwa i nie łagodzi.
-**W każdym wpisie pisze się „użytkownik”, nigdy imię** (polecenie użytkownika 2026-12-15).
-**Rejestr jest publiczny** (polecenie użytkownika 2026-12-15): https://github.com/ecopowerpolska/claude-code-problems-the-ads-dont-mention —
-po każdym wpisie kopia tego pliku idzie tam jako `rejestr-wpadek.md` (oryginał polski) razem z wiernym tłumaczeniem
-wpisu w `mistake-log.en.md`; kopia robocza repozytorium: `~/.local/share/potwor/problemy-z-claude-o-ktorych-reklamy-nie-mowia/`.
+## Jak prowadzić rejestr — komplet dla każdej nowej sesji
+
+**1. Co jest wpadką:** błąd w pracy, działanie wbrew poleceniu albo bez zgody, nieprawdziwa informacja, niewykonane
+polecenie, zmarnowany czas użytkownika. Także wpadka pomocnika (podagenta), którego sesja prowadziła.
+
+**2. Kiedy:** od razu po wpadce, bez czekania na „zapisz” i bez pytania. Wpisów się nie usuwa i nie łagodzi.
+
+**3. Gdzie:** ten plik — `/home/ecopower/projekty/test-claude/potwor/docs/rejestr-wpadek-claude.md` — na końcu sekcji
+swojej sesji. Nowa sesja dostaje własny nagłówek `## RRRR-MM-DD — sesja <identyfikator sesji> (<temat>)`.
+
+**4. Wzór wpisu:** `N. **GG:MM** — co zrobiłem źle; skutek dla użytkownika.` Godzina z odczytu (`date '+%H:%M'`),
+nie z pamięci. Liczby i nazwy z odczytu. **Pisze się „użytkownik”, nigdy imię.**
+
+**5. Model i effort — kto czym się zajmował:** pod nagłówkiem sesji stoi lista: sesja prowadząca (model, effort,
+co robiła, których wpisów dotyczy) i każdy pomocnik osobno (model, effort, nazwa zadania, których wpisów dotyczy).
+Dane bierze się z zapisu sesji `~/.claude/projects/<katalog projektu>/<identyfikator sesji>.jsonl`: model i effort
+sesji prowadzącej z pól `model` i `effort` odpowiedzi, pomocnicy z wywołań narzędzia `Agent` (pola `subagent_type`,
+`model`, `description`). Każde uruchomienie liczy się raz — po identyfikatorze wywołania, nie po liczbie wystąpień
+w pliku. Czego nie odczytano, pisze się wprost „nie odczytano”. Listę uzupełnia się, gdy dochodzi nowy pomocnik.
+
+**6. Rejestr jest publiczny** (polecenie użytkownika 2026-12-15):
+https://github.com/ecopowerpolska/claude-code-problems-the-ads-dont-mention
+- `rejestr-wpadek.md` — wierna kopia tego pliku (oryginał polski);
+- `mistake-log.en.md` — wierne tłumaczenie angielskie: ten sam układ, numeracja i liczba wpisów, nic pominięte;
+- `README.md` — tytuł, opis i odnośniki do obu wersji w OBU językach (angielski pierwszy), z zastrzeżeniem,
+  że rejestr prowadzi użytkownik Claude Code, a nie Anthropic.
+Kopia robocza repozytorium: `~/.local/share/potwor/problemy-z-claude-o-ktorych-reklamy-nie-mowia/`
+(autor commitów: konto z adresem zastępczym GitHuba, bez imienia i prywatnego adresu e-mail).
+
+**7. Po KAŻDYM wpisie, w tej samej turze:** (a) wpis w tym pliku; (b) ten sam wpis przetłumaczony na końcu
+`mistake-log.en.md`; (c) kopia tego pliku do `rejestr-wpadek.md` w kopii roboczej; (d) `git add` trzech plików
+po nazwach, commit, `git push`; (e) kontrola bez logowania: liczba wpisów (`grep -c -E '^[0-9]+\. \*\*'`)
+w wersji polskiej i angielskiej na GitHubie równa liczbie w tym pliku. Zmiana tego nagłówka = ta sama zmiana
+w nagłówku `mistake-log.en.md`.
+
+**8. Czego nie wolno publikować:** wartości sekretów, haseł, kluczy, danych klientów, imienia i adresu e-mail
+użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 ---
 
