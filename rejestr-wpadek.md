@@ -16,10 +16,11 @@ NA GÓRZE listy wpisów (pod listą „Model i effort”), więc czytelnik widzi
 własny nagłówek `## RRRR-MM-DD — sesja <identyfikator sesji> (<temat>)`. Wyjątek: sesja z 2026-12-14 o Dellu ma wpisy
 pogrupowane tematycznie i tak zostaje.
 
-**4. Wzór wpisu:** `N\. **GG:MM** — co zrobiłem źle; skutek dla użytkownika.` — numer rośnie z czasem (najnowszy wpis ma
-najwyższy numer i stoi najwyżej), kropka po numerze z ukośnikiem `\.`, a między wpisami pusty wiersz: bez tego GitHub
-przenumerowałby listę malejącą po swojemu. Godzina z odczytu (`date '+%H:%M'`),
-nie z pamięci. Liczby i nazwy z odczytu. **Pisze się „użytkownik”, nigdy imię.**
+**4. Wzór wpisu — krótko, w punktach:** jedno zdanie o tym, co zostało zrobione źle, i trzy punkty pod nim:
+`N\. **GG:MM** — co zrobiłem źle (jedno zdanie).` / `- Model i effort: …` / `- Czas użytkownika: …` / `- Tokeny: …`
+Bez opisu przebiegu, bez tłumaczenia się, bez akapitów. Godzina z odczytu (`date '+%H:%M'`), liczby z odczytu; czego nie odczytano,
+pisze się „nie odczytano”. Numer rośnie z czasem (najnowszy wpis ma najwyższy numer i stoi najwyżej), kropka po numerze
+z ukośnikiem `\.`, między wpisami pusty wiersz. **Pisze się „użytkownik”, nigdy imię.**
 
 **5. Model i effort — kto czym się zajmował:** pod nagłówkiem sesji stoi lista: sesja prowadząca (model, effort,
 co robiła, których wpisów dotyczy) i każdy pomocnik osobno (model, effort, nazwa zadania, których wpisów dotyczy).
@@ -51,7 +52,7 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-15 — sesja `3ee5e938-c539-47a6-b409-8b05950538b5` (baza SQL — zaległe pytania i działania)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — zarządzanie, pytania i meldunki do użytkownika, zlecenia dla pomocników, publikacja rejestru. Wpisy 1, 6, 7, 8, 9, 10 i meldunki z wpisu 5 dotyczą jej; zlecenie dwóch testów naraz z wpisu 3 też.
+- Sesja prowadząca: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — zarządzanie, pytania i meldunki do użytkownika, zlecenia dla pomocników, publikacja rejestru. Wpisy 1, 6–11 i meldunki z wpisu 5 dotyczą jej; zlecenie dwóch testów naraz z wpisu 3 też.
 - Pomocnik Claude Opus, effort high — „Prawo: import ustawy o VAT”: polecenie importu, import na produkcji, plik naprawczy 105 (wpisy 2, 4 i pętla czekania z wpisu 5).
 - Pomocnik Claude Opus, effort high — „Panel: pogorszenia etapu 5”.
 - Pomocnik Claude Opus, effort high — „Potok: struktura.py tabele”, potem plik 106, alarmy w Grafanie i próby na kopii (za krótki limit czasu z wpisu 3).
@@ -66,25 +67,60 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik Claude Opus, effort high — „Bramka wgrywania: rozróżnianie alarmów” (skrypt wgrywający, skill, wgranie na produkcję).
 - Adapter z wpisu 2 powstał w sesji z 2026-12-11; modelu i effortu tamtej sesji nie odczytano.
 
-10\. **16:24** — pełny opis i koszt błędu z wpisu 9 (blokada tekstu po OCR), spisany na polecenie użytkownika. Przebieg: (1) rano użytkownik napisał „czekają na akceptację wszystkiego. Nie można odpowiedzieć bez OCR na cokolwiek, bo nie wiemy, co OCR nam da”; zdanie było niejednoznaczne, nie dopytałem i zapisałem je jako „wszystko po OCR czeka na akceptację”. (2) O 15:08, zlecając potok dokumentów, dopisałem od siebie sprawdzian, którego użytkownik nigdy nie powiedział — „treść po OCR nie jest w szukaniu przed akceptacją” — i podpisałem go w zleceniu jako „zasada użytkownika”. (3) Potok działał wtedy tak, jak użytkownik chce (tekst po OCR od razu w szukaniu); mój sprawdzian uznał to za wadę, pomocnik ją „naprawił”, czyli zepsuł poprawne zachowanie, a ja zameldowałem to jako sukces: „wykryte złamanie zasady użytkownika”. (4) Na tym zbudowałem plik SQL 107, listę z przyciskami w panelu i recenzję trzech pomocników areny, którym też podałem to jako zasadę użytkownika; gdy recenzent znalazł drogi obejścia blokady, zleciłem jej uszczelnianie. (5) Błąd wyszedł dopiero o 16:18, gdy użytkownik sam zapytał, skąd wziąłem tę zasadę; bez tego plik 107 poszedłby na produkcję. Koszt czasu: 70 minut od zlecenia do przestawienia kierunku; praca pomocników w złym kierunku 35 + 27 + ok. 10 minut; przeróbka pliku 107, potoku, testów i panelu dopiero przed nami (pierwsza budowa trwała ok. godziny). Koszt tokenów według liczników pomocników z powiadomień (nie wiem, czy to suma zużycia, czy rozmiar kontekstu na koniec): pomocnik potoku 389 tys. (część w złym kierunku, nie umiem rozdzielić), pomocnik pliku 107 i panelu 566 tys. (większość w złym kierunku), pomocnik uszczelniania — nieznane; własnej sesji i trzech recenzentów areny nie umiem policzyć, a ich limity to zasób użytkownika. Wcześniej podałem użytkownikowi „około półtorej godziny pracy dwóch pomocników” — niedokładnie: zmierzone jest 70 minut i trzech pomocników. To ten sam rodzaj błędu co we wpisie 1: własny wniosek podany jako decyzja użytkownika, tym razem przekazany dalej pomocnikom i recenzentom, więc nikt nie miał jak go podważyć.
+11\. **16:32** — Wpis 10 napisałem ścianą tekstu na pół strony, choć rejestr ma się dać przeczytać.
+   - Model i effort: Claude Fable 5.2, effort medium.
+   - Czas użytkownika: kilka minut na wytknięcie.
+   - Tokeny: nie odczytano.
 
-9\. **16:18** — zdanie użytkownika z rana („czekają na akceptację wszystkiego”) przerobiłem na własną zasadę „nic po OCR nie jest dostępne przed akceptacją” i kazałem ją zbudować: poczekalnię blokującą szukanie, plik SQL 107, listę z przyciskami w panelu, a po recenzji jeszcze jej uszczelnianie. Użytkownik tego nie powiedział: chce móc sprawdzić wynik OCR na kilku dokumentach i resztę puszczać dalej bez sprawdzania; treść ma być dostępna od razu. Nie dopytałem, choć zdanie było niejednoznaczne, a własny wniosek podałem dalej pomocnikom i recenzentom jako „zasadę użytkownika”. Skutek: około półtorej godziny pracy dwóch pomocników w złym kierunku i przeróbka pliku 107, potoku, testów i panelu.
+10\. **16:24** — Koszt błędu z wpisu 9 podałem niedokładnie: „półtorej godziny, dwóch pomocników” zamiast zmierzonych 70 minut i trzech pomocników.
+   - Model i effort: Claude Fable 5.2, effort medium.
+   - Czas użytkownika: —.
+   - Tokeny: nie odczytano.
 
-8\. **15:00** — odpowiedzi dwóch pomocników areny (14:52 i 14:53) leżały w skrzynce, a ja przez 7 minut meldowałem użytkownikowi „czekam na dwóch”. Ustawiłem czekanie na trzy pliki naraz, wbrew własnej procedurze (kończyć na pierwszej nowej wiadomości i czytać skrzynkę po każdym kroku), a trzecia odpowiedź przyszła inną drogą, więc licznik nigdy by nie doszedł do trzech. Skrzynkę przeczytałem dopiero, gdy użytkownik napisał, że widzi obie odpowiedzi. Skutek: wgranie na produkcję opóźnione o 7 minut bez powodu; użytkownik znów musiał mnie pilnować.
+9\. **16:18** — Własny wniosek „nic po OCR nie jest dostępne przed akceptacją” podałem jako zasadę użytkownika i kazałem zbudować blokadę, plik SQL 107 i listę w panelu, psując działające zachowanie.
+   - Model i effort: Claude Fable 5.2, effort medium (decyzja); 3 × Claude Opus, effort high (wykonanie).
+   - Czas użytkownika: 70 minut w złym kierunku + przeróbka.
+   - Tokeny: liczniki pomocników: 389 tys. + 566 tys. + trzeci nieznany; sesja prowadząca: nie odczytano.
 
-7\. **13:28** — główny tytuł publicznego repozytorium i jego krótki opis dałem tylko po polsku; angielski tytuł stał dopiero niżej, w drugiej części opisu. Polecenie brzmiało: wersja polska i wierna kopia angielska. Skutek: czytelnik angielski widział na górze tylko polski tytuł; użytkownik musiał to wytknąć zrzutem ekranu.
+8\. **15:00** — Przez 7 minut meldowałem „czekam na dwóch recenzentów”, choć ich odpowiedzi leżały w skrzynce.
+   - Model i effort: Claude Fable 5.2, effort medium.
+   - Czas użytkownika: 7 minut.
+   - Tokeny: nie odczytano.
 
-6\. **13:23** — w publicznym rejestrze podałem model i effort jednym zdaniem na sesję, bez wskazania, który model czym się zajmował, a dla sesji z 2026-12-14 (Dell) podałem błędne liczby pomocników („4 uruchomienia Opus, 2 Sonnet”) — policzyłem każde uruchomienie dwa razy; naprawdę były 2 Opus i 1 Sonnet. W głównym opisie repozytorium odnośniki do obu wersji stały tylko raz, bez powtórzenia w części angielskiej. Skutek: nieprawdziwa informacja opublikowana publicznie przez ok. półtorej godziny; użytkownik musiał to wytknąć.
+7\. **13:28** — Tytuł i opis publicznego repozytorium dałem tylko po polsku, mimo polecenia o wersji polskiej i angielskiej.
+   - Model i effort: Claude Fable 5.2, effort medium.
+   - Czas użytkownika: kilka minut na wytknięcie.
+   - Tokeny: nie odczytano.
 
-5\. **11:36** — od 11:14 do 11:36 pomocnik od pliku 105 czekał w pętli na wynik testu przerwanego o 11:13; na Z440 nie biegło nic. Przez 22 minuty meldowałem użytkownikowi „pomocnik pracuje, czekam na wynik”, nie sprawdzając, czy cokolwiek faktycznie się liczy; stan odczytałem dopiero po jego pytaniu. Skutek: użytkownik czekał 22 minuty na nic.
+6\. **13:23** — W publicznym rejestrze podałem błędne liczby pomocników i nie napisałem, który model czym się zajmował.
+   - Model i effort: Claude Fable 5.2, effort medium.
+   - Czas użytkownika: nieprawda opublikowana ok. 1,5 godziny.
+   - Tokeny: nie odczytano.
 
-4\. **11:24** — ustawa o VAT, jedna prosta pozycja, zajmuje sesję od 09:38 i o tej godzinie nadal nie jest domknięta: jest na produkcji, ale nie ma jej w szukaniu, wersją aktualną jest stan z 2028 r., a plik naprawczy 105 wciąż nie ma wyniku testów. Użytkownik: z ustawą o VAT nie jestem w stanie sobie poradzić. Skutek: ponad półtorej godziny pracy bez gotowej, działającej rzeczy.
+5\. **11:36** — Przez 22 minuty meldowałem „pomocnik pracuje”, a jego test był od dawna przerwany.
+   - Model i effort: Claude Fable 5.2, effort medium (meldunki); Claude Opus, effort high (pętla czekania).
+   - Czas użytkownika: 22 minuty.
+   - Tokeny: nie odczytano.
 
-3\. **11:14** — pomocnik od pliku 106 uruchomił pełny szybki test z własnym limitem czasu 900 s; limit zabił polecenie rozdzielające o 11:03, a test przerwano o 11:13 bez werdyktu. Dwa pełne przebiegi testów (pliki 105 i 106) zleciłem dwóm pomocnikom na tej samej maszynie w tym samym czasie, bez uzgodnienia kolejności. Skutek: pełny zestaw testów z plikiem 106 nie ma wyniku, ok. 25 minut pracy maszyny na nic.
+4\. **11:24** — Ustawa o VAT po 1 godzinie 46 minutach pracy nadal nie dawała się znaleźć w bazie.
+   - Model i effort: Claude Fable 5.2, effort medium; Claude Opus, effort high.
+   - Czas użytkownika: 1 godzina 46 minut.
+   - Tokeny: nie odczytano.
 
-2\. **10:43** — import ustawy o VAT, zapowiadany 2026-12-11 jako gotowy do uruchomienia („adapter gotowy, import ok. 9 min”), zajął dziś ponad godzinę i nadal jest niedokończony: adapter nie miał polecenia uruchamiającego, nie zapisywał sekcji do szukania (ustawy nie ma w `api.szukaj`), jako wersję aktualną ustawił stan z 2028-11-01 i założył 24 065 powtórzonych brzmień. Gotowość z 2026-12-11 opierała się na jednym sprawdzeniu (`api.przepis`). Skutek: stracony czas użytkownika, alarm krytyczny na produkcji, konieczny plik naprawczy 105.
+3\. **11:14** — Zleciłem dwa pełne testy naraz na jednej maszynie; jeden przerwał za krótki limit czasu pomocnika.
+   - Model i effort: Claude Fable 5.2, effort medium (zlecenie); Claude Opus, effort high (limit czasu).
+   - Czas użytkownika: ok. 25 minut.
+   - Tokeny: nie odczytano.
 
-1\. **09:41** — wypisałem użytkownikowi 25 „zaległych pytań” prosto z listy w `ZADANIA.md`, bez sprawdzenia, które są już rozstrzygnięte. Zapytałem o rzeczy powiedziane wielokrotnie: że księgowość ma być pełnym, samodzielnym programem (i że gotowe repozytoria z GitHuba są już znalezione i przyjęte), o źródło brzmienia aktów (ISAP), o nazwę skróconą aktu, o kolejność odbioru, o okresy retencji plików prawa i giełdy, o nazwy katalogów, o skany, które użytkownik dawał wielokrotnie, i o 20 zapytań, choć sprawdzianem jest jego praca na mailach. Pytanie 7 podałem szyfrem (p05, p11, p25) bez wyjaśnienia, że to numery pytań kontrolnych. Skutek: użytkownik musiał odpowiadać na pytania już zamknięte i tłumaczyć rzeczy oczywiste; zmarnowany czas.
+2\. **10:43** — Import ustawy o VAT zgłosiłem 11 grudnia jako gotowy po jednym sprawdzeniu; na produkcji wyszedł brak w szukaniu, zła wersja aktualna i 24 065 powtórzonych brzmień.
+   - Model i effort: sesja z 11 grudnia: nie odczytano; naprawa: Claude Fable 5.2, effort medium + Claude Opus, effort high.
+   - Czas użytkownika: ok. 4,5 godziny naprawy (10:25–15:08).
+   - Tokeny: liczniki pomocników naprawy: 388 tys. + 357 tys.; sesja prowadząca: nie odczytano.
+
+1\. **09:41** — Zadałem użytkownikowi 25 pytań o rzeczy, które dawno rozstrzygnął.
+   - Model i effort: Claude Fable 5.2, effort medium.
+   - Czas użytkownika: ok. 15 minut na odpowiadanie.
+   - Tokeny: nie odczytano.
 
 ---
 
