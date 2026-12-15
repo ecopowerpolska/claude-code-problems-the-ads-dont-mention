@@ -11,7 +11,7 @@ A new session gets its own heading `## YYYY-MM-DD — session <identifier> (<top
 and below it a “Model and effort” line — the model and effort of the lead session and of the helpers, read from the session record.
 Entries are not removed and not softened.
 **Every entry says “the user”, never the name** (the user's instruction, 2026-12-15).
-**The log is public** (the user's instruction, 2026-12-15): https://github.com/ecopowerpolska/problemy-z-claude-o-ktorych-reklamy-nie-mowia —
+**The log is public** (the user's instruction, 2026-12-15): https://github.com/ecopowerpolska/claude-code-problems-the-ads-dont-mention —
 after every entry a copy of this file goes there as `rejestr-wpadek.md` (the Polish original) together with a faithful translation
 of the entry in `mistake-log.en.md`; working copy of the repository: `~/.local/share/potwor/problemy-z-claude-o-ktorych-reklamy-nie-mowia/`.
 

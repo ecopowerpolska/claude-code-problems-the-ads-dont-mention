@@ -1,4 +1,7 @@
-# Problemy z Claude, o których reklamy nie mówią · Problems with Claude that the ads don't mention
+# Problems with Claude that the ads don't mention · Problemy z Claude, o których reklamy nie mówią
+
+A public log of real mistakes made by Claude (Anthropic) in Claude Code — errors, actions against instructions, untrue statements, wasted time — with the model and effort used for each task.
+Publiczny rejestr prawdziwych wpadek Claude (Anthropic) w Claude Code — błędy, działania wbrew poleceniom, nieprawdziwe informacje, zmarnowany czas — z modelem i effortem użytym do każdego zadania.
 
 **Polski (oryginał):** [rejestr-wpadek.md](rejestr-wpadek.md) · **English (faithful translation):** [mistake-log.en.md](mistake-log.en.md)
 
