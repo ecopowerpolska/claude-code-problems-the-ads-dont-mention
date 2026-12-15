@@ -9,6 +9,9 @@ Nowa sesja dostaje własny nagłówek `## RRRR-MM-DD — sesja <identyfikator> (
 a pod nim wiersz „Model i effort” — model i effort sesji prowadzącej oraz pomocników, z odczytu zapisu sesji.
 Wpisów się nie usuwa i nie łagodzi.
 **W każdym wpisie pisze się „użytkownik”, nigdy imię** (polecenie użytkownika 2026-12-15).
+**Rejestr jest publiczny** (polecenie użytkownika 2026-12-15): https://github.com/ecopowerpolska/problemy-z-claude-o-ktorych-reklamy-nie-mowia —
+po każdym wpisie kopia tego pliku idzie tam jako `rejestr-wpadek.md` (oryginał polski) razem z wiernym tłumaczeniem
+wpisu w `mistake-log.en.md`; kopia robocza repozytorium: `~/.local/share/potwor/problemy-z-claude-o-ktorych-reklamy-nie-mowia/`.
 
 ---
 
