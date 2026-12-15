@@ -58,7 +58,12 @@ address. What goes out is read before it is pushed.
 - Helper Claude Opus, effort high — “File 109 — stock exchange tables” (files 109 and the fix of 107).
 - Helper Claude Opus, effort high — “File 110 — accounting tables”.
 - Helper Claude Opus, effort high — “Integrator 107–111, trial and upload” (file 111, trial, upload).
-- Helper Claude Opus, effort high — “Arena waiting and mistake log” (this entry and the fix of the waiting).
+- Helper Claude Opus, effort high — “Arena waiting and mistake log” (entry 1, the fix of the waiting; entry 2 refers to it).
+
+2\. **21:21** — I committed the log entry with a plain `git commit` without a path, so commit `4799aa33` also took two test files for court rulings 109, moved to drafts by another helper, which were sitting in the index; pushed, not reverted.
+   - Model and effort: Claude Opus, effort high (helper).
+   - User's time: not read.
+   - Tokens: not read.
 
 1\. **21:17** — I wrote that I was waiting for the local Codex's review, although its reply had been lying in the inbox since 21:16:49 — before starting the wait I did not read the inbox, and the wait command counts only messages newer than its own start.
    - Model and effort: Claude Opus 5.5, effort xhigh.

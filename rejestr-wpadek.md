@@ -56,7 +56,12 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik Claude Opus, effort high — „Plik 109 — tabele giełdy” (pliki 109 i poprawka 107).
 - Pomocnik Claude Opus, effort high — „Plik 110 — tabele księgowości”.
 - Pomocnik Claude Opus, effort high — „Integrator 107–111, próba i wgranie” (plik 111, próba, wgranie).
-- Pomocnik Claude Opus, effort high — „Czekanie areny i rejestr wpadek” (ten wpis i naprawa czekania).
+- Pomocnik Claude Opus, effort high — „Czekanie areny i rejestr wpadek” (wpis 1, naprawa czekania; wpis 2 dotyczy jego).
+
+2\. **21:21** — Zatwierdziłem wpis rejestru zwykłym `git commit` bez ścieżki, więc commit `4799aa33` zabrał też dwa pliki testów orzeczeń 109 przeniesione do szkiców przez innego pomocnika, które stały w indeksie; wypchnięte, niecofnięte.
+   - Model i effort: Claude Opus, effort high (pomocnik).
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 1\. **21:17** — Napisałem, że czekam na recenzję Codexa lokalnego, choć jego odpowiedź leżała w skrzynce od 21:16:49 — przed startem czekania nie przeczytałem skrzynki, a polecenie czekania liczy tylko wiadomości nowsze od swojego startu.
    - Model i effort: Claude Opus 5.5, effort xhigh.
