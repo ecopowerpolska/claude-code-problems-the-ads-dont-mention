@@ -1,8 +1,8 @@
-# Problemy z Claude, o których reklamy nie mówią
+# Problemy z Claude, o których reklamy nie mówią · Problems with Claude that the ads don't mention
 
 **Polski (oryginał):** [rejestr-wpadek.md](rejestr-wpadek.md) · **English (faithful translation):** [mistake-log.en.md](mistake-log.en.md)
 
-## Po polsku
+## Po polsku — Problemy z Claude, o których reklamy nie mówią
 
 Publiczny rejestr wpadek modelu Claude (Anthropic) przy codziennej pracy w Claude Code: błędy w pracy,
 działania wbrew poleceniu albo bez zgody, nieprawdziwe informacje, niewykonane polecenia i zmarnowany czas.
@@ -15,9 +15,7 @@ działania wbrew poleceniu albo bez zgody, nieprawdziwe informacje, niewykonane 
 
 Rejestr po polsku (oryginał): [rejestr-wpadek.md](rejestr-wpadek.md) · rejestr po angielsku (wierne tłumaczenie): [mistake-log.en.md](mistake-log.en.md)
 
-## In English
-
-# Problems with Claude that the ads don't mention
+## In English — Problems with Claude that the ads don't mention
 
 A public log of mistakes made by the Claude model (Anthropic) in everyday work in Claude Code: errors in the work,
 actions against an instruction or without consent, untrue information, instructions not carried out and wasted time.
