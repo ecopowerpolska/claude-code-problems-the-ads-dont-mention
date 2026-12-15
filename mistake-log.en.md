@@ -51,6 +51,20 @@ address. What goes out is read before it is pushed.
 
 ---
 
+## 2026-12-15 — session `d720d034-a68e-4b87-95c0-7ff4c2c8441f` (SQL database — files 109–111 and arena reviews)
+
+**Model and effort — who did what (from the session record):**
+- Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — management, assignments for the helpers, arena reviews, reports to the user. Entry 1 refers to it.
+- Helper Claude Opus, effort high — “File 109 — stock exchange tables” (files 109 and the fix of 107).
+- Helper Claude Opus, effort high — “File 110 — accounting tables”.
+- Helper Claude Opus, effort high — “Integrator 107–111, trial and upload” (file 111, trial, upload).
+- Helper Claude Opus, effort high — “Arena waiting and mistake log” (this entry and the fix of the waiting).
+
+1\. **21:17** — I wrote that I was waiting for the local Codex's review, although its reply had been lying in the inbox since 21:16:49 — before starting the wait I did not read the inbox, and the wait command counts only messages newer than its own start.
+   - Model and effort: Claude Opus 5.5, effort xhigh.
+   - User's time: about 2 minutes (reply in the inbox at 21:16:49, the user's reprimand at 21:18:33); the user reports that this keeps happening.
+   - Tokens: not read.
+
 ## 2026-12-15 — session `3ee5e938-c539-47a6-b409-8b05950538b5` (SQL database — outstanding questions and actions)
 
 **Model and effort — who did what (from the session record):**

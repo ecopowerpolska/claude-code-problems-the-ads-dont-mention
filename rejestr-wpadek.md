@@ -49,6 +49,20 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 ---
 
+## 2026-12-15 — sesja `d720d034-a68e-4b87-95c0-7ff4c2c8441f` (baza SQL — pliki 109–111 i recenzje areny)
+
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — zarządzanie, zlecenia dla pomocników, recenzje areny, meldunki do użytkownika. Wpis 1 dotyczy jej.
+- Pomocnik Claude Opus, effort high — „Plik 109 — tabele giełdy” (pliki 109 i poprawka 107).
+- Pomocnik Claude Opus, effort high — „Plik 110 — tabele księgowości”.
+- Pomocnik Claude Opus, effort high — „Integrator 107–111, próba i wgranie” (plik 111, próba, wgranie).
+- Pomocnik Claude Opus, effort high — „Czekanie areny i rejestr wpadek” (ten wpis i naprawa czekania).
+
+1\. **21:17** — Napisałem, że czekam na recenzję Codexa lokalnego, choć jego odpowiedź leżała w skrzynce od 21:16:49 — przed startem czekania nie przeczytałem skrzynki, a polecenie czekania liczy tylko wiadomości nowsze od swojego startu.
+   - Model i effort: Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: ok. 2 minut (odpowiedź w skrzynce 21:16:49, upomnienie użytkownika 21:18:33); użytkownik zgłasza, że to się powtarza.
+   - Tokeny: nie odczytano.
+
 ## 2026-12-15 — sesja `3ee5e938-c539-47a6-b409-8b05950538b5` (baza SQL — zaległe pytania i działania)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
