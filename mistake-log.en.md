@@ -19,7 +19,11 @@ of the entry in `mistake-log.en.md`; working copy of the repository: `~/.local/s
 
 ## 2026-12-14 — session `30ac339c-dd90-4f8c-895e-35b90336b640` (repair of a Dell Inspiron 7537 laptop)
 
-**Model and effort (from the session record):** lead session Claude Fable 5.2 (`claude-fable-5-2`), effort medium; helpers: 4 runs of Claude Opus with effort high, 2 runs of Claude Sonnet with effort medium.
+**Model and effort — who did what (from the session record):**
+- Lead session: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — it led the whole repair, made the decisions, assigned the work and wrote to the user. Entries in the first person (“I ordered”, “I wrote”, “I removed”) refer to it.
+- Helper Claude Opus, effort high — task “Router: is the Dell visible”.
+- Helper Claude Opus, effort high — task “Booting the Dell from the network (PXE)”.
+- Helper Claude Sonnet, effort medium — task “Web: freezing of the Inspiron 7537” (web reconnaissance).
 
 Working time: 10:35–19:21, almost nine hours to put Windows 11 on a laptop worth 200–300 PLN.
 Source of entries 1–26: a list of errors written in this session at 17:41. Entries 27–30: state at the end of the session.
@@ -70,7 +74,8 @@ Source of entries 1–26: a list of errors written in this session at 17:41. Ent
 
 ## 2026-12-14 — session `8d0bed8b-3f95-4884-a4ec-0c369a182fc5` (removal of the Dell repair files from the Z440)
 
-**Model and effort (from the session record):** Claude Fable 5.2 (`claude-fable-5-2`), effort medium; no helpers.
+**Model and effort — who did what (from the session record):**
+- One session, no helpers: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — all entries refer to it.
 
 Instruction from 21:32: “Remove all scripts, files and documents related to the repair of the Dell laptop from the Z440 computer.”
 
@@ -87,10 +92,18 @@ Instruction from 21:32: “Remove all scripts, files and documents related to th
 
 ## 2026-12-15 — session `3ee5e938-c539-47a6-b409-8b05950538b5` (SQL database — outstanding questions and actions)
 
-**Model and effort (from the session record):** lead session Claude Fable 5.2 (`claude-fable-5-2`), effort medium; helpers: 4 runs of Claude Opus with effort high (import of the act and file 105, panel, pipeline and alarms, reconnaissance of court rulings).
+**Model and effort — who did what (from the session record):**
+- Lead session: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — management, questions and reports to the user, assignments for the helpers, publication of the log. Entries 1, 6 and the reports from entry 5 refer to it; so does the assignment of two tests at once from entry 3.
+- Helper Claude Opus, effort high — “Law: import of the VAT act”: the import command, the import on production, repair file 105 (entries 2, 4 and the waiting loop from entry 5).
+- Helper Claude Opus, effort high — “Panel: regressions of stage 5”.
+- Helper Claude Opus, effort high — “Pipeline: struktura.py tables”, then file 106, the Grafana alarms and the trials on the copy (the too-short time limit from entry 3).
+- Helper Claude Opus, effort high — “Court rulings: sources and size” (web reconnaissance).
+- Helper Claude Opus, effort high — “Law: fixes after the review of 105”.
+- The adapter from entry 2 was built in the session of 2026-12-11; the model and effort of that session were not read.
 
 1. **09:41** — I listed 25 “outstanding questions” for the user straight from the list in `ZADANIA.md`, without checking which were already settled. I asked about things that had been said many times: that the accounting is to be a full, standalone program (and that ready-made GitHub repositories had already been found and accepted), about the source of the wording of legal acts (ISAP), about the short name of the act, about the order of acceptance, about retention periods for law and stock-exchange files, about directory names, about scans the user had given many times, and about 20 queries, although the test is his work on emails. I gave question 7 in code (p05, p11, p25) without explaining that these are numbers of control questions. Consequence: the user had to answer questions already closed and explain obvious things; wasted time.
 2. **10:43** — the import of the VAT act, announced on 2026-12-11 as ready to run (“adapter ready, import approx. 9 min”), took over an hour today and is still unfinished: the adapter had no command to run it, did not save sections for search (the act is not in `api.szukaj`), set the state of 2028-11-01 as the current version and created 24,065 duplicated wordings. The readiness of 2026-12-11 rested on a single check (`api.przepis`). Consequence: the user's time lost, a critical alarm on production, repair file 105 necessary.
 3. **11:14** — the helper for file 106 ran the full quick test with its own time limit of 900 s; the limit killed the dispatching command at 11:03, and the test was interrupted at 11:13 without a verdict. I had assigned two full test runs (files 105 and 106) to two helpers on the same machine at the same time, without agreeing the order. Consequence: the full test suite with file 106 has no result, approx. 25 minutes of machine work for nothing.
 4. **11:24** — the VAT act, one simple item, has occupied the session since 09:38 and at this hour is still not closed: it is on production, but it is not in search, the current version is the state of 2028, and repair file 105 still has no test result. The user: I am not able to cope with the VAT act. Consequence: over an hour and a half of work without a finished, working thing.
 5. **11:36** — from 11:14 to 11:36 the helper for file 105 waited in a loop for the result of the test interrupted at 11:13; nothing was running on the Z440. For 22 minutes I reported to the user “the helper is working, I am waiting for the result” without checking whether anything was actually being computed; I read the state only after his question. Consequence: the user waited 22 minutes for nothing.
+6. **13:23** — in the public log I gave the model and effort in one sentence per session, without stating which model did what, and for the session of 2026-12-14 (Dell) I gave wrong helper counts (“4 runs of Opus, 2 of Sonnet”) — I counted every run twice; in fact there were 2 Opus and 1 Sonnet. In the main description of the repository the links to both versions appeared only once, not repeated in the English part. Consequence: untrue information published publicly for approx. an hour and a half; the user had to point it out.

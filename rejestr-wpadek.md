@@ -17,7 +17,11 @@ wpisu w `mistake-log.en.md`; kopia robocza repozytorium: `~/.local/share/potwor/
 
 ## 2026-12-14 — sesja `30ac339c-dd90-4f8c-895e-35b90336b640` (naprawa laptopa Dell Inspiron 7537)
 
-**Model i effort (z zapisu sesji):** sesja prowadząca Claude Fable 5.2 (`claude-fable-5-2`), effort medium; pomocnicy: 4 uruchomienia Claude Opus z effortem high, 2 uruchomienia Claude Sonnet z effortem medium.
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — prowadziła całą naprawę, podejmowała decyzje, zlecała pracę i pisała do użytkownika. Wpisy w pierwszej osobie („zleciłem”, „napisałem”, „usunąłem”) dotyczą jej.
+- Pomocnik Claude Opus, effort high — zadanie „Router: czy Dell widoczny”.
+- Pomocnik Claude Opus, effort high — zadanie „Start Della z sieci (PXE)”.
+- Pomocnik Claude Sonnet, effort medium — zadanie „Sieć: zawieszanie Inspiron 7537” (rozpoznanie w sieci).
 
 Czas pracy: 10:35–19:21, prawie dziewięć godzin na postawienie Windows 11 na laptopie wartym 200–300 zł.
 Źródło wpisów 1–26: zestawienie błędów napisane w tej sesji o 17:41. Wpisy 27–30: stan na koniec sesji.
@@ -68,7 +72,8 @@ Czas pracy: 10:35–19:21, prawie dziewięć godzin na postawienie Windows 11 na
 
 ## 2026-12-14 — sesja `8d0bed8b-3f95-4884-a4ec-0c369a182fc5` (usunięcie plików naprawy Della z Z440)
 
-**Model i effort (z zapisu sesji):** Claude Fable 5.2 (`claude-fable-5-2`), effort medium; bez pomocników.
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Jedna sesja, bez pomocników: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — wszystkie wpisy dotyczą jej.
 
 Polecenie z 21:32: „Usuń wszystkie skrypty, pliki oraz dokumenty z komputera Z440 związane z naprawą laptopa Dell.”
 
@@ -85,10 +90,18 @@ Polecenie z 21:32: „Usuń wszystkie skrypty, pliki oraz dokumenty z komputera 
 
 ## 2026-12-15 — sesja `3ee5e938-c539-47a6-b409-8b05950538b5` (baza SQL — zaległe pytania i działania)
 
-**Model i effort (z zapisu sesji):** sesja prowadząca Claude Fable 5.2 (`claude-fable-5-2`), effort medium; pomocnicy: 4 uruchomienia Claude Opus z effortem high (import ustawy i plik 105, panel, potok i alarmy, rozpoznanie orzeczeń).
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — zarządzanie, pytania i meldunki do użytkownika, zlecenia dla pomocników, publikacja rejestru. Wpisy 1, 6 i meldunki z wpisu 5 dotyczą jej; zlecenie dwóch testów naraz z wpisu 3 też.
+- Pomocnik Claude Opus, effort high — „Prawo: import ustawy o VAT”: polecenie importu, import na produkcji, plik naprawczy 105 (wpisy 2, 4 i pętla czekania z wpisu 5).
+- Pomocnik Claude Opus, effort high — „Panel: pogorszenia etapu 5”.
+- Pomocnik Claude Opus, effort high — „Potok: struktura.py tabele”, potem plik 106, alarmy w Grafanie i próby na kopii (za krótki limit czasu z wpisu 3).
+- Pomocnik Claude Opus, effort high — „Orzeczenia: źródła i rozmiar” (rozpoznanie w sieci).
+- Pomocnik Claude Opus, effort high — „Prawo: poprawki po recenzji 105”.
+- Adapter z wpisu 2 powstał w sesji z 2026-12-11; modelu i effortu tamtej sesji nie odczytano.
 
 1. **09:41** — wypisałem użytkownikowi 25 „zaległych pytań” prosto z listy w `ZADANIA.md`, bez sprawdzenia, które są już rozstrzygnięte. Zapytałem o rzeczy powiedziane wielokrotnie: że księgowość ma być pełnym, samodzielnym programem (i że gotowe repozytoria z GitHuba są już znalezione i przyjęte), o źródło brzmienia aktów (ISAP), o nazwę skróconą aktu, o kolejność odbioru, o okresy retencji plików prawa i giełdy, o nazwy katalogów, o skany, które użytkownik dawał wielokrotnie, i o 20 zapytań, choć sprawdzianem jest jego praca na mailach. Pytanie 7 podałem szyfrem (p05, p11, p25) bez wyjaśnienia, że to numery pytań kontrolnych. Skutek: użytkownik musiał odpowiadać na pytania już zamknięte i tłumaczyć rzeczy oczywiste; zmarnowany czas.
 2. **10:43** — import ustawy o VAT, zapowiadany 2026-12-11 jako gotowy do uruchomienia („adapter gotowy, import ok. 9 min”), zajął dziś ponad godzinę i nadal jest niedokończony: adapter nie miał polecenia uruchamiającego, nie zapisywał sekcji do szukania (ustawy nie ma w `api.szukaj`), jako wersję aktualną ustawił stan z 2028-11-01 i założył 24 065 powtórzonych brzmień. Gotowość z 2026-12-11 opierała się na jednym sprawdzeniu (`api.przepis`). Skutek: stracony czas użytkownika, alarm krytyczny na produkcji, konieczny plik naprawczy 105.
 3. **11:14** — pomocnik od pliku 106 uruchomił pełny szybki test z własnym limitem czasu 900 s; limit zabił polecenie rozdzielające o 11:03, a test przerwano o 11:13 bez werdyktu. Dwa pełne przebiegi testów (pliki 105 i 106) zleciłem dwóm pomocnikom na tej samej maszynie w tym samym czasie, bez uzgodnienia kolejności. Skutek: pełny zestaw testów z plikiem 106 nie ma wyniku, ok. 25 minut pracy maszyny na nic.
 4. **11:24** — ustawa o VAT, jedna prosta pozycja, zajmuje sesję od 09:38 i o tej godzinie nadal nie jest domknięta: jest na produkcji, ale nie ma jej w szukaniu, wersją aktualną jest stan z 2028 r., a plik naprawczy 105 wciąż nie ma wyniku testów. Użytkownik: z ustawą o VAT nie jestem w stanie sobie poradzić. Skutek: ponad półtorej godziny pracy bez gotowej, działającej rzeczy.
 5. **11:36** — od 11:14 do 11:36 pomocnik od pliku 105 czekał w pętli na wynik testu przerwanego o 11:13; na Z440 nie biegło nic. Przez 22 minuty meldowałem użytkownikowi „pomocnik pracuje, czekam na wynik”, nie sprawdzając, czy cokolwiek faktycznie się liczy; stan odczytałem dopiero po jego pytaniu. Skutek: użytkownik czekał 22 minuty na nic.
+6. **13:23** — w publicznym rejestrze podałem model i effort jednym zdaniem na sesję, bez wskazania, który model czym się zajmował, a dla sesji z 2026-12-14 (Dell) podałem błędne liczby pomocników („4 uruchomienia Opus, 2 Sonnet”) — policzyłem każde uruchomienie dwa razy; naprawdę były 2 Opus i 1 Sonnet. W głównym opisie repozytorium odnośniki do obu wersji stały tylko raz, bez powtórzenia w części angielskiej. Skutek: nieprawdziwa informacja opublikowana publicznie przez ok. półtorej godziny; użytkownik musiał to wytknąć.
