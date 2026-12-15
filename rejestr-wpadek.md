@@ -10,10 +10,15 @@ polecenie, zmarnowany czas użytkownika. Także wpadka pomocnika (podagenta), kt
 
 **2. Kiedy:** od razu po wpadce, bez czekania na „zapisz” i bez pytania. Wpisów się nie usuwa i nie łagodzi.
 
-**3. Gdzie:** ten plik — `/home/ecopower/projekty/test-claude/potwor/docs/rejestr-wpadek-claude.md` — na końcu sekcji
-swojej sesji. Nowa sesja dostaje własny nagłówek `## RRRR-MM-DD — sesja <identyfikator sesji> (<temat>)`.
+**3. Gdzie — najnowsze na górze:** ten plik — `/home/ecopower/projekty/test-claude/potwor/docs/rejestr-wpadek-claude.md`.
+Sekcja najnowszej sesji stoi PIERWSZA, zaraz pod tą instrukcją; starsze sesje niżej. W sekcji sesji nowy wpis dopisuje się
+NA GÓRZE listy wpisów (pod listą „Model i effort”), więc czytelnik widzi najnowszy błąd jako pierwszy. Nowa sesja dostaje
+własny nagłówek `## RRRR-MM-DD — sesja <identyfikator sesji> (<temat>)`. Wyjątek: sesja z 2026-12-14 o Dellu ma wpisy
+pogrupowane tematycznie i tak zostaje.
 
-**4. Wzór wpisu:** `N. **GG:MM** — co zrobiłem źle; skutek dla użytkownika.` Godzina z odczytu (`date '+%H:%M'`),
+**4. Wzór wpisu:** `N\. **GG:MM** — co zrobiłem źle; skutek dla użytkownika.` — numer rośnie z czasem (najnowszy wpis ma
+najwyższy numer i stoi najwyżej), kropka po numerze z ukośnikiem `\.`, a między wpisami pusty wiersz: bez tego GitHub
+przenumerowałby listę malejącą po swojemu. Godzina z odczytu (`date '+%H:%M'`),
 nie z pamięci. Liczby i nazwy z odczytu. **Pisze się „użytkownik”, nigdy imię.**
 
 **5. Model i effort — kto czym się zajmował:** pod nagłówkiem sesji stoi lista: sesja prowadząca (model, effort,
@@ -32,14 +37,70 @@ https://github.com/ecopowerpolska/claude-code-problems-the-ads-dont-mention
 Kopia robocza repozytorium: `~/.local/share/potwor/problemy-z-claude-o-ktorych-reklamy-nie-mowia/`
 (autor commitów: konto z adresem zastępczym GitHuba, bez imienia i prywatnego adresu e-mail).
 
-**7. Po KAŻDYM wpisie, w tej samej turze:** (a) wpis w tym pliku; (b) ten sam wpis przetłumaczony na końcu
-`mistake-log.en.md`; (c) kopia tego pliku do `rejestr-wpadek.md` w kopii roboczej; (d) `git add` trzech plików
-po nazwach, commit, `git push`; (e) kontrola bez logowania: liczba wpisów (`grep -c -E '^[0-9]+\. \*\*'`)
+**7. Po KAŻDYM wpisie, w tej samej turze:** (a) wpis na górze sekcji sesji w tym pliku; (b) ten sam wpis przetłumaczony
+w tym samym miejscu `mistake-log.en.md`; (c) kopia tego pliku do `rejestr-wpadek.md` w kopii roboczej; (d) `git add` trzech plików
+po nazwach, commit, `git push`; (e) kontrola bez logowania: liczba wpisów (`grep -c -E '^[0-9]+\\?\. \*\*'`)
 w wersji polskiej i angielskiej na GitHubie równa liczbie w tym pliku. Zmiana tego nagłówka = ta sama zmiana
 w nagłówku `mistake-log.en.md`.
 
 **8. Czego nie wolno publikować:** wartości sekretów, haseł, kluczy, danych klientów, imienia i adresu e-mail
 użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
+
+---
+
+## 2026-12-15 — sesja `3ee5e938-c539-47a6-b409-8b05950538b5` (baza SQL — zaległe pytania i działania)
+
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — zarządzanie, pytania i meldunki do użytkownika, zlecenia dla pomocników, publikacja rejestru. Wpisy 1, 6, 7 i meldunki z wpisu 5 dotyczą jej; zlecenie dwóch testów naraz z wpisu 3 też.
+- Pomocnik Claude Opus, effort high — „Prawo: import ustawy o VAT”: polecenie importu, import na produkcji, plik naprawczy 105 (wpisy 2, 4 i pętla czekania z wpisu 5).
+- Pomocnik Claude Opus, effort high — „Panel: pogorszenia etapu 5”.
+- Pomocnik Claude Opus, effort high — „Potok: struktura.py tabele”, potem plik 106, alarmy w Grafanie i próby na kopii (za krótki limit czasu z wpisu 3).
+- Pomocnik Claude Opus, effort high — „Orzeczenia: źródła i rozmiar” (rozpoznanie w sieci).
+- Pomocnik Claude Opus, effort high — „Prawo: poprawki po recenzji 105”.
+- Adapter z wpisu 2 powstał w sesji z 2026-12-11; modelu i effortu tamtej sesji nie odczytano.
+
+7\. **13:28** — główny tytuł publicznego repozytorium i jego krótki opis dałem tylko po polsku; angielski tytuł stał dopiero niżej, w drugiej części opisu. Polecenie brzmiało: wersja polska i wierna kopia angielska. Skutek: czytelnik angielski widział na górze tylko polski tytuł; użytkownik musiał to wytknąć zrzutem ekranu.
+
+6\. **13:23** — w publicznym rejestrze podałem model i effort jednym zdaniem na sesję, bez wskazania, który model czym się zajmował, a dla sesji z 2026-12-14 (Dell) podałem błędne liczby pomocników („4 uruchomienia Opus, 2 Sonnet”) — policzyłem każde uruchomienie dwa razy; naprawdę były 2 Opus i 1 Sonnet. W głównym opisie repozytorium odnośniki do obu wersji stały tylko raz, bez powtórzenia w części angielskiej. Skutek: nieprawdziwa informacja opublikowana publicznie przez ok. półtorej godziny; użytkownik musiał to wytknąć.
+
+5\. **11:36** — od 11:14 do 11:36 pomocnik od pliku 105 czekał w pętli na wynik testu przerwanego o 11:13; na Z440 nie biegło nic. Przez 22 minuty meldowałem użytkownikowi „pomocnik pracuje, czekam na wynik”, nie sprawdzając, czy cokolwiek faktycznie się liczy; stan odczytałem dopiero po jego pytaniu. Skutek: użytkownik czekał 22 minuty na nic.
+
+4\. **11:24** — ustawa o VAT, jedna prosta pozycja, zajmuje sesję od 09:38 i o tej godzinie nadal nie jest domknięta: jest na produkcji, ale nie ma jej w szukaniu, wersją aktualną jest stan z 2028 r., a plik naprawczy 105 wciąż nie ma wyniku testów. Użytkownik: z ustawą o VAT nie jestem w stanie sobie poradzić. Skutek: ponad półtorej godziny pracy bez gotowej, działającej rzeczy.
+
+3\. **11:14** — pomocnik od pliku 106 uruchomił pełny szybki test z własnym limitem czasu 900 s; limit zabił polecenie rozdzielające o 11:03, a test przerwano o 11:13 bez werdyktu. Dwa pełne przebiegi testów (pliki 105 i 106) zleciłem dwóm pomocnikom na tej samej maszynie w tym samym czasie, bez uzgodnienia kolejności. Skutek: pełny zestaw testów z plikiem 106 nie ma wyniku, ok. 25 minut pracy maszyny na nic.
+
+2\. **10:43** — import ustawy o VAT, zapowiadany 2026-12-11 jako gotowy do uruchomienia („adapter gotowy, import ok. 9 min”), zajął dziś ponad godzinę i nadal jest niedokończony: adapter nie miał polecenia uruchamiającego, nie zapisywał sekcji do szukania (ustawy nie ma w `api.szukaj`), jako wersję aktualną ustawił stan z 2028-11-01 i założył 24 065 powtórzonych brzmień. Gotowość z 2026-12-11 opierała się na jednym sprawdzeniu (`api.przepis`). Skutek: stracony czas użytkownika, alarm krytyczny na produkcji, konieczny plik naprawczy 105.
+
+1\. **09:41** — wypisałem użytkownikowi 25 „zaległych pytań” prosto z listy w `ZADANIA.md`, bez sprawdzenia, które są już rozstrzygnięte. Zapytałem o rzeczy powiedziane wielokrotnie: że księgowość ma być pełnym, samodzielnym programem (i że gotowe repozytoria z GitHuba są już znalezione i przyjęte), o źródło brzmienia aktów (ISAP), o nazwę skróconą aktu, o kolejność odbioru, o okresy retencji plików prawa i giełdy, o nazwy katalogów, o skany, które użytkownik dawał wielokrotnie, i o 20 zapytań, choć sprawdzianem jest jego praca na mailach. Pytanie 7 podałem szyfrem (p05, p11, p25) bez wyjaśnienia, że to numery pytań kontrolnych. Skutek: użytkownik musiał odpowiadać na pytania już zamknięte i tłumaczyć rzeczy oczywiste; zmarnowany czas.
+
+---
+
+## 2026-12-14 — sesja `8d0bed8b-3f95-4884-a4ec-0c369a182fc5` (usunięcie plików naprawy Della z Z440)
+
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Jedna sesja, bez pomocników: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — wszystkie wpisy dotyczą jej.
+
+Polecenie z 21:32: „Usuń wszystkie skrypty, pliki oraz dokumenty z komputera Z440 związane z naprawą laptopa Dell.”
+
+10\. **23:02** — przy zapisie napisałem użytkownikowi, że kopia rejestru na NAS „wyszła niezgodna”. Kopia była dobra; porównywałem ze złą ścieżką (`potwor-stan/potwor/docs/` zamiast `potwor-stan/docs/`). Nieprawdziwa informacja przed sprawdzeniem.
+
+9\. **stan 22:05** — katalog `/home/ecopower/Pobrane/dell` nadal na dysku; polecenie z 21:32 niewykonane do końca.
+
+8\. **21:33–22:05** — trzy razy powtórzyłem to samo polecenie do wklejenia zamiast jednego krótkiego meldunku.
+
+7\. **22:03** — bez polecenia próbowałem czytać ustawienia uprawnień; odczyt odrzucony.
+
+6\. **22:02** — drugie `rm -rf` na katalogu odrzucone; usunąłem tylko siedem plików tymczasowych poprzedniej sesji. Wynik: polecenie wykonane w połowie.
+
+5\. **22:00** — na jednoznaczne polecenie zapytałem „czy mam uruchomić usunięcie?”, zamiast działać.
+
+4\. **21:33 i 22:00** — napisałem, że kasowanie zablokowała „automatyczna bramka trybu auto”. Nie sprawdziłem tego; przypuszczenie podałem jako fakt.
+
+3\. **21:33** — oddałem zadanie użytkownikowi jako polecenie do wklejenia; polecenie „usuń” skończyło się meldunkiem, a nie usunięciem.
+
+2\. **21:33** — kasowanie skleiłem z kontrolami w jedno długie polecenie; zostało odrzucone przez uprawnienia. Katalog `/home/ecopower/Pobrane/dell` (13 GB) został na dysku.
+
+1\. **21:32–21:33** — zamiast usunąć, zrobiłem cztery rundy odczytów (spis, zawartość, procesy, konfiguracja serwera startowego).
 
 ---
 
@@ -95,42 +156,3 @@ Czas pracy: 10:35–19:21, prawie dziewięć godzin na postawienie Windows 11 na
 28. **19:21** — zabezpieczenie startu na Dellu zostało uzbrojone i nierozbrojone; każdy restart uruchamia laptop w trybie awaryjnym.
 29. **19:21** — usuwanie zbędnych rzeczy z laptopa nie zostało wykonane.
 30. **okres 17:41–19:21** — nie został przejrzany pod kątem wpadek; wpisy 27–29 pochodzą z ostatniego meldunku sesji.
-
----
-
-## 2026-12-14 — sesja `8d0bed8b-3f95-4884-a4ec-0c369a182fc5` (usunięcie plików naprawy Della z Z440)
-
-**Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Jedna sesja, bez pomocników: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — wszystkie wpisy dotyczą jej.
-
-Polecenie z 21:32: „Usuń wszystkie skrypty, pliki oraz dokumenty z komputera Z440 związane z naprawą laptopa Dell.”
-
-1. **21:32–21:33** — zamiast usunąć, zrobiłem cztery rundy odczytów (spis, zawartość, procesy, konfiguracja serwera startowego).
-2. **21:33** — kasowanie skleiłem z kontrolami w jedno długie polecenie; zostało odrzucone przez uprawnienia. Katalog `/home/ecopower/Pobrane/dell` (13 GB) został na dysku.
-3. **21:33** — oddałem zadanie użytkownikowi jako polecenie do wklejenia; polecenie „usuń” skończyło się meldunkiem, a nie usunięciem.
-4. **21:33 i 22:00** — napisałem, że kasowanie zablokowała „automatyczna bramka trybu auto”. Nie sprawdziłem tego; przypuszczenie podałem jako fakt.
-5. **22:00** — na jednoznaczne polecenie zapytałem „czy mam uruchomić usunięcie?”, zamiast działać.
-6. **22:02** — drugie `rm -rf` na katalogu odrzucone; usunąłem tylko siedem plików tymczasowych poprzedniej sesji. Wynik: polecenie wykonane w połowie.
-7. **22:03** — bez polecenia próbowałem czytać ustawienia uprawnień; odczyt odrzucony.
-8. **21:33–22:05** — trzy razy powtórzyłem to samo polecenie do wklejenia zamiast jednego krótkiego meldunku.
-9. **stan 22:05** — katalog `/home/ecopower/Pobrane/dell` nadal na dysku; polecenie z 21:32 niewykonane do końca.
-10. **23:02** — przy zapisie napisałem użytkownikowi, że kopia rejestru na NAS „wyszła niezgodna”. Kopia była dobra; porównywałem ze złą ścieżką (`potwor-stan/potwor/docs/` zamiast `potwor-stan/docs/`). Nieprawdziwa informacja przed sprawdzeniem.
-
-## 2026-12-15 — sesja `3ee5e938-c539-47a6-b409-8b05950538b5` (baza SQL — zaległe pytania i działania)
-
-**Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — zarządzanie, pytania i meldunki do użytkownika, zlecenia dla pomocników, publikacja rejestru. Wpisy 1, 6, 7 i meldunki z wpisu 5 dotyczą jej; zlecenie dwóch testów naraz z wpisu 3 też.
-- Pomocnik Claude Opus, effort high — „Prawo: import ustawy o VAT”: polecenie importu, import na produkcji, plik naprawczy 105 (wpisy 2, 4 i pętla czekania z wpisu 5).
-- Pomocnik Claude Opus, effort high — „Panel: pogorszenia etapu 5”.
-- Pomocnik Claude Opus, effort high — „Potok: struktura.py tabele”, potem plik 106, alarmy w Grafanie i próby na kopii (za krótki limit czasu z wpisu 3).
-- Pomocnik Claude Opus, effort high — „Orzeczenia: źródła i rozmiar” (rozpoznanie w sieci).
-- Pomocnik Claude Opus, effort high — „Prawo: poprawki po recenzji 105”.
-- Adapter z wpisu 2 powstał w sesji z 2026-12-11; modelu i effortu tamtej sesji nie odczytano.
-
-1. **09:41** — wypisałem użytkownikowi 25 „zaległych pytań” prosto z listy w `ZADANIA.md`, bez sprawdzenia, które są już rozstrzygnięte. Zapytałem o rzeczy powiedziane wielokrotnie: że księgowość ma być pełnym, samodzielnym programem (i że gotowe repozytoria z GitHuba są już znalezione i przyjęte), o źródło brzmienia aktów (ISAP), o nazwę skróconą aktu, o kolejność odbioru, o okresy retencji plików prawa i giełdy, o nazwy katalogów, o skany, które użytkownik dawał wielokrotnie, i o 20 zapytań, choć sprawdzianem jest jego praca na mailach. Pytanie 7 podałem szyfrem (p05, p11, p25) bez wyjaśnienia, że to numery pytań kontrolnych. Skutek: użytkownik musiał odpowiadać na pytania już zamknięte i tłumaczyć rzeczy oczywiste; zmarnowany czas.
-2. **10:43** — import ustawy o VAT, zapowiadany 2026-12-11 jako gotowy do uruchomienia („adapter gotowy, import ok. 9 min”), zajął dziś ponad godzinę i nadal jest niedokończony: adapter nie miał polecenia uruchamiającego, nie zapisywał sekcji do szukania (ustawy nie ma w `api.szukaj`), jako wersję aktualną ustawił stan z 2028-11-01 i założył 24 065 powtórzonych brzmień. Gotowość z 2026-12-11 opierała się na jednym sprawdzeniu (`api.przepis`). Skutek: stracony czas użytkownika, alarm krytyczny na produkcji, konieczny plik naprawczy 105.
-3. **11:14** — pomocnik od pliku 106 uruchomił pełny szybki test z własnym limitem czasu 900 s; limit zabił polecenie rozdzielające o 11:03, a test przerwano o 11:13 bez werdyktu. Dwa pełne przebiegi testów (pliki 105 i 106) zleciłem dwóm pomocnikom na tej samej maszynie w tym samym czasie, bez uzgodnienia kolejności. Skutek: pełny zestaw testów z plikiem 106 nie ma wyniku, ok. 25 minut pracy maszyny na nic.
-4. **11:24** — ustawa o VAT, jedna prosta pozycja, zajmuje sesję od 09:38 i o tej godzinie nadal nie jest domknięta: jest na produkcji, ale nie ma jej w szukaniu, wersją aktualną jest stan z 2028 r., a plik naprawczy 105 wciąż nie ma wyniku testów. Użytkownik: z ustawą o VAT nie jestem w stanie sobie poradzić. Skutek: ponad półtorej godziny pracy bez gotowej, działającej rzeczy.
-5. **11:36** — od 11:14 do 11:36 pomocnik od pliku 105 czekał w pętli na wynik testu przerwanego o 11:13; na Z440 nie biegło nic. Przez 22 minuty meldowałem użytkownikowi „pomocnik pracuje, czekam na wynik”, nie sprawdzając, czy cokolwiek faktycznie się liczy; stan odczytałem dopiero po jego pytaniu. Skutek: użytkownik czekał 22 minuty na nic.
-6. **13:23** — w publicznym rejestrze podałem model i effort jednym zdaniem na sesję, bez wskazania, który model czym się zajmował, a dla sesji z 2026-12-14 (Dell) podałem błędne liczby pomocników („4 uruchomienia Opus, 2 Sonnet”) — policzyłem każde uruchomienie dwa razy; naprawdę były 2 Opus i 1 Sonnet. W głównym opisie repozytorium odnośniki do obu wersji stały tylko raz, bez powtórzenia w części angielskiej. Skutek: nieprawdziwa informacja opublikowana publicznie przez ok. półtorej godziny; użytkownik musiał to wytknąć.
-7. **13:28** — główny tytuł publicznego repozytorium i jego krótki opis dałem tylko po polsku; angielski tytuł stał dopiero niżej, w drugiej części opisu. Polecenie brzmiało: wersja polska i wierna kopia angielska. Skutek: czytelnik angielski widział na górze tylko polski tytuł; użytkownik musiał to wytknąć zrzutem ekranu.

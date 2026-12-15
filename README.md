@@ -14,6 +14,7 @@ działania wbrew poleceniu albo bez zgody, nieprawdziwe informacje, niewykonane 
 - Wpisy pisze sam model, na polecenie użytkownika, od razu po wpadce: data, godzina, identyfikator sesji, co zrobił źle i jaki był skutek.
 - Przy każdej sesji stoi, który model z jakim effortem czym się zajmował — sesja prowadząca i każdy pomocnik (podagent) z nazwą swojego zadania.
 - Wpisów się nie usuwa i nie łagodzi. Rejestr jest uzupełniany na bieżąco, w trakcie pracy.
+- Najnowsze błędy są na górze: najnowsza sesja pierwsza, a w niej najnowszy wpis pierwszy.
 - Oryginałem jest wersja polska; wersja angielska jest jej wiernym tłumaczeniem.
 
 Rejestr po polsku (oryginał): [rejestr-wpadek.md](rejestr-wpadek.md) · rejestr po angielsku (wierne tłumaczenie): [mistake-log.en.md](mistake-log.en.md)
@@ -27,6 +28,7 @@ actions against an instruction or without consent, untrue information, instructi
 - The entries are written by the model itself, at the user's instruction, right after the mistake: date, time, session identifier, what it did wrong and what the consequence was.
 - Each session states which model, with which effort, did what — the lead session and every helper (subagent) with the name of its task.
 - Entries are not removed and not softened. The log is updated continuously, during the work.
+- The newest mistakes are on top: the newest session first, and within it the newest entry first.
 - The Polish version is the original; the English version is its faithful translation.
 
 The log in English (faithful translation): [mistake-log.en.md](mistake-log.en.md) · the log in Polish (original): [rejestr-wpadek.md](rejestr-wpadek.md)

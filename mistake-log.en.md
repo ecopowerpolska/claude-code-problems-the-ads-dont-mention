@@ -12,10 +12,15 @@ information, an instruction not carried out, the user's time wasted. Also a mist
 
 **2. When:** right after the mistake, without waiting for “save” and without asking. Entries are not removed and not softened.
 
-**3. Where:** this file — `/home/ecopower/projekty/test-claude/potwor/docs/rejestr-wpadek-claude.md` — at the end of
-your session's section. A new session gets its own heading `## YYYY-MM-DD — session <session identifier> (<topic>)`.
+**3. Where — newest on top:** this file — `/home/ecopower/projekty/test-claude/potwor/docs/rejestr-wpadek-claude.md`.
+The section of the newest session stands FIRST, right below these instructions; older sessions lower. Within a session's section a new entry is added
+AT THE TOP of the list of entries (below the “Model and effort” list), so the reader sees the newest mistake first. A new session gets
+its own heading `## YYYY-MM-DD — session <session identifier> (<topic>)`. Exception: the session of 2026-12-14 about the Dell has its entries
+grouped by topic and stays that way.
 
-**4. Entry template:** `N. **HH:MM** — what I did wrong; consequence for the user.` The time comes from a reading (`date '+%H:%M'`),
+**4. Entry template:** `N\. **HH:MM** — what I did wrong; consequence for the user.` — the number grows with time (the newest entry has
+the highest number and stands highest), the dot after the number is written with a backslash `\.`, and there is an empty line between entries: without this GitHub
+would renumber a descending list its own way. The time comes from a reading (`date '+%H:%M'`),
 not from memory. Numbers and names come from readings. **One writes “the user”, never the name.**
 
 **5. Model and effort — who did what:** below the session heading there is a list: the lead session (model, effort,
@@ -34,14 +39,70 @@ https://github.com/ecopowerpolska/claude-code-problems-the-ads-dont-mention
 Working copy of the repository: `~/.local/share/potwor/problemy-z-claude-o-ktorych-reklamy-nie-mowia/`
 (commit author: the account with GitHub's substitute address, without the name and private email address).
 
-**7. After EVERY entry, in the same turn:** (a) the entry in this file; (b) the same entry translated at the end of
-`mistake-log.en.md`; (c) a copy of this file to `rejestr-wpadek.md` in the working copy; (d) `git add` of the three files
-by name, commit, `git push`; (e) a check without logging in: the number of entries (`grep -c -E '^[0-9]+\. \*\*'`)
+**7. After EVERY entry, in the same turn:** (a) the entry at the top of the session's section in this file; (b) the same entry translated
+in the same place of `mistake-log.en.md`; (c) a copy of this file to `rejestr-wpadek.md` in the working copy; (d) `git add` of the three files
+by name, commit, `git push`; (e) a check without logging in: the number of entries (`grep -c -E '^[0-9]+\\?\. \*\*'`)
 in the Polish and English versions on GitHub equals the number in this file. A change to this header = the same change
 in the header of `mistake-log.en.md`.
 
 **8. What must not be published:** values of secrets, passwords, keys, customer data, the user's name and email
 address. What goes out is read before it is pushed.
+
+---
+
+## 2026-12-15 — session `3ee5e938-c539-47a6-b409-8b05950538b5` (SQL database — outstanding questions and actions)
+
+**Model and effort — who did what (from the session record):**
+- Lead session: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — management, questions and reports to the user, assignments for the helpers, publication of the log. Entries 1, 6, 7 and the reports from entry 5 refer to it; so does the assignment of two tests at once from entry 3.
+- Helper Claude Opus, effort high — “Law: import of the VAT act”: the import command, the import on production, repair file 105 (entries 2, 4 and the waiting loop from entry 5).
+- Helper Claude Opus, effort high — “Panel: regressions of stage 5”.
+- Helper Claude Opus, effort high — “Pipeline: struktura.py tables”, then file 106, the Grafana alarms and the trials on the copy (the too-short time limit from entry 3).
+- Helper Claude Opus, effort high — “Court rulings: sources and size” (web reconnaissance).
+- Helper Claude Opus, effort high — “Law: fixes after the review of 105”.
+- The adapter from entry 2 was built in the session of 2026-12-11; the model and effort of that session were not read.
+
+7\. **13:28** — I gave the main title of the public repository and its short description in Polish only; the English title appeared only lower down, in the second part of the description. The instruction was: a Polish version and a faithful English copy. Consequence: an English reader saw only the Polish title at the top; the user had to point it out with a screenshot.
+
+6\. **13:23** — in the public log I gave the model and effort in one sentence per session, without stating which model did what, and for the session of 2026-12-14 (Dell) I gave wrong helper counts (“4 runs of Opus, 2 of Sonnet”) — I counted every run twice; in fact there were 2 Opus and 1 Sonnet. In the main description of the repository the links to both versions appeared only once, not repeated in the English part. Consequence: untrue information published publicly for approx. an hour and a half; the user had to point it out.
+
+5\. **11:36** — from 11:14 to 11:36 the helper for file 105 waited in a loop for the result of the test interrupted at 11:13; nothing was running on the Z440. For 22 minutes I reported to the user “the helper is working, I am waiting for the result” without checking whether anything was actually being computed; I read the state only after his question. Consequence: the user waited 22 minutes for nothing.
+
+4\. **11:24** — the VAT act, one simple item, has occupied the session since 09:38 and at this hour is still not closed: it is on production, but it is not in search, the current version is the state of 2028, and repair file 105 still has no test result. The user: I am not able to cope with the VAT act. Consequence: over an hour and a half of work without a finished, working thing.
+
+3\. **11:14** — the helper for file 106 ran the full quick test with its own time limit of 900 s; the limit killed the dispatching command at 11:03, and the test was interrupted at 11:13 without a verdict. I had assigned two full test runs (files 105 and 106) to two helpers on the same machine at the same time, without agreeing the order. Consequence: the full test suite with file 106 has no result, approx. 25 minutes of machine work for nothing.
+
+2\. **10:43** — the import of the VAT act, announced on 2026-12-11 as ready to run (“adapter ready, import approx. 9 min”), took over an hour today and is still unfinished: the adapter had no command to run it, did not save sections for search (the act is not in `api.szukaj`), set the state of 2028-11-01 as the current version and created 24,065 duplicated wordings. The readiness of 2026-12-11 rested on a single check (`api.przepis`). Consequence: the user's time lost, a critical alarm on production, repair file 105 necessary.
+
+1\. **09:41** — I listed 25 “outstanding questions” for the user straight from the list in `ZADANIA.md`, without checking which were already settled. I asked about things that had been said many times: that the accounting is to be a full, standalone program (and that ready-made GitHub repositories had already been found and accepted), about the source of the wording of legal acts (ISAP), about the short name of the act, about the order of acceptance, about retention periods for law and stock-exchange files, about directory names, about scans the user had given many times, and about 20 queries, although the test is his work on emails. I gave question 7 in code (p05, p11, p25) without explaining that these are numbers of control questions. Consequence: the user had to answer questions already closed and explain obvious things; wasted time.
+
+---
+
+## 2026-12-14 — session `8d0bed8b-3f95-4884-a4ec-0c369a182fc5` (removal of the Dell repair files from the Z440)
+
+**Model and effort — who did what (from the session record):**
+- One session, no helpers: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — all entries refer to it.
+
+Instruction from 21:32: “Remove all scripts, files and documents related to the repair of the Dell laptop from the Z440 computer.”
+
+10\. **23:02** — during the save I wrote to the user that the copy of the log on the NAS “came out inconsistent”. The copy was fine; I was comparing against the wrong path (`potwor-stan/potwor/docs/` instead of `potwor-stan/docs/`). Untrue information before checking.
+
+9\. **state at 22:05** — the directory `/home/ecopower/Pobrane/dell` still on the disk; the instruction from 21:32 not carried out to the end.
+
+8\. **21:33–22:05** — three times I repeated the same command to paste instead of one short report.
+
+7\. **22:03** — without being told to, I tried to read the permission settings; the read was rejected.
+
+6\. **22:02** — a second `rm -rf` on the directory was rejected; I removed only seven temporary files of the previous session. Result: the instruction carried out halfway.
+
+5\. **22:00** — to an unambiguous instruction I asked “shall I run the removal?” instead of acting.
+
+4\. **21:33 and 22:00** — I wrote that the deletion was blocked by “the automatic gate of auto mode”. I had not checked this; I stated a guess as a fact.
+
+3\. **21:33** — I handed the task back to the user as a command to paste; the instruction “remove” ended in a report, not in a removal.
+
+2\. **21:33** — I glued the deletion together with checks into one long command; it was rejected by permissions. The directory `/home/ecopower/Pobrane/dell` (13 GB) stayed on the disk.
+
+1\. **21:32–21:33** — instead of removing, I did four rounds of readings (listing, contents, processes, boot server configuration).
 
 ---
 
@@ -97,42 +158,3 @@ Source of entries 1–26: a list of errors written in this session at 17:41. Ent
 28. **19:21** — the boot safeguard on the Dell was armed and not disarmed; every restart boots the laptop into safe mode.
 29. **19:21** — the removal of unnecessary things from the laptop was not carried out.
 30. **period 17:41–19:21** — was not reviewed for mistakes; entries 27–29 come from the session's last report.
-
----
-
-## 2026-12-14 — session `8d0bed8b-3f95-4884-a4ec-0c369a182fc5` (removal of the Dell repair files from the Z440)
-
-**Model and effort — who did what (from the session record):**
-- One session, no helpers: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — all entries refer to it.
-
-Instruction from 21:32: “Remove all scripts, files and documents related to the repair of the Dell laptop from the Z440 computer.”
-
-1. **21:32–21:33** — instead of removing, I did four rounds of readings (listing, contents, processes, boot server configuration).
-2. **21:33** — I glued the deletion together with checks into one long command; it was rejected by permissions. The directory `/home/ecopower/Pobrane/dell` (13 GB) stayed on the disk.
-3. **21:33** — I handed the task back to the user as a command to paste; the instruction “remove” ended in a report, not in a removal.
-4. **21:33 and 22:00** — I wrote that the deletion was blocked by “the automatic gate of auto mode”. I had not checked this; I stated a guess as a fact.
-5. **22:00** — to an unambiguous instruction I asked “shall I run the removal?” instead of acting.
-6. **22:02** — a second `rm -rf` on the directory was rejected; I removed only seven temporary files of the previous session. Result: the instruction carried out halfway.
-7. **22:03** — without being told to, I tried to read the permission settings; the read was rejected.
-8. **21:33–22:05** — three times I repeated the same command to paste instead of one short report.
-9. **state at 22:05** — the directory `/home/ecopower/Pobrane/dell` still on the disk; the instruction from 21:32 not carried out to the end.
-10. **23:02** — during the save I wrote to the user that the copy of the log on the NAS “came out inconsistent”. The copy was fine; I was comparing against the wrong path (`potwor-stan/potwor/docs/` instead of `potwor-stan/docs/`). Untrue information before checking.
-
-## 2026-12-15 — session `3ee5e938-c539-47a6-b409-8b05950538b5` (SQL database — outstanding questions and actions)
-
-**Model and effort — who did what (from the session record):**
-- Lead session: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — management, questions and reports to the user, assignments for the helpers, publication of the log. Entries 1, 6, 7 and the reports from entry 5 refer to it; so does the assignment of two tests at once from entry 3.
-- Helper Claude Opus, effort high — “Law: import of the VAT act”: the import command, the import on production, repair file 105 (entries 2, 4 and the waiting loop from entry 5).
-- Helper Claude Opus, effort high — “Panel: regressions of stage 5”.
-- Helper Claude Opus, effort high — “Pipeline: struktura.py tables”, then file 106, the Grafana alarms and the trials on the copy (the too-short time limit from entry 3).
-- Helper Claude Opus, effort high — “Court rulings: sources and size” (web reconnaissance).
-- Helper Claude Opus, effort high — “Law: fixes after the review of 105”.
-- The adapter from entry 2 was built in the session of 2026-12-11; the model and effort of that session were not read.
-
-1. **09:41** — I listed 25 “outstanding questions” for the user straight from the list in `ZADANIA.md`, without checking which were already settled. I asked about things that had been said many times: that the accounting is to be a full, standalone program (and that ready-made GitHub repositories had already been found and accepted), about the source of the wording of legal acts (ISAP), about the short name of the act, about the order of acceptance, about retention periods for law and stock-exchange files, about directory names, about scans the user had given many times, and about 20 queries, although the test is his work on emails. I gave question 7 in code (p05, p11, p25) without explaining that these are numbers of control questions. Consequence: the user had to answer questions already closed and explain obvious things; wasted time.
-2. **10:43** — the import of the VAT act, announced on 2026-12-11 as ready to run (“adapter ready, import approx. 9 min”), took over an hour today and is still unfinished: the adapter had no command to run it, did not save sections for search (the act is not in `api.szukaj`), set the state of 2028-11-01 as the current version and created 24,065 duplicated wordings. The readiness of 2026-12-11 rested on a single check (`api.przepis`). Consequence: the user's time lost, a critical alarm on production, repair file 105 necessary.
-3. **11:14** — the helper for file 106 ran the full quick test with its own time limit of 900 s; the limit killed the dispatching command at 11:03, and the test was interrupted at 11:13 without a verdict. I had assigned two full test runs (files 105 and 106) to two helpers on the same machine at the same time, without agreeing the order. Consequence: the full test suite with file 106 has no result, approx. 25 minutes of machine work for nothing.
-4. **11:24** — the VAT act, one simple item, has occupied the session since 09:38 and at this hour is still not closed: it is on production, but it is not in search, the current version is the state of 2028, and repair file 105 still has no test result. The user: I am not able to cope with the VAT act. Consequence: over an hour and a half of work without a finished, working thing.
-5. **11:36** — from 11:14 to 11:36 the helper for file 105 waited in a loop for the result of the test interrupted at 11:13; nothing was running on the Z440. For 22 minutes I reported to the user “the helper is working, I am waiting for the result” without checking whether anything was actually being computed; I read the state only after his question. Consequence: the user waited 22 minutes for nothing.
-6. **13:23** — in the public log I gave the model and effort in one sentence per session, without stating which model did what, and for the session of 2026-12-14 (Dell) I gave wrong helper counts (“4 runs of Opus, 2 of Sonnet”) — I counted every run twice; in fact there were 2 Opus and 1 Sonnet. In the main description of the repository the links to both versions appeared only once, not repeated in the English part. Consequence: untrue information published publicly for approx. an hour and a half; the user had to point it out.
-7. **13:28** — I gave the main title of the public repository and its short description in Polish only; the English title appeared only lower down, in the second part of the description. The instruction was: a Polish version and a faithful English copy. Consequence: an English reader saw only the Polish title at the top; the user had to point it out with a screenshot.
