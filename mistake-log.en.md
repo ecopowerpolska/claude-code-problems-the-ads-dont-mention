@@ -89,6 +89,11 @@ address. What goes out is read before it is pushed.
 - Helper Claude Opus, `pomocnik-high` — “Four codes: full import”.
 - Helper Claude Sonnet, `pomocnik-medium` — “Mistake log: two entries” (this record).
 
+11\. **15:25** — I gave the user seven addresses for assessing the panel with port 8000 taken from the `.env` file (`APP_URL`), although the panel runs at `127.0.0.1:8097`, which was visible in the user's screenshots.
+   - Model and effort: Claude Opus 5.5, effort xhigh.
+   - User time: not read.
+   - Tokens: not read.
+
 10\. **15:23** — I launched four helpers at once that shared a single test lock on the Z440, so the trial of file 116 failed five times on the busy lock, the user got 7 “NOT GREEN” windows and the user's own measurement was rejected too, and the upload was delayed by more than an hour.
    - Model and effort: Claude Opus 5.5, effort xhigh.
    - User time: about 58 minutes (the assignment “Trial and upload of file 116” 15:23:55, the integrator's report of the result at about 16:22, local time).

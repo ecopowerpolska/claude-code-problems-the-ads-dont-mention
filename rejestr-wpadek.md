@@ -87,6 +87,11 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik Claude Opus, `pomocnik-high` — „Cztery kodeksy: pełny import”.
 - Pomocnik Claude Sonnet, `pomocnik-medium` — „Rejestr wpadek: dwa wpisy” (ten zapis).
 
+11\. **15:25** — Podałem użytkownikowi siedem adresów do oceny panelu z portem 8000 wziętym z pliku `.env` (`APP_URL`), choć panel działa pod `127.0.0.1:8097`, co było widać na jego zrzutach ekranu.
+   - Model i effort: Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
 10\. **15:23** — Puściłem naraz czterech pomocników korzystających z jednej blokady testów na Z440, przez co próba pliku 116 pięć razy padła na zajętej blokadzie, użytkownik dostał 7 okien „NIE ZIELONO” i jego własny pomiar też został odrzucony, a wgranie opóźniło się o ponad godzinę.
    - Model i effort: Claude Opus 5.5, effort xhigh.
    - Czas użytkownika: ok. 58 minut (zlecenie „Próba i wgranie pliku 116” 15:23:55, meldunek integratora o wyniku ok. 16:22, czas lokalny).
