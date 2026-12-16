@@ -54,9 +54,14 @@ address. What goes out is read before it is pushed.
 ## 2026-12-16 — session `2ba34cbd-69a5-4940-9cd8-a4eec279250d` (auction photos from disk tests)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — reconnaissance, arena with Codex, the split window, assignments for the helpers. Entry 1 refers to it.
+- Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — reconnaissance, arena with Codex, the split window, assignments for the helpers. Entries 1 and 3 refer to it.
 - Helper Claude Opus, `pomocnik-high` — “A: engine and drawing of the auction photos”.
-- Helper Claude Opus, `pomocnik-high` — “B: configurator page and export” (also manufacturer data and acceptance). Entry 2 refers to it.
+- Helper Claude Opus, `pomocnik-high` — “B: configurator page and export” (also manufacturer data and acceptance). Entries 2 and 3 refer to it.
+
+3\. **12:59** — The panel showed “Local Codex has no running model”, and I passed it on to the user as a fact, although the local Codex session was running on a model; I did not check the reading against the running session.
+   - Model and effort: session Claude Opus 5.5, effort xhigh; the reading was built by helper Claude Opus, `pomocnik-high`.
+   - User time: not read.
+   - Tokens: not read.
 
 2\. **12:15** — During acceptance, helper B deleted the panel database setting `aukcja.ostatnie.predkosc` from 12:06, which it had not written itself (most likely the user's last configurator settings), although the assignment allowed deleting only the entries created by its own inspection.
    - Model and effort: Claude Opus, `pomocnik-high`.

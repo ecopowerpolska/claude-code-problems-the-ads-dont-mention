@@ -52,9 +52,14 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-16 — sesja `2ba34cbd-69a5-4940-9cd8-a4eec279250d` (zdjęcia aukcyjne z testów dysków)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — rozpoznanie, arena z Codexem, okno podziału, zlecenia dla pomocników. Wpis 1 dotyczy jej.
+- Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — rozpoznanie, arena z Codexem, okno podziału, zlecenia dla pomocników. Wpisy 1 i 3 dotyczą jej.
 - Pomocnik Claude Opus, `pomocnik-high` — „A: silnik i rysunek zdjęć aukcji”.
-- Pomocnik Claude Opus, `pomocnik-high` — „B: strona konfiguratora i eksport” (także dane producenta i odbiór). Wpis 2 dotyczy jego.
+- Pomocnik Claude Opus, `pomocnik-high` — „B: strona konfiguratora i eksport” (także dane producenta i odbiór). Wpisy 2 i 3 dotyczą jego.
+
+3\. **12:59** — W panelu stanął napis „Codex lokalny nie ma uruchomionego modelu”, a ja przekazałem go użytkownikowi jako fakt, choć sesja Codexa lokalnego działała na modelu; nie sprawdziłem odczytu z działającą sesją.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh; odczyt zbudował pomocnik Claude Opus, `pomocnik-high`.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 2\. **12:15** — Pomocnik B przy odbiorze usunął z bazy panelu ustawienie `aukcja.ostatnie.predkosc` z 12:06, którego sam nie zapisał (najpewniej ostatnie ustawienia konfiguratora użytkownika), choć zlecenie pozwalało usuwać tylko wpisy z jego oględzin.
    - Model i effort: Claude Opus, `pomocnik-high`.
