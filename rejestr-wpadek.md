@@ -72,7 +72,7 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 3\. **11:41** — Dwa razy zapytałem użytkownika o decyzje II.15 i II.16 (konta w panelu, okresy retencji) przyjęte już 2026-12-11 i zapisane w panelu i instrukcji panelu, bo oparłem się na nieaktualnej liście zadań zamiast sprawdzić zapis, oraz o sposób kasowania po retencji, który rozstrzyga standardowa praktyka.
    - Model i effort: Claude Opus 5.5, effort xhigh.
-   - Czas użytkownika: ok. 22 minut (pierwsze pytanie 10:18:41, odpowiedź użytkownika „No ustaliliśmy to już przecież…” 11:41:08, z zapisu sesji w UTC +1; w tym czasie trwała też inna praca).
+   - Czas użytkownika: ok. 82 minut (pierwsze pytanie 10:18:41, odpowiedź użytkownika „No ustaliliśmy to już przecież…” 11:41:08, z zapisu sesji w UTC +1; w tym czasie trwała też inna praca).
    - Tokeny: nie odczytano.
 
 2\. **09:11** — Zamiast budować kolejne punkty planu, zaproponowałem w oknie własną procedurę kontroli — osobnego pomocnika-recenzenta po próbie pliku 112 zamiast areny używanej tak, jak polecił użytkownik — i użytkownik musiał przerwać i powtórzyć, że kontrola ma być tylko w głównych punktach etapów.
