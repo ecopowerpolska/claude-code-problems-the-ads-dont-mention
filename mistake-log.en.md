@@ -72,6 +72,11 @@ address. What goes out is read before it is pushed.
 - Helper Claude Opus, `pomocnik-high` — “Four codes: full import”.
 - Helper Claude Sonnet, `pomocnik-medium` — “Mistake log: two entries” (this record).
 
+3\. **11:41** — I twice asked the user about decisions II.15 and II.16 (accounts in the panel, retention periods) already adopted on 2026-12-11 and recorded in the panel and the panel instructions, because I relied on an outdated task list instead of checking the record, and about the method of deletion after retention, which standard practice settles.
+   - Model and effort: Claude Opus 5.5, effort xhigh.
+   - User time: about 22 minutes (first question 10:18:41, the user's reply “We already settled this…” 11:41:08, from the session record in UTC+1; other work was also going on in that time).
+   - Tokens: not read.
+
 2\. **09:11** — Instead of building the next points of the plan, I proposed in a window my own control procedure — a separate reviewer helper after the trial of file 112 instead of the arena used as the user had instructed — and the user had to interrupt and repeat that the control is to happen only at the main points of the stages.
    - Model and effort: Claude Opus 5.5, effort xhigh.
    - User time: about 1 minute (window 09:11:41, interruption 09:12:30, repeated instruction 09:12:42).
