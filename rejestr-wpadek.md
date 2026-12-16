@@ -49,6 +49,25 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 ---
 
+## 2026-12-16 — sesja `1c708634-c334-4012-bc77-77bfbe9d60b2` (baza SQL — kolejne punkty planu)
+
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — zarządzanie, okno z pytaniem, zlecenia dla pomocników. Wpisy 1 i 2 dotyczą jej.
+- Pomocnik Claude Sonnet, `pomocnik-high` — „Plik 112: próba i wgranie”.
+- Pomocnik Claude Opus, `pomocnik-high` — „Panel 2.8: widoki cenników”.
+- Pomocnik Claude Opus, `pomocnik-high` — „Cztery kodeksy: pełny import”.
+- Pomocnik Claude Sonnet, `pomocnik-medium` — „Rejestr wpadek: dwa wpisy” (ten zapis).
+
+2\. **09:11** — Zamiast budować kolejne punkty planu, zaproponowałem w oknie własną procedurę kontroli — osobnego pomocnika-recenzenta po próbie pliku 112 zamiast areny używanej tak, jak polecił użytkownik — i użytkownik musiał przerwać i powtórzyć, że kontrola ma być tylko w głównych punktach etapów.
+   - Model i effort: Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: ok. 1 minuty (okno 09:11:41, przerwanie 09:12:30, powtórzone polecenie 09:12:42).
+   - Tokeny: nie odczytano.
+
+1\. **09:09** — Zmieniłem katalog roboczy sesji poleceniem `cd` do katalogu planu bazy SQL zamiast podać pełną ścieżkę, wbrew zasadzie z CLAUDE.md o zbędnym `cd`.
+   - Model i effort: Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
 ## 2026-12-15 — sesja `d720d034-a68e-4b87-95c0-7ff4c2c8441f` (baza SQL — pliki 109–111 i recenzje areny)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**

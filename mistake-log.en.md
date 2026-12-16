@@ -51,6 +51,25 @@ address. What goes out is read before it is pushed.
 
 ---
 
+## 2026-12-16 — session `1c708634-c334-4012-bc77-77bfbe9d60b2` (SQL database — next points of the plan)
+
+**Model and effort — who did what (from the session record):**
+- Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — management, the question window, assignments for the helpers. Entries 1 and 2 refer to it.
+- Helper Claude Sonnet, `pomocnik-high` — “File 112: trial and upload”.
+- Helper Claude Opus, `pomocnik-high` — “Panel 2.8: price list views”.
+- Helper Claude Opus, `pomocnik-high` — “Four codes: full import”.
+- Helper Claude Sonnet, `pomocnik-medium` — “Mistake log: two entries” (this record).
+
+2\. **09:11** — Instead of building the next points of the plan, I proposed in a window my own control procedure — a separate reviewer helper after the trial of file 112 instead of the arena used as the user had instructed — and the user had to interrupt and repeat that the control is to happen only at the main points of the stages.
+   - Model and effort: Claude Opus 5.5, effort xhigh.
+   - User time: about 1 minute (window 09:11:41, interruption 09:12:30, repeated instruction 09:12:42).
+   - Tokens: not read.
+
+1\. **09:09** — I changed the session's working directory with `cd` to the SQL database plan directory instead of giving the full path, against the CLAUDE.md rule on unnecessary `cd`.
+   - Model and effort: Claude Opus 5.5, effort xhigh.
+   - User time: not read.
+   - Tokens: not read.
+
 ## 2026-12-15 — session `d720d034-a68e-4b87-95c0-7ff4c2c8441f` (SQL database — files 109–111 and arena reviews)
 
 **Model and effort — who did what (from the session record):**
