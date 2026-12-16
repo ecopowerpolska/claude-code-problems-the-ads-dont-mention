@@ -82,6 +82,11 @@ address. What goes out is read before it is pushed.
 - Helper Claude Opus, `pomocnik-high` — “Four codes: full import”.
 - Helper Claude Sonnet, `pomocnik-medium` — “Mistake log: two entries” (this record).
 
+7\. **12:37** — The integration helper made two mistakes in the trial checklist of files 114 and 115 (psql prints `t`, not `true`; a `_odwolanie` call without a cast), so the trial ran a second time and one upload fell apart into two, with an extra trial and 15 minutes of waiting for the WAL archive.
+   - Model and effort: Claude Opus, `pomocnik-high` (integration helper); lead session Claude Opus 5.5, effort xhigh.
+   - User time: about 54 minutes (commit 8433d919 at 12:29:26, verdict of the upload of 115 at 13:23:04, local time).
+   - Tokens: not read.
+
 6\. **12:07** — For the second time in this session I changed the session's working directory with `cd` to the database scripts directory.
    - Model and effort: Claude Opus 5.5, effort xhigh.
    - User time: not read.

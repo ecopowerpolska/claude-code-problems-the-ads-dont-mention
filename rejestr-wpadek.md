@@ -80,6 +80,11 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik Claude Opus, `pomocnik-high` — „Cztery kodeksy: pełny import”.
 - Pomocnik Claude Sonnet, `pomocnik-medium` — „Rejestr wpadek: dwa wpisy” (ten zapis).
 
+7\. **12:37** — Pomocnik integracji dwa razy pomylił się w liście kontroli próby plików 114 i 115 (psql wypisuje `t`, a nie `true`; wywołanie `_odwolanie` bez rzutowania), przez co próba poszła drugi raz, a jedno wgranie rozpadło się na dwa z dodatkową próbą i 15 minutami czekania na archiwum WAL.
+   - Model i effort: Claude Opus, `pomocnik-high` (pomocnik integracji); sesja prowadząca Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: ok. 54 minut (commit 8433d919 o 12:29:26, werdykt wgrania 115 o 13:23:04, czas lokalny).
+   - Tokeny: nie odczytano.
+
 6\. **12:07** — Drugi raz w tej sesji zmieniłem katalog roboczy sesji poleceniem `cd` do katalogu skryptów bazy.
    - Model i effort: Claude Opus 5.5, effort xhigh.
    - Czas użytkownika: nie odczytano.
