@@ -56,7 +56,12 @@ address. What goes out is read before it is pushed.
 **Model and effort — who did what (from the session record):**
 - Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — reconnaissance, arena with Codex, the split window, assignments for the helpers. Entry 1 refers to it.
 - Helper Claude Opus, `pomocnik-high` — “A: engine and drawing of the auction photos”.
-- Helper Claude Opus, `pomocnik-high` — “B: configurator page and export”.
+- Helper Claude Opus, `pomocnik-high` — “B: configurator page and export” (also manufacturer data and acceptance). Entry 2 refers to it.
+
+2\. **12:15** — During acceptance, helper B deleted the panel database setting `aukcja.ostatnie.predkosc` from 12:06, which it had not written itself (most likely the user's last configurator settings), although the assignment allowed deleting only the entries created by its own inspection.
+   - Model and effort: Claude Opus, `pomocnik-high`.
+   - User time: not read.
+   - Tokens: not read.
 
 1\. **10:59** — Asked to describe the work, I delivered a long plan ending with a “for your decision” list and the question “Shall I start?”, although the scope was approved and Codex had already settled the file name — the user had to tell me twice to stop talking and start building.
    - Model and effort: Claude Opus 5.5, effort xhigh.

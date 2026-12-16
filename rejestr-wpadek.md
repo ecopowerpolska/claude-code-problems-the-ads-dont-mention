@@ -54,7 +54,12 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
 - Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — rozpoznanie, arena z Codexem, okno podziału, zlecenia dla pomocników. Wpis 1 dotyczy jej.
 - Pomocnik Claude Opus, `pomocnik-high` — „A: silnik i rysunek zdjęć aukcji”.
-- Pomocnik Claude Opus, `pomocnik-high` — „B: strona konfiguratora i eksport”.
+- Pomocnik Claude Opus, `pomocnik-high` — „B: strona konfiguratora i eksport” (także dane producenta i odbiór). Wpis 2 dotyczy jego.
+
+2\. **12:15** — Pomocnik B przy odbiorze usunął z bazy panelu ustawienie `aukcja.ostatnie.predkosc` z 12:06, którego sam nie zapisał (najpewniej ostatnie ustawienia konfiguratora użytkownika), choć zlecenie pozwalało usuwać tylko wpisy z jego oględzin.
+   - Model i effort: Claude Opus, `pomocnik-high`.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 1\. **10:59** — Na prośbę o opis pracy oddałem długi plan zakończony listą „do Twojej decyzji” i pytaniem „Zaczynam?”, choć zakres był zatwierdzony, a Codex rozstrzygnął już nazwę pliku — użytkownik musiał dwa razy kazać przestać mówić i zacząć budowę.
    - Model i effort: Claude Opus 5.5, effort xhigh.
