@@ -89,6 +89,11 @@ address. What goes out is read before it is pushed.
 - Helper Claude Opus, `pomocnik-high` — “Four codes: full import”.
 - Helper Claude Sonnet, `pomocnik-medium` — “Mistake log: two entries” (this record).
 
+10\. **15:23** — I launched four helpers at once that shared a single test lock on the Z440, so the trial of file 116 failed five times on the busy lock, the user got 7 “NOT GREEN” windows and the user's own measurement was rejected too, and the upload was delayed by more than an hour.
+   - Model and effort: Claude Opus 5.5, effort xhigh.
+   - User time: about 58 minutes (the assignment “Trial and upload of file 116” 15:23:55, the integrator's report of the result at about 16:22, local time).
+   - Tokens: not read.
+
 9\. **15:24** — For the third time in this session I changed the session's working directory with `cd`, this time to the panel directory.
    - Model and effort: Claude Opus 5.5, effort xhigh.
    - User time: not read.

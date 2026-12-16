@@ -87,6 +87,11 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik Claude Opus, `pomocnik-high` — „Cztery kodeksy: pełny import”.
 - Pomocnik Claude Sonnet, `pomocnik-medium` — „Rejestr wpadek: dwa wpisy” (ten zapis).
 
+10\. **15:23** — Puściłem naraz czterech pomocników korzystających z jednej blokady testów na Z440, przez co próba pliku 116 pięć razy padła na zajętej blokadzie, użytkownik dostał 7 okien „NIE ZIELONO” i jego własny pomiar też został odrzucony, a wgranie opóźniło się o ponad godzinę.
+   - Model i effort: Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: ok. 58 minut (zlecenie „Próba i wgranie pliku 116” 15:23:55, meldunek integratora o wyniku ok. 16:22, czas lokalny).
+   - Tokeny: nie odczytano.
+
 9\. **15:24** — Trzeci raz w tej sesji zmieniłem katalog roboczy sesji poleceniem `cd`, tym razem do katalogu panelu.
    - Model i effort: Claude Opus 5.5, effort xhigh.
    - Czas użytkownika: nie odczytano.
