@@ -54,11 +54,16 @@ address. What goes out is read before it is pushed.
 ## 2026-12-16 — session `2ba34cbd-69a5-4940-9cd8-a4eec279250d` (auction photos from disk tests)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — reconnaissance, arena with Codex, the split window, assignments for the helpers. Entries 1 and 3 refer to it.
-- Helper Claude Opus, `pomocnik-high` — “A: engine and drawing of the auction photos”.
+- Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — reconnaissance, arena with Codex, the split window, assignments for the helpers. Entries 1, 3 and 5 refer to it.
+- Helper Claude Opus, `pomocnik-high` — “A: engine and drawing of the auction photos”. Entry 5 refers to it.
 - Helper Claude Opus, `pomocnik-high` — “B: configurator page and export” (also manufacturer data and acceptance). Entries 2 and 3 refer to it.
 - Helper Claude Opus, `pomocnik-high` — “C: rebuild of the processor test tile”. Entry 4 refers to it.
 - Helper Claude Opus, `pomocnik-high` — “D: rebuild of the GPU test tile”.
+
+5\. **18:15** — On the surface-scan auction photo the three main numbers of a good result (0 bad blocks, 0 read errors, 100 % of the surface checked) were drawn in graphite instead of green, against the user's guideline “a good result in green”; my assignment for the executors did not repeat the sentence about colours, and at acceptance I did not put the two photos of the same disk side by side, so the inconsistency with the blue number on the speed photo went unnoticed.
+   - Model and effort: Claude Opus 5.5 session, effort xhigh (assignment and acceptance); the photo engine was written by helper Claude Opus, `pomocnik-high`.
+   - User time: not read.
+   - Tokens: not read.
 
 4\. **15:17** — While checking the look on a mock, helper C overwrote the real Z8 processor layout reading from 07.12 in the live panel cache and had to delete it, so the processor tile shows no diagram until Z8 is read again.
    - Model and effort: helper Claude Opus, `pomocnik-high`.

@@ -52,11 +52,16 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-16 — sesja `2ba34cbd-69a5-4940-9cd8-a4eec279250d` (zdjęcia aukcyjne z testów dysków)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — rozpoznanie, arena z Codexem, okno podziału, zlecenia dla pomocników. Wpisy 1 i 3 dotyczą jej.
-- Pomocnik Claude Opus, `pomocnik-high` — „A: silnik i rysunek zdjęć aukcji”.
+- Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — rozpoznanie, arena z Codexem, okno podziału, zlecenia dla pomocników. Wpisy 1, 3 i 5 dotyczą jej.
+- Pomocnik Claude Opus, `pomocnik-high` — „A: silnik i rysunek zdjęć aukcji”. Wpis 5 dotyczy jego.
 - Pomocnik Claude Opus, `pomocnik-high` — „B: strona konfiguratora i eksport” (także dane producenta i odbiór). Wpisy 2 i 3 dotyczą jego.
 - Pomocnik Claude Opus, `pomocnik-high` — „C: przebudowa kafelka Test procesorów”. Wpis 4 dotyczy jego.
 - Pomocnik Claude Opus, `pomocnik-high` — „D: przebudowa kafelka Test GPU”.
+
+5\. **18:15** — Na zdjęciu aukcyjnym powierzchni trzy główne liczby dobrego wyniku (0 wadliwych bloków, 0 błędów odczytu, 100 % sprawdzonej powierzchni) dostały grafit zamiast zieleni wbrew wytycznej użytkownika „dobry wynik zielenią”; zlecenie dla wykonawców nie powtórzyło zdania o barwach, a przy odbiorze nie zestawiłem obu zdjęć tego samego dysku, więc niespójność z niebieską liczbą na zdjęciu prędkości przeszła niezauważona.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh (zlecenie i odbiór); silnik zdjęć napisał pomocnik Claude Opus, `pomocnik-high`.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 4\. **15:17** — Pomocnik C przy sprawdzaniu wyglądu na atrapie nadpisał w pamięci podręcznej działającego panelu prawdziwy odczyt układu procesorów Z8 z 07.12 i musiał go usunąć, więc kafelek procesorów nie pokazuje schematu, dopóki Z8 nie zostanie odczytany ponownie.
    - Model i effort: pomocnik Claude Opus, `pomocnik-high`.
