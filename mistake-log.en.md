@@ -60,7 +60,7 @@ address. What goes out is read before it is pushed.
 - Helper Claude Opus, `pomocnik-high` — “C: rebuild of the processor test tile”. Entry 4 refers to it.
 - Helper Claude Opus, `pomocnik-high` — “D: rebuild of the GPU test tile”.
 
-5\. **18:15** — On the surface-scan auction photo the three main numbers of a good result (0 bad blocks, 0 read errors, 100 % of the surface checked) were drawn in graphite instead of green, against the user's guideline “a good result in green”; my assignment for the executors did not repeat the sentence about colours, and at acceptance I did not put the two photos of the same disk side by side, so the inconsistency with the blue number on the speed photo went unnoticed.
+5\. **18:15** — On the surface-scan auction photo the three main numbers of a good result (0 bad blocks, 0 read errors, 100 % of the surface checked) were drawn in graphite instead of green, against the user's guideline “a good result in green”; my assignment for the executors did not repeat the sentence about colours, and at acceptance I did not put the two photos of the same disk side by side, so the inconsistency with the blue number on the speed photo went unnoticed; after the explanation the user wrote: “You had clear guidelines on which colours to use. Why (…) do you keep making mistakes like this that cause excessive token use?” — fix: the three numbers are green (`Uklad.php`, `komorkiPowierzchni()`).
    - Model and effort: Claude Opus 5.5 session, effort xhigh (assignment and acceptance); the photo engine was written by helper Claude Opus, `pomocnik-high`.
    - User time: not read.
    - Tokens: not read.

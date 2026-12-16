@@ -58,7 +58,7 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik Claude Opus, `pomocnik-high` — „C: przebudowa kafelka Test procesorów”. Wpis 4 dotyczy jego.
 - Pomocnik Claude Opus, `pomocnik-high` — „D: przebudowa kafelka Test GPU”.
 
-5\. **18:15** — Na zdjęciu aukcyjnym powierzchni trzy główne liczby dobrego wyniku (0 wadliwych bloków, 0 błędów odczytu, 100 % sprawdzonej powierzchni) dostały grafit zamiast zieleni wbrew wytycznej użytkownika „dobry wynik zielenią”; zlecenie dla wykonawców nie powtórzyło zdania o barwach, a przy odbiorze nie zestawiłem obu zdjęć tego samego dysku, więc niespójność z niebieską liczbą na zdjęciu prędkości przeszła niezauważona.
+5\. **18:15** — Na zdjęciu aukcyjnym powierzchni trzy główne liczby dobrego wyniku (0 wadliwych bloków, 0 błędów odczytu, 100 % sprawdzonej powierzchni) dostały grafit zamiast zieleni wbrew wytycznej użytkownika „dobry wynik zielenią”; zlecenie dla wykonawców nie powtórzyło zdania o barwach, a przy odbiorze nie zestawiłem obu zdjęć tego samego dysku, więc niespójność z niebieską liczbą na zdjęciu prędkości przeszła niezauważona; po wyjaśnieniu użytkownik napisał: „Przecież miałeś jasne wytyczne, jakie barwy mają być użyte. Dlaczego (…) znowu robisz takie błędy, które powodują nadmierne zużycie tokenów?” — poprawka: trzy liczby zielone (`Uklad.php`, `komorkiPowierzchni()`).
    - Model i effort: sesja Claude Opus 5.5, effort xhigh (zlecenie i odbiór); silnik zdjęć napisał pomocnik Claude Opus, `pomocnik-high`.
    - Czas użytkownika: nie odczytano.
    - Tokeny: nie odczytano.
