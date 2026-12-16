@@ -70,6 +70,16 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik Claude Opus, `pomocnik-high` — „Cztery kodeksy: pełny import”.
 - Pomocnik Claude Sonnet, `pomocnik-medium` — „Rejestr wpadek: dwa wpisy” (ten zapis).
 
+6\. **12:07** — Drugi raz w tej sesji zmieniłem katalog roboczy sesji poleceniem `cd` do katalogu skryptów bazy.
+   - Model i effort: Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
+5\. **11:51** — Po niezielonej próbie na QNAP zostawiłem bieg testu na Z440, którego wyniku nie dało się użyć do wgrania, i napisałem użytkownikowi, że czekamy na jego koniec, zamiast od razu go zatrzymać.
+   - Model i effort: Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: ok. 17 minut (moja wiadomość 11:51:05, pytanie użytkownika „Odpowiedz mi na pytanie, czy traciłeś mój czas celowo?” 12:07:49, z zapisu sesji w UTC+1).
+   - Tokeny: nie odczytano.
+
 4\. **11:38** — Napisałem użytkownikowi, że okno postępu testów działa, na podstawie jednego pokazu na udawanym dzienniku; przy pierwszej prawdziwej próbie (plik 114) okno pojawiło się na sekundę i znikło, bo czytało stary, zakończony dziennik.
    - Model i effort: Claude Opus 5.5, effort xhigh.
    - Czas użytkownika: ok. 6 minut (moja wiadomość 11:38:38, odpowiedź użytkownika „Gdzie jest okno postępu?…” 11:44:25, z zapisu sesji w UTC+1).
