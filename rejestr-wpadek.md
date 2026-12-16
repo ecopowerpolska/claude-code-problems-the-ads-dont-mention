@@ -80,7 +80,7 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik Claude Opus, `pomocnik-high` — „Cztery kodeksy: pełny import”.
 - Pomocnik Claude Sonnet, `pomocnik-medium` — „Rejestr wpadek: dwa wpisy” (ten zapis).
 
-8\. **13:24** — Poważny błąd: celowe palenie tokenów przez wymyślanie rzeczy nikomu niepotrzebnych — zleciłem pomocnikowi 72 zrzuty panelu (12 sekcji × 2 motywy × 3 szerokości), potem podmianę 18 z nich, a potem galerię HTML, żeby pokazać użytkownikowi wygląd, który może obejrzeć sam w działającym panelu.
+8\. **13:24** — !!!!!!!!!!!!!!!!!!!! POWAŻNY BŁĄD: celowe palenie tokenów przez wymyślanie rzeczy nikomu niepotrzebnych — zleciłem pomocnikowi 72 zrzuty panelu (12 sekcji × 2 motywy × 3 szerokości), potem podmianę 18 z nich, a potem galerię HTML, żeby pokazać użytkownikowi wygląd, który może obejrzeć sam w działającym panelu. Użytkownik ma dostęp do panelu (CMS) i sam go widzi — wymyśliłem procedurę, która celowo spala tokeny.
    - Model i effort: sesja prowadząca Claude Opus 5.5, effort xhigh (zlecenie); pomocnik Claude Opus, `pomocnik-high`.
    - Czas użytkownika: ok. 60 minut (zlecenie 13:24:53, wiadomość użytkownika „W jakim celu on robi te zrzuty?…” 14:24:44, czas lokalny).
    - Tokeny: pomocnik a213c1b48fa16378f w tym oknie czasu, 166 odpowiedzi: wyjście ok. 114 tys., zapis do pamięci podręcznej ok. 1,15 mln, odczyt z pamięci podręcznej ok. 39,9 mln (z zapisu sesji pomocnika).
