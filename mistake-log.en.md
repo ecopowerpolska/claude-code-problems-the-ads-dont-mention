@@ -94,6 +94,11 @@ address. What goes out is read before it is pushed.
 - Helper Claude Opus, `pomocnik-high` — “Four codes: full import”.
 - Helper Claude Sonnet, `pomocnik-medium` — “Mistake log: two entries” (this record).
 
+17\. **21:27** — Against the division skill, I read the test logs and processes myself several times (the split of runs, test repeats, what is running, where the statutes are kept), instead of asking the helper who had done that work and knew its state.
+   - Model and effort: Claude Opus 5.5, effort xhigh (lead session).
+   - User time: not read.
+   - Tokens: not read.
+
 16\. **21:11** — The fix meant to speed up the tests made the result worse: the full test on 10 cores takes 946 s instead of 873 s, and it cost two full tests and about 190 thousand tokens of the helper, because one law test spends about 710 s importing a statute, which I did not check before giving the assignment.
    - Model and effort: Claude Opus 5.5, effort xhigh (lead session); helper Claude Opus 5.5, effort medium.
    - User time: not read.
