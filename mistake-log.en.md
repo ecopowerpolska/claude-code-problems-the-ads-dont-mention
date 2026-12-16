@@ -72,6 +72,11 @@ address. What goes out is read before it is pushed.
 - Helper Claude Opus, `pomocnik-high` — “Four codes: full import”.
 - Helper Claude Sonnet, `pomocnik-medium` — “Mistake log: two entries” (this record).
 
+4\. **11:38** — I told the user that the test progress window works, based on a single demonstration on a mock log; at the first real trial (file 114) the window appeared for a second and vanished, because it was reading an old, finished log.
+   - Model and effort: Claude Opus 5.5, effort xhigh.
+   - User time: about 6 minutes (my message 11:38:38, the user's reply “Where is the progress window?…” 11:44:25, from the session record in UTC+1).
+   - Tokens: not read.
+
 3\. **11:41** — I twice asked the user about decisions II.15 and II.16 (accounts in the panel, retention periods) already adopted on 2026-12-11 and recorded in the panel and the panel instructions, because I relied on an outdated task list instead of checking the record, and about the method of deletion after retention, which standard practice settles.
    - Model and effort: Claude Opus 5.5, effort xhigh.
    - User time: about 82 minutes (first question 10:18:41, the user's reply “We already settled this…” 11:41:08, from the session record in UTC+1; other work was also going on in that time).
