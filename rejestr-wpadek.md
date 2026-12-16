@@ -92,6 +92,11 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik Claude Opus, `pomocnik-high` — „Cztery kodeksy: pełny import”.
 - Pomocnik Claude Sonnet, `pomocnik-medium` — „Rejestr wpadek: dwa wpisy” (ten zapis).
 
+16\. **21:11** — Naprawa przyspieszenia testów pogorszyła wynik: pełny test na 10 rdzeniach trwa 946 s zamiast 873 s, a poszły na to dwa pełne testy i ok. 190 tys. tokenów pomocnika, bo jeden test prawa przez ok. 710 s importuje ustawę, czego nie sprawdziłem przed zleceniem.
+   - Model i effort: Claude Opus 5.5, effort xhigh (sesja prowadząca); pomocnik Claude Opus 5.5, effort medium.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: ok. 190 tys. pomocnika (z powiadomienia o zakończeniu); sesji prowadzącej nie odczytano.
+
 15\. **18:28** — Opisałem użytkownikowi naprawę testów niejasnym zwrotem „rozłożonych po czasie pojedynczych testów”, który brzmiał jak liczenie po kolei, zamiast napisać wprost, że 10 rdzeni liczy jeden test jednocześnie.
    - Model i effort: Claude Opus 5.5, effort xhigh (sesja prowadząca).
    - Czas użytkownika: nie odczytano.

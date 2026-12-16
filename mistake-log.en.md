@@ -94,6 +94,11 @@ address. What goes out is read before it is pushed.
 - Helper Claude Opus, `pomocnik-high` — “Four codes: full import”.
 - Helper Claude Sonnet, `pomocnik-medium` — “Mistake log: two entries” (this record).
 
+16\. **21:11** — The fix meant to speed up the tests made the result worse: the full test on 10 cores takes 946 s instead of 873 s, and it cost two full tests and about 190 thousand tokens of the helper, because one law test spends about 710 s importing a statute, which I did not check before giving the assignment.
+   - Model and effort: Claude Opus 5.5, effort xhigh (lead session); helper Claude Opus 5.5, effort medium.
+   - User time: not read.
+   - Tokens: about 190 thousand of the helper (from the completion notification); the lead session's not read.
+
 15\. **18:28** — I described the test fix to the user with the unclear phrase “individual tests spread over time”, which sounded like counting one after another, instead of saying plainly that 10 cores compute one test at the same time.
    - Model and effort: Claude Opus 5.5, effort xhigh (lead session).
    - User time: not read.
