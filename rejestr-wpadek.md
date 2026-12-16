@@ -87,6 +87,11 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik Claude Opus, `pomocnik-high` — „Cztery kodeksy: pełny import”.
 - Pomocnik Claude Sonnet, `pomocnik-medium` — „Rejestr wpadek: dwa wpisy” (ten zapis).
 
+12\. **18:08** — Podałem użytkownikowi niesprawdzone przypuszczenie pomocnika, że szukanie słowa w CBOSA nie działa, i radziłem filtrować tematem zamiast słowem; sprawdzenie trzema żądaniami pokazało, że szukanie działa, tylko obejmuje całą treść z odmianą.
+   - Model i effort: Claude Opus 5.5, effort xhigh (sesja prowadząca).
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
 11\. **15:25** — Podałem użytkownikowi siedem adresów do oceny panelu z portem 8000 wziętym z pliku `.env` (`APP_URL`), choć panel działa pod `127.0.0.1:8097`, co było widać na jego zrzutach ekranu.
    - Model i effort: Claude Opus 5.5, effort xhigh.
    - Czas użytkownika: nie odczytano.

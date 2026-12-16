@@ -89,6 +89,11 @@ address. What goes out is read before it is pushed.
 - Helper Claude Opus, `pomocnik-high` — “Four codes: full import”.
 - Helper Claude Sonnet, `pomocnik-medium` — “Mistake log: two entries” (this record).
 
+12\. **18:08** — I passed on to the user a helper's unverified supposition that word search in CBOSA does not work, and advised filtering by topic instead of by word; checking with three requests showed that the search works, but covers the whole text with inflection.
+   - Model and effort: Claude Opus 5.5, effort xhigh (lead session).
+   - User time: not read.
+   - Tokens: not read.
+
 11\. **15:25** — I gave the user seven addresses for assessing the panel with port 8000 taken from the `.env` file (`APP_URL`), although the panel runs at `127.0.0.1:8097`, which was visible in the user's screenshots.
    - Model and effort: Claude Opus 5.5, effort xhigh.
    - User time: not read.
