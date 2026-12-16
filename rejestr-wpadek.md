@@ -92,6 +92,11 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik Claude Opus, `pomocnik-high` — „Cztery kodeksy: pełny import”.
 - Pomocnik Claude Sonnet, `pomocnik-medium` — „Rejestr wpadek: dwa wpisy” (ten zapis).
 
+13\. **18:19** — Przyjąłem i zameldowałem zrównoleglenie testów na Z440 bez sprawdzenia rozkładu czasu między przebiegami: jeden moduł trwa 816 s z 873 s całego testu, pięć z sześciu przebiegów stoi bezczynnie po ok. 100 s, a przyczynę słabego przyspieszenia opisałem użytkownikowi ogólnikowo.
+   - Model i effort: Claude Opus 5.5, effort xhigh (sesja prowadząca).
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
 12\. **18:08** — Podałem użytkownikowi niesprawdzone przypuszczenie pomocnika, że szukanie słowa w CBOSA nie działa, i radziłem filtrować tematem zamiast słowem; sprawdzenie trzema żądaniami pokazało, że szukanie działa, tylko obejmuje całą treść z odmianą.
    - Model i effort: Claude Opus 5.5, effort xhigh (sesja prowadząca).
    - Czas użytkownika: nie odczytano.

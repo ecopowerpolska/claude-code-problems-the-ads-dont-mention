@@ -94,6 +94,11 @@ address. What goes out is read before it is pushed.
 - Helper Claude Opus, `pomocnik-high` — “Four codes: full import”.
 - Helper Claude Sonnet, `pomocnik-medium` — “Mistake log: two entries” (this record).
 
+13\. **18:19** — I accepted and reported the parallelisation of tests on the Z440 without checking how time was spread between the runs: one module takes 816 s of the 873 s of the whole test, five of the six runs sit idle after about 100 s, and I described the cause of the poor speed-up to the user only in general terms.
+   - Model and effort: Claude Opus 5.5, effort xhigh (lead session).
+   - User time: not read.
+   - Tokens: not read.
+
 12\. **18:08** — I passed on to the user a helper's unverified supposition that word search in CBOSA does not work, and advised filtering by topic instead of by word; checking with three requests showed that the search works, but covers the whole text with inflection.
    - Model and effort: Claude Opus 5.5, effort xhigh (lead session).
    - User time: not read.
