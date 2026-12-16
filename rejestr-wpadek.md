@@ -49,6 +49,18 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 ---
 
+## 2026-12-16 — sesja `2ba34cbd-69a5-4940-9cd8-a4eec279250d` (zdjęcia aukcyjne z testów dysków)
+
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — rozpoznanie, arena z Codexem, okno podziału, zlecenia dla pomocników. Wpis 1 dotyczy jej.
+- Pomocnik Claude Opus, `pomocnik-high` — „A: silnik i rysunek zdjęć aukcji”.
+- Pomocnik Claude Opus, `pomocnik-high` — „B: strona konfiguratora i eksport”.
+
+1\. **10:59** — Na prośbę o opis pracy oddałem długi plan zakończony listą „do Twojej decyzji” i pytaniem „Zaczynam?”, choć zakres był zatwierdzony, a Codex rozstrzygnął już nazwę pliku — użytkownik musiał dwa razy kazać przestać mówić i zacząć budowę.
+   - Model i effort: Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: ok. 18 minut (plan 10:59:28, odpowiedź użytkownika 11:17:06, ponowne polecenie 11:19:03).
+   - Tokeny: nie odczytano.
+
 ## 2026-12-16 — sesja `1c708634-c334-4012-bc77-77bfbe9d60b2` (baza SQL — kolejne punkty planu)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**

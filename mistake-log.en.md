@@ -51,6 +51,18 @@ address. What goes out is read before it is pushed.
 
 ---
 
+## 2026-12-16 — session `2ba34cbd-69a5-4940-9cd8-a4eec279250d` (auction photos from disk tests)
+
+**Model and effort — who did what (from the session record):**
+- Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — reconnaissance, arena with Codex, the split window, assignments for the helpers. Entry 1 refers to it.
+- Helper Claude Opus, `pomocnik-high` — “A: engine and drawing of the auction photos”.
+- Helper Claude Opus, `pomocnik-high` — “B: configurator page and export”.
+
+1\. **10:59** — Asked to describe the work, I delivered a long plan ending with a “for your decision” list and the question “Shall I start?”, although the scope was approved and Codex had already settled the file name — the user had to tell me twice to stop talking and start building.
+   - Model and effort: Claude Opus 5.5, effort xhigh.
+   - User time: about 18 minutes (plan 10:59:28, user reply 11:17:06, repeated instruction 11:19:03).
+   - Tokens: not read.
+
 ## 2026-12-16 — session `1c708634-c334-4012-bc77-77bfbe9d60b2` (SQL database — next points of the plan)
 
 **Model and effort — who did what (from the session record):**
