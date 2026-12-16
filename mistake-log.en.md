@@ -94,6 +94,11 @@ address. What goes out is read before it is pushed.
 - Helper Claude Opus, `pomocnik-high` — “Four codes: full import”.
 - Helper Claude Sonnet, `pomocnik-medium` — “Mistake log: two entries” (this record).
 
+18\. **22:04** — I gave the user an estimate of 100–150 thousand tokens for fixing the tests and a ceiling of 150 thousand for the import helper, and the helpers used 230,095 and 351,931 tokens (ceiling exceeded 2.3×, because I sent the stop condition only after the work had started).
+   - Model and effort: lead session Claude Opus 5.5, effort xhigh; helper aed54ae5e1cdc87a9 Claude Opus 5.5, `pomocnik-medium` (“Test progress window on the Z440”); helper a5c490c4a9a6028aa Claude Opus 5.5, `pomocnik-high` (“Four codes: full import”).
+   - User time: not read.
+   - Tokens: 230,095 + 351,931 tokens of the helpers.
+
 17\. **21:27** — Against the division skill, I read the test logs and processes myself several times (the split of runs, test repeats, what is running, where the statutes are kept), instead of asking the helper who had done that work and knew its state.
    - Model and effort: Claude Opus 5.5, effort xhigh (lead session).
    - User time: not read.

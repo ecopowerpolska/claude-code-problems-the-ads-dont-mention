@@ -92,6 +92,11 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik Claude Opus, `pomocnik-high` — „Cztery kodeksy: pełny import”.
 - Pomocnik Claude Sonnet, `pomocnik-medium` — „Rejestr wpadek: dwa wpisy” (ten zapis).
 
+18\. **22:04** — Podałem użytkownikowi szacunek 100–150 tys. tokenów na naprawę testów i pułap 150 tys. dla pomocnika od importu, a pomocnicy zużyli 230 095 i 351 931 tokenów (pułap przekroczony 2,3×, bo warunek stopu wysłałem dopiero po starcie pracy).
+   - Model i effort: sesja prowadząca Claude Opus 5.5, effort xhigh; pomocnik aed54ae5e1cdc87a9 Claude Opus 5.5, `pomocnik-medium` („Okno postępu testów na Z440”); pomocnik a5c490c4a9a6028aa Claude Opus 5.5, `pomocnik-high` („Cztery kodeksy: pełny import”).
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: 230 095 + 351 931 tokenów pomocników.
+
 17\. **21:27** — Wbrew skillowi podziału kilka razy sam odczytywałem dzienniki i procesy testów (podział przebiegów, powtórki testów, co biegnie, gdzie leżą akty), zamiast zapytać pomocnika, który tę pracę wykonał i znał jej stan.
    - Model i effort: Claude Opus 5.5, effort xhigh (sesja prowadząca).
    - Czas użytkownika: nie odczytano.
