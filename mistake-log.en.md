@@ -61,6 +61,11 @@ address. What goes out is read before it is pushed.
 - Helper 4: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — test 119 without `sleep`, cleanup of test directories.
 - Helper 5: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — `FOR KEY SHARE` section lock in the pipeline and retrying the section insert.
 
+22\. **13:46** — In the "who backs what" table I credited Codex online with backing the move of the importers' write functions into file 127, although it only wrote "when deploying them", and the functions belong to stage 6 of the plan.
+   - Model and effort: Claude Opus 5.5 session, effort xhigh.
+   - User's time: not read.
+   - Tokens: not read.
+
 21\. **13:43** — In the order for file 127 I told the helper not to deploy the write functions for the importers, although the table the user approved said they go into 127.
    - Model and effort: Claude Opus 5.5 session, effort xhigh.
    - User's time: not read.

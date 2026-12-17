@@ -59,6 +59,11 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 4: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — test 119 bez `sleep`, sprzątanie katalogów testu.
 - Pomocnik 5: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — blokada sekcji `FOR KEY SHARE` w potoku i ponowienie wstawienia sekcji.
 
+22\. **13:46** — W tabeli „kto za czym” przypisałem Codexowi online poparcie dla przeniesienia funkcji zapisu importerów do pliku 127, choć napisał tylko „przy ich wdrażaniu”, a funkcje należą do etapu 6 planu.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
 21\. **13:43** — W zleceniu pliku 127 kazałem pomocnikowi nie wdrażać funkcji zapisu dla importerów, choć w tabeli zatwierdzonej przez użytkownika napisałem, że wchodzą do 127.
    - Model i effort: sesja Claude Opus 5.5, effort xhigh.
    - Czas użytkownika: nie odczytano.
