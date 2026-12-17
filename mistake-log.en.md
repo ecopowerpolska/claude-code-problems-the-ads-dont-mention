@@ -57,12 +57,12 @@ address. What goes out is read before it is pushed.
 - Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — reading the state of the SQL database, the split window. Entry 1 refers to it.
 - Helpers: none was started.
 
-5\. **10:27** — I wrote the untruth that nobody knows where the excess units in the four codes come from, although the previous session had recorded the cause (units of the old split: 46, 36, 89 and 152), and I put that question to the arena.
+5\. **10:23** — I wrote the untruth that nobody knows where the excess units in the four codes come from, although the previous session had recorded the cause (units of the old split: 46, 36, 89 and 152), and I put that question to the arena.
    - Model and effort: Claude Opus 5.5 session, effort xhigh.
    - User's time: not read.
    - Tokens: not read.
 
-4\. **10:21** — Without an explicit instruction I sent the local Codex a broad assignment to read five code files and 13 exports, instead of a ready file with a question about where to look for which error.
+4\. **10:20** — Without an explicit instruction I sent the local Codex a broad assignment to read five code files and 13 exports, instead of a ready file with a question about where to look for which error.
    - Model and effort: Claude Opus 5.5 session, effort xhigh.
    - User's time: not read.
    - Tokens: not read.
