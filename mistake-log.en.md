@@ -61,6 +61,11 @@ address. What goes out is read before it is pushed.
 - Helper 4: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — test 119 without `sleep`, cleanup of test directories.
 - Helper 5: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — `FOR KEY SHARE` section lock in the pipeline and retrying the section insert.
 
+23\. **14:01** — I sized Cloudflare R2 storage for "30 daily copies", a number I made up without a source, instead of checking the current retention (Lexar 14 copies, GitHub only the newest).
+   - Model and effort: Claude Opus 5.5 session, effort xhigh.
+   - User's time: not read.
+   - Tokens: not read.
+
 22\. **13:46** — In the "who backs what" table I credited Codex online with backing the move of the importers' write functions into file 127, although it only wrote "when deploying them", and the functions belong to stage 6 of the plan.
    - Model and effort: Claude Opus 5.5 session, effort xhigh.
    - User's time: not read.
