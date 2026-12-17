@@ -51,6 +51,17 @@ address. What goes out is read before it is pushed.
 
 ---
 
+## 2026-12-17 — session `c11f7a23-74bb-4c21-8c60-b9e26e7b0c5b` (SQL database — further work)
+
+**Model and effort — who did what (from the session record):**
+- Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — reading the state of the SQL database, the split window. Entry 1 refers to it.
+- Helpers: none was started.
+
+1\. **10:07** — I did not answer the user's question about where the work had stopped and what was left unfinished; instead I went straight to starting helpers and did not write in points what exactly I was doing.
+   - Model and effort: Claude Opus 5.5 session, effort xhigh.
+   - User's time: about 5 min (10:02–10:07), until the user interrupted the work.
+   - Tokens: from the session record — output about 17.4 thousand, cache read about 3.05 million, cache write about 205 thousand.
+
 ## 2026-12-16 — session `2ba34cbd-69a5-4940-9cd8-a4eec279250d` (auction photos from disk tests)
 
 **Model and effort — who did what (from the session record):**

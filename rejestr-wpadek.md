@@ -49,6 +49,17 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 ---
 
+## 2026-12-17 — sesja `c11f7a23-74bb-4c21-8c60-b9e26e7b0c5b` (baza SQL — dalsza praca)
+
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — odczyt stanu bazy SQL, okno podziału. Wpis 1 dotyczy jej.
+- Pomocnicy: żaden nie został uruchomiony.
+
+1\. **10:07** — Na pytanie użytkownika, na czym stanęła praca i czego nie dokończono, nie odpowiedziałem, tylko od razu zacząłem uruchamiać pomocników i nie napisałem w punktach, co dokładnie robię.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: ok. 5 min (10:02–10:07), do przerwania pracy przez użytkownika.
+   - Tokeny: z zapisu sesji — wyjście ok. 17,4 tys., odczyt z pamięci podręcznej ok. 3,05 mln, zapis do niej ok. 205 tys.
+
 ## 2026-12-16 — sesja `2ba34cbd-69a5-4940-9cd8-a4eec279250d` (zdjęcia aukcyjne z testów dysków)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
