@@ -41,9 +41,9 @@ Working copy of the repository: `~/.local/share/potwor/problemy-z-claude-o-ktory
 (commit author: the account with GitHub's substitute address, without the name and private email address).
 
 **7. After EVERY entry, in the same turn:** (a) the entry at the top of the session's section in this file; (b) the same entry translated
-in the same place of `mistake-log.en.md`; (c) a copy of this file to `rejestr-wpadek.md` in the working copy; (d) `git add` of the three files
-by name, commit, `git push`; (e) a check without logging in: the number of entries (`grep -c -E '^[0-9]+\\?\. \*\*'`)
-in the Polish and English versions on GitHub equals the number in this file. A change to this header = the same change
+in the same place of `mistake-log.en.md`; (c) `python3 -I potwor/scripts/wpadka.py publikuj <8 characters of the session>:<no.>` — checks,
+plan and diff; the diff is read (point 8); (d) the same with `--wykonaj --plan <SHA256 from the plan>` — the script makes the Polish copy,
+the commit, the push and the public check; (e) `wpadka.py sprawdz <ID>` gives "Werdykt: ZGODNE" and equal entry counts. A change to this header = the same change
 in the header of `mistake-log.en.md`.
 
 **8. What must not be published:** values of secrets, passwords, keys, customer data, the user's name and email

@@ -39,9 +39,9 @@ Kopia robocza repozytorium: `~/.local/share/potwor/problemy-z-claude-o-ktorych-r
 (autor commitów: konto z adresem zastępczym GitHuba, bez imienia i prywatnego adresu e-mail).
 
 **7. Po KAŻDYM wpisie, w tej samej turze:** (a) wpis na górze sekcji sesji w tym pliku; (b) ten sam wpis przetłumaczony
-w tym samym miejscu `mistake-log.en.md`; (c) kopia tego pliku do `rejestr-wpadek.md` w kopii roboczej; (d) `git add` trzech plików
-po nazwach, commit, `git push`; (e) kontrola bez logowania: liczba wpisów (`grep -c -E '^[0-9]+\\?\. \*\*'`)
-w wersji polskiej i angielskiej na GitHubie równa liczbie w tym pliku. Zmiana tego nagłówka = ta sama zmiana
+w tym samym miejscu `mistake-log.en.md`; (c) `python3 -I potwor/scripts/wpadka.py publikuj <8 znaków sesji>:<nr>` — kontrole,
+plan i diff; diff czytasz (pkt 8); (d) to samo z `--wykonaj --plan <SHA256 z planu>` — kopię polską, commit, push i odczyt
+publiczny robi skrypt; (e) `wpadka.py sprawdz <ID>` daje „Werdykt: ZGODNE” i równe liczby wpisów. Zmiana tego nagłówka = ta sama zmiana
 w nagłówku `mistake-log.en.md`.
 
 **8. Czego nie wolno publikować:** wartości sekretów, haseł, kluczy, danych klientów, imienia i adresu e-mail
