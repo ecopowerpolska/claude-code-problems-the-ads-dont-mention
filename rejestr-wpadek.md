@@ -55,6 +55,16 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — odczyt stanu bazy SQL, okno podziału. Wpis 1 dotyczy jej.
 - Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort medium (`pomocnik-medium`) — zmiana adaptera prawa (podtiret, preambuła) i szkic pliku SQL 124.
 
+9\. **10:55** — Streściłem użytkownikowi wiadomość Codexa lokalnego jako „sprostowanie liter” po przeczytaniu tylko jej pierwszych 600 znaków.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
+8\. **10:49** — W odpowiedziach Codexa lokalnego z 10:43 i 10:49 były obce znaki (chińskie wtrącenia), a ja nie poprosiłem nadawcy o powtórzenie tych zdań, jak każe skill areny, tylko czytałem je po swojemu.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
 7\. **10:31** — Dopisałem do skilla bazy SQL bez zgody użytkownika zdanie, którego nie zlecił (o punkcie głównego planu w każdym meldunku); cofnąłem je w tej samej minucie.
    - Model i effort: sesja Claude Opus 5.5, effort xhigh.
    - Czas użytkownika: nie odczytano.
