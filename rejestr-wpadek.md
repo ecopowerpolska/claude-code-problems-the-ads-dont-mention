@@ -67,6 +67,11 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 12: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — trzecia runda poprawek `wpadka.py` i `zlecenie-recenzja.py` (wybór użytkownika po dwóch rundach pomocnika 10).
 - Pomocnik 13: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — poprawki `przebieg.py` po ocenie `ef17939c` (wybór użytkownika zamiast pomocnika 9).
 
+33\. **21:14** — Napisałem użytkownikowi, że Codex wyczerpał limit i stoi, choć widziałem tylko 1% limitu i brak napisu „Working” w trzech ostatnich wierszach okna, a Codex pracował.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
 32\. **21:13** — Na pytanie, za ile skrypty będą gotowe, podałem termin „około 40 minut, ok. 22:00” dla pisania przez Antigravity, którego nie oparłem na żadnym pomiarze, czyli zmyśliłem go.
    - Model i effort: sesja Claude Opus 5.5, effort xhigh.
    - Czas użytkownika: nie odczytano.
