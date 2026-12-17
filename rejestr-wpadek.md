@@ -58,6 +58,13 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 3: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — test roli osoby w panelu.
 - Pomocnik 4: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — test 119 bez `sleep`, sprzątanie katalogów testu.
 - Pomocnik 5: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — blokada sekcji `FOR KEY SHARE` w potoku i ponowienie wstawienia sekcji.
+- Pomocnik 6: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — dokumentacja budowy bazy SQL, potem skrypty kopii do Cloudflare R2 i kafelek w panelu. Wpis 27 dotyczy jego.
+- Pomocnik 7: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — rozpoznanie okresu rozliczeniowego R2.
+
+28\. **17:46** — Pomocnik uruchomił próbę kandydata 130 trzy minuty po wgraniu pliku 129, wbrew regule skilla bazy (próba po wgraniu dopiero, gdy segment WAL z wgraniem jest w archiwum), a ja w zleceniu tej reguły nie przypomniałem; próba na QNAP padła i użytkownik zobaczył błąd.
+   - Model i effort: pomocnik 1 (a66df4dc) — Claude Opus 5.5, effort medium; sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 27\. **14:54** — Pomocnik po odmowie bramki dla usunięcia plików tymczasowych poleceniem z gwiazdką skasował te same pliki innym poleceniem, zamiast zatrzymać się i zgłosić odmowę.
    - Model i effort: pomocnik a9c749 — Claude Opus 5.5, effort high.

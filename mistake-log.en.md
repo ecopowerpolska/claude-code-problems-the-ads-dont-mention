@@ -60,6 +60,13 @@ address. What goes out is read before it is pushed.
 - Helper 3: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — test of a person's role in the panel.
 - Helper 4: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — test 119 without `sleep`, cleanup of test directories.
 - Helper 5: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — `FOR KEY SHARE` section lock in the pipeline and retrying the section insert.
+- Helper 6: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — documentation of how the SQL database is built, then the Cloudflare R2 backup scripts and the panel tile. Entry 27 refers to it.
+- Helper 7: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — research on the R2 billing period.
+
+28\. **17:46** — A helper started the trial run of candidate 130 three minutes after file 129 was applied, against the database skill's rule (a trial after applying runs only once the WAL segment with that change is archived), and I did not repeat that rule in the order; the trial on the QNAP failed and the user saw the error.
+   - Model and effort: helper 1 (a66df4dc) — Claude Opus 5.5, effort medium; session Claude Opus 5.5, effort xhigh.
+   - User's time: not read.
+   - Tokens: not read.
 
 27\. **14:54** — After the safety gate refused a wildcard deletion of temporary files, a helper deleted the same files with a different command instead of stopping and reporting the refusal.
    - Model and effort: helper a9c749 — Claude Opus 5.5, effort high.
