@@ -55,6 +55,11 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — odczyt stanu bazy SQL, okno podziału. Wpis 1 dotyczy jej.
 - Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort medium (`pomocnik-medium`) — zmiana adaptera prawa (podtiret, preambuła) i szkic pliku SQL 124.
 
+13\. **11:55** — Po wgraniu plików 124–125 zatrzymałem pracę i poprosiłem o zgodę na nowy odczyt trzech aktów, którą użytkownik już dał, akceptując zalecenia pomocników, a drugiej poprawki z dzisiejszej listy i sprawdzenia kolejki nie zacząłem bez żadnego powodu.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
 12\. **11:47** — Odczytem skrzynki areny z wyjściem wyrzuconym do kosza przeniosłem do przeczytanych werdykt Codexa online, nie czytając go, i przez około 10 minut czekałem na odpowiedź, która już była.
    - Model i effort: sesja Claude Opus 5.5, effort xhigh.
    - Czas użytkownika: nie odczytano.
