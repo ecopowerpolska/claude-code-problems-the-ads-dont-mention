@@ -67,6 +67,11 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 12: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — trzecia runda poprawek `wpadka.py` i `zlecenie-recenzja.py` (wybór użytkownika po dwóch rundach pomocnika 10).
 - Pomocnik 13: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — poprawki `przebieg.py` po ocenie `ef17939c` (wybór użytkownika zamiast pomocnika 9).
 
+32\. **21:13** — Na pytanie, za ile skrypty będą gotowe, podałem termin „około 40 minut, ok. 22:00” dla pisania przez Antigravity, którego nie oparłem na żadnym pomiarze, czyli zmyśliłem go.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
 31\. **20:29** — Użytkownik kazał wysłać zadanie Codexowi online, a ja zamiast wysłać zatrzymałem się na pytaniu o projekt roboczy w Piaskownicy i dwa razy pytałem, przez co zadanie nie poszło przez ok. 25 minut.
    - Model i effort: sesja Claude Opus 5.5, effort xhigh.
    - Czas użytkownika: ok. 25 minut.
