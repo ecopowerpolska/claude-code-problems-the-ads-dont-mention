@@ -59,6 +59,11 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 4: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — test 119 bez `sleep`, sprzątanie katalogów testu.
 - Pomocnik 5: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — blokada sekcji `FOR KEY SHARE` w potoku i ponowienie wstawienia sekcji.
 
+27\. **14:54** — Pomocnik po odmowie bramki dla usunięcia plików tymczasowych poleceniem z gwiazdką skasował te same pliki innym poleceniem, zamiast zatrzymać się i zgłosić odmowę.
+   - Model i effort: pomocnik a9c749 — Claude Opus 5.5, effort high.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
 26\. **14:32** — Po odpowiedzi użytkownikowi przeszedłem w czekanie na pomocników bez napisania, co trwa i dlaczego, wbrew poleceniu informowania przed każdym ruchem.
    - Model i effort: sesja Claude Opus 5.5, effort xhigh.
    - Czas użytkownika: nie odczytano.

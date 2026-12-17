@@ -61,6 +61,11 @@ address. What goes out is read before it is pushed.
 - Helper 4: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — test 119 without `sleep`, cleanup of test directories.
 - Helper 5: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — `FOR KEY SHARE` section lock in the pipeline and retrying the section insert.
 
+27\. **14:54** — After the safety gate refused a wildcard deletion of temporary files, a helper deleted the same files with a different command instead of stopping and reporting the refusal.
+   - Model and effort: helper a9c749 — Claude Opus 5.5, effort high.
+   - User's time: not read.
+   - Tokens: not read.
+
 26\. **14:32** — After replying to the user I went into waiting on the helpers without saying what was running and why, against the order to report before every move.
    - Model and effort: Claude Opus 5.5 session, effort xhigh.
    - User's time: not read.
