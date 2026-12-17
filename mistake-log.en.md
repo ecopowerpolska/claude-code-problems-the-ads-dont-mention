@@ -55,7 +55,16 @@ address. What goes out is read before it is pushed.
 
 **Model and effort — who did what (from the session record):**
 - Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — reading the state of the SQL database, the split window. Entry 1 refers to it.
-- Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort medium (`pomocnik-medium`) — change to the law adapter (sub-indent, preamble) and the draft of SQL file 124.
+- Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort medium (`pomocnik-medium`) — change to the law adapter (sub-indent, preamble) and the draft of SQL file 124; then the fix for key collisions in the adapter and its tests.
+- Helper 2: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — test of manual wording periods and SQL file 126.
+- Helper 3: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — test of a person's role in the panel.
+- Helper 4: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — test 119 without `sleep`, cleanup of test directories.
+- Helper 5: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — `FOR KEY SHARE` section lock in the pipeline and retrying the section insert.
+
+16\. **13:00** — When the user asked what I had closed 100% while they were away, I first read the arena mailbox, although the answer did not need it, and did not answer straight away that nothing was closed.
+   - Model and effort: Claude Opus 5.5 session, effort xhigh.
+   - User's time: not read.
+   - Tokens: not read.
 
 15\. **12:04** — I gave the local Codex the adapter, the pieces of SQL file 124 and the tests to check, but not the trial list with its SQL calls or file 125; an error in the list (missing `::text`) stopped the first release trial.
    - Model and effort: Claude Opus 5.5 session, effort xhigh.

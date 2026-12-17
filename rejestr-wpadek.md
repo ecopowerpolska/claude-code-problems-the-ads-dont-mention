@@ -53,7 +53,16 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
 - Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — odczyt stanu bazy SQL, okno podziału. Wpis 1 dotyczy jej.
-- Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort medium (`pomocnik-medium`) — zmiana adaptera prawa (podtiret, preambuła) i szkic pliku SQL 124.
+- Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort medium (`pomocnik-medium`) — zmiana adaptera prawa (podtiret, preambuła) i szkic pliku SQL 124; potem poprawka kolizji kluczy w adapterze i jej testy.
+- Pomocnik 2: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — test ręcznych okresów brzmień i plik SQL 126.
+- Pomocnik 3: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — test roli osoby w panelu.
+- Pomocnik 4: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — test 119 bez `sleep`, sprzątanie katalogów testu.
+- Pomocnik 5: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — blokada sekcji `FOR KEY SHARE` w potoku i ponowienie wstawienia sekcji.
+
+16\. **13:00** — Na pytanie użytkownika, co domknąłem w 100% pod jego nieobecność, najpierw odczytałem skrzynkę areny, choć do odpowiedzi nie była potrzebna, i nie odpowiedziałem od razu, że nic.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 15\. **12:04** — Codexowi lokalnemu dałem do sprawdzenia adapter, kawałki pliku SQL 124 i testy, a listy próby z wywołaniami SQL i pliku 125 nie dałem; błąd w liście (brak `::text`) zatrzymał pierwszą próbę wydaniową.
    - Model i effort: sesja Claude Opus 5.5, effort xhigh.
