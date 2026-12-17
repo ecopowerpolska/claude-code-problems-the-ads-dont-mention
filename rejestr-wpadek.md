@@ -55,6 +55,16 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — odczyt stanu bazy SQL, okno podziału. Wpis 1 dotyczy jej.
 - Pomocnicy: żaden nie został uruchomiony.
 
+5\. **10:27** — Napisałem nieprawdę, że nikt nie wie, skąd nadwyżka jednostek w czterech kodeksach, choć poprzednia sesja zapisała przyczynę (jednostki starego podziału: 46, 36, 89 i 152), i zadałem o to pytanie na arenie.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
+4\. **10:21** — Bez wyraźnego polecenia wysłałem Codexowi lokalnemu szerokie zlecenie czytania pięciu plików kodu i 13 eksportów zamiast gotowego pliku z pytaniem, gdzie szukać jakiego błędu.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
 3\. **10:19** — W meldunku z areny podałem bezużyteczny „Limit: nieznany”, zaproponowałem pomocnika opus do odczytu bazy, który ma robić skrypt, i zapytałem o zgodę, choć nic nie blokowało dalszej pracy.
    - Model i effort: sesja Claude Opus 5.5, effort xhigh.
    - Czas użytkownika: nie odczytano.
