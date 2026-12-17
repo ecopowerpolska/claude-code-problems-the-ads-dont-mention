@@ -55,6 +55,11 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — odczyt stanu bazy SQL, okno podziału. Wpis 1 dotyczy jej.
 - Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort medium (`pomocnik-medium`) — zmiana adaptera prawa (podtiret, preambuła) i szkic pliku SQL 124.
 
+12\. **11:47** — Odczytem skrzynki areny z wyjściem wyrzuconym do kosza przeniosłem do przeczytanych werdykt Codexa online, nie czytając go, i przez około 10 minut czekałem na odpowiedź, która już była.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
 11\. **11:11** — Pomocnik uruchomił test lokalny bazy SQL z wyłączonym oknem postępu (zmienna z wiersza poleceń), wbrew skillowi bazy, który każe testom na Z440 biec z oknem.
    - Model i effort: pomocnik 1, Claude Opus 5.5, effort medium.
    - Czas użytkownika: nie odczytano.

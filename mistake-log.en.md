@@ -57,6 +57,11 @@ address. What goes out is read before it is pushed.
 - Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — reading the state of the SQL database, the split window. Entry 1 refers to it.
 - Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort medium (`pomocnik-medium`) — change to the law adapter (sub-indent, preamble) and the draft of SQL file 124.
 
+12\. **11:47** — By reading the arena mailbox with its output thrown away I moved the online Codex verdict to the read folder without reading it, and for about 10 minutes I waited for an answer that had already arrived.
+   - Model and effort: Claude Opus 5.5 session, effort xhigh.
+   - User's time: not read.
+   - Tokens: not read.
+
 11\. **11:11** — The helper ran the local SQL database test with the progress window switched off (a variable set on the command line), against the database skill, which requires tests on the Z440 to run with the window.
    - Model and effort: helper 1, Claude Opus 5.5, effort medium.
    - User's time: not read.
