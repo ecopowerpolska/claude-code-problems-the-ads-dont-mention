@@ -59,6 +59,11 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 4: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — test 119 bez `sleep`, sprzątanie katalogów testu.
 - Pomocnik 5: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — blokada sekcji `FOR KEY SHARE` w potoku i ponowienie wstawienia sekcji.
 
+17\. **13:01** — Liczbę zużycia tygodniowego okna tokenów, którą użytkownik odczytał i podał, potraktowałem jako niepotwierdzoną („ani nie potwierdzę, ani nie zaprzeczę”), zamiast przyjąć jego odczyt jako dane.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: według odczytu użytkownika sesja zużyła ponad 5% tygodniowego okna.
+
 16\. **13:00** — Na pytanie użytkownika, co domknąłem w 100% pod jego nieobecność, najpierw odczytałem skrzynkę areny, choć do odpowiedzi nie była potrzebna, i nie odpowiedziałem od razu, że nic.
    - Model i effort: sesja Claude Opus 5.5, effort xhigh.
    - Czas użytkownika: nie odczytano.
