@@ -57,6 +57,11 @@ address. What goes out is read before it is pushed.
 - Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — reading the state of the SQL database, the split window. Entry 1 refers to it.
 - Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort medium (`pomocnik-medium`) — change to the law adapter (sub-indent, preamble) and the draft of SQL file 124.
 
+15\. **12:04** — I gave the local Codex the adapter, the pieces of SQL file 124 and the tests to check, but not the trial list with its SQL calls or file 125; an error in the list (missing `::text`) stopped the first release trial.
+   - Model and effort: Claude Opus 5.5 session, effort xhigh.
+   - User's time: not read.
+   - Tokens: not read.
+
 14\. **12:00** — I listed stage 3 as waiting for about 20 queries from the user, although the user had explained four times that it will be checked by the running Mail program answering emails with the help of the SQL database.
    - Model and effort: Claude Opus 5.5 session, effort xhigh.
    - User's time: not read.

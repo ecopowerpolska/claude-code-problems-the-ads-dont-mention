@@ -55,6 +55,11 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — odczyt stanu bazy SQL, okno podziału. Wpis 1 dotyczy jej.
 - Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort medium (`pomocnik-medium`) — zmiana adaptera prawa (podtiret, preambuła) i szkic pliku SQL 124.
 
+15\. **12:04** — Codexowi lokalnemu dałem do sprawdzenia adapter, kawałki pliku SQL 124 i testy, a listy próby z wywołaniami SQL i pliku 125 nie dałem; błąd w liście (brak `::text`) zatrzymał pierwszą próbę wydaniową.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
 14\. **12:00** — Wpisałem etap 3 jako czekający na około 20 zapytań od użytkownika, choć użytkownik czterokrotnie wyjaśniał, że sprawdzi go uruchomiona Poczta odpowiadająca na maile z pomocą bazy SQL.
    - Model i effort: sesja Claude Opus 5.5, effort xhigh.
    - Czas użytkownika: nie odczytano.
