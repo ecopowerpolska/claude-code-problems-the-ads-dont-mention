@@ -55,6 +55,16 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — odczyt stanu bazy SQL, okno podziału. Wpis 1 dotyczy jej.
 - Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort medium (`pomocnik-medium`) — zmiana adaptera prawa (podtiret, preambuła) i szkic pliku SQL 124.
 
+11\. **11:11** — Pomocnik uruchomił test lokalny bazy SQL z wyłączonym oknem postępu (zmienna z wiersza poleceń), wbrew skillowi bazy, który każe testom na Z440 biec z oknem.
+   - Model i effort: pomocnik 1, Claude Opus 5.5, effort medium.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
+10\. **11:11** — W zleceniu testu lokalnego pominąłem moduły testów plików 114 i 120 (`test_baza_prawo_*`), które zmienia plik 124, więc nie przeszły w pierwszym przebiegu.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
 9\. **10:55** — Streściłem użytkownikowi wiadomość Codexa lokalnego jako „sprostowanie liter” po przeczytaniu tylko jej pierwszych 600 znaków.
    - Model i effort: sesja Claude Opus 5.5, effort xhigh.
    - Czas użytkownika: nie odczytano.

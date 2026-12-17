@@ -57,6 +57,16 @@ address. What goes out is read before it is pushed.
 - Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — reading the state of the SQL database, the split window. Entry 1 refers to it.
 - Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort medium (`pomocnik-medium`) — change to the law adapter (sub-indent, preamble) and the draft of SQL file 124.
 
+11\. **11:11** — The helper ran the local SQL database test with the progress window switched off (a variable set on the command line), against the database skill, which requires tests on the Z440 to run with the window.
+   - Model and effort: helper 1, Claude Opus 5.5, effort medium.
+   - User's time: not read.
+   - Tokens: not read.
+
+10\. **11:11** — In the local test assignment I left out the test modules of files 114 and 120 (`test_baza_prawo_*`), which file 124 changes, so they did not run in the first pass.
+   - Model and effort: Claude Opus 5.5 session, effort xhigh.
+   - User's time: not read.
+   - Tokens: not read.
+
 9\. **10:55** — I summarised a message from the local Codex to the user as a "letter correction" after reading only its first 600 characters.
    - Model and effort: Claude Opus 5.5 session, effort xhigh.
    - User's time: not read.
