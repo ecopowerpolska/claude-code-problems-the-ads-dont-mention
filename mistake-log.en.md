@@ -68,6 +68,11 @@ address. What goes out is read before it is pushed.
 - Helper 11: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — checking what already exists for project saving and service status.
 - Helper 12: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — third round of fixes to `wpadka.py` and `zlecenie-recenzja.py` (the user's choice after two rounds by helper 10).
 
+30\. **19:21** — I assigned scripts involving concurrency, git and publishing to Sonnet medium helpers without the list of errors the reviewers look for, so each script came back from the reviewers for fixes two or three times.
+   - Model and effort: session Claude Opus 5.5, effort xhigh; helpers 8–10 (Opus high, Sonnet medium, Sonnet medium).
+   - User's time: not read.
+   - Tokens: not read.
+
 29\. **18:43** — In a code-review request for Codex online I wrote "without sending anything through the arena", so it did not send its answer, I waited for it for over ten minutes and had to ask it a second time.
    - Model and effort: session Claude Opus 5.5, effort xhigh.
    - User's time: not read.
