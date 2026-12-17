@@ -67,6 +67,7 @@ address. What goes out is read before it is pushed.
 - Helper 10: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — the `wpadka.py` and `zlecenie-recenzja.py` scripts.
 - Helper 11: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — checking what already exists for project saving and service status.
 - Helper 12: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — third round of fixes to `wpadka.py` and `zlecenie-recenzja.py` (the user's choice after two rounds by helper 10).
+- Helper 13: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — fixes to `przebieg.py` after the review of `ef17939c` (the user's choice instead of helper 9).
 
 30\. **19:21** — I assigned scripts involving concurrency, git and publishing to Sonnet medium helpers without the list of errors the reviewers look for, so each script came back from the reviewers for fixes two or three times.
    - Model and effort: session Claude Opus 5.5, effort xhigh; helpers 8–10 (Opus high, Sonnet medium, Sonnet medium).

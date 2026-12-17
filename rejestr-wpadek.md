@@ -65,6 +65,7 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 10: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — skrypty `wpadka.py` i `zlecenie-recenzja.py`.
 - Pomocnik 11: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — sprawdzenie, co istnieje dla zapisu projektu i stanu usług.
 - Pomocnik 12: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — trzecia runda poprawek `wpadka.py` i `zlecenie-recenzja.py` (wybór użytkownika po dwóch rundach pomocnika 10).
+- Pomocnik 13: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — poprawki `przebieg.py` po ocenie `ef17939c` (wybór użytkownika zamiast pomocnika 9).
 
 30\. **19:21** — Zleciłem pisanie skryptów z równoległością, gitem i publikacją pomocnikom Sonnet medium bez listy błędów, których szukają recenzenci, przez co każdy skrypt wracał od recenzentów do poprawki dwa–trzy razy.
    - Model i effort: sesja Claude Opus 5.5, effort xhigh; pomocnicy 8–10 (Opus high, Sonnet medium, Sonnet medium).
