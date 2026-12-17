@@ -59,6 +59,11 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 4: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — test 119 bez `sleep`, sprzątanie katalogów testu.
 - Pomocnik 5: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — blokada sekcji `FOR KEY SHARE` w potoku i ponowienie wstawienia sekcji.
 
+18\. **13:06** — Gdy czekanie na przegląd Codexa lokalnego skończyło się po limicie bez odpowiedzi, ustawiłem drugie czekanie zamiast iść dalej z pracą niezależną od tej odpowiedzi; ruszyłem dopiero po pytaniu użytkownika, na czym się blokuję.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
 17\. **13:01** — Liczbę zużycia tygodniowego okna tokenów, którą użytkownik odczytał i podał, potraktowałem jako niepotwierdzoną („ani nie potwierdzę, ani nie zaprzeczę”), zamiast przyjąć jego odczyt jako dane.
    - Model i effort: sesja Claude Opus 5.5, effort xhigh.
    - Czas użytkownika: nie odczytano.

@@ -61,6 +61,11 @@ address. What goes out is read before it is pushed.
 - Helper 4: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — test 119 without `sleep`, cleanup of test directories.
 - Helper 5: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — `FOR KEY SHARE` section lock in the pipeline and retrying the section insert.
 
+18\. **13:06** — When the wait for the local Codex review ran out its time limit with no answer, I set a second wait instead of going on with the work that did not depend on that answer; I moved only after the user asked what I was stuck on.
+   - Model and effort: Claude Opus 5.5 session, effort xhigh.
+   - User's time: not read.
+   - Tokens: not read.
+
 17\. **13:01** — I treated the share of the weekly token window that the user had read and reported as unconfirmed ("I can neither confirm nor deny it"), instead of taking their reading as data.
    - Model and effort: Claude Opus 5.5 session, effort xhigh.
    - User's time: not read.
