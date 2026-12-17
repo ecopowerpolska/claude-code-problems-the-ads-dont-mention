@@ -66,6 +66,7 @@ address. What goes out is read before it is pushed.
 - Helper 9: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — the `przebieg.py` script (background commands and waiting for the result).
 - Helper 10: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — the `wpadka.py` and `zlecenie-recenzja.py` scripts.
 - Helper 11: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — checking what already exists for project saving and service status.
+- Helper 12: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — third round of fixes to `wpadka.py` and `zlecenie-recenzja.py` (the user's choice after two rounds by helper 10).
 
 29\. **18:43** — In a code-review request for Codex online I wrote "without sending anything through the arena", so it did not send its answer, I waited for it for over ten minutes and had to ask it a second time.
    - Model and effort: session Claude Opus 5.5, effort xhigh.
