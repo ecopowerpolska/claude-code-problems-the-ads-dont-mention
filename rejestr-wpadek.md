@@ -60,6 +60,15 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 5: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — blokada sekcji `FOR KEY SHARE` w potoku i ponowienie wstawienia sekcji.
 - Pomocnik 6: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — dokumentacja budowy bazy SQL, potem skrypty kopii do Cloudflare R2 i kafelek w panelu. Wpis 27 dotyczy jego.
 - Pomocnik 7: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — rozpoznanie okresu rozliczeniowego R2.
+- Pomocnik 8: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — wysyłka grupowa na arenę w `arena_wyslij.py`.
+- Pomocnik 9: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — skrypt `przebieg.py` (polecenia w tle i czekanie na wynik).
+- Pomocnik 10: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — skrypty `wpadka.py` i `zlecenie-recenzja.py`.
+- Pomocnik 11: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — sprawdzenie, co istnieje dla zapisu projektu i stanu usług.
+
+29\. **18:43** — W zleceniu oceny kodu dla Codexa online napisałem „bez wysyłania czegokolwiek przez arenę”, przez co nie wysłał swojej odpowiedzi, czekałem na nią kilkanaście minut i musiałem prosić go drugi raz.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 28\. **17:46** — Pomocnik uruchomił próbę kandydata 130 trzy minuty po wgraniu pliku 129, wbrew regule skilla bazy (próba po wgraniu dopiero, gdy segment WAL z wgraniem jest w archiwum), a ja w zleceniu tej reguły nie przypomniałem; próba na QNAP padła i użytkownik zobaczył błąd.
    - Model i effort: pomocnik 1 (a66df4dc) — Claude Opus 5.5, effort medium; sesja Claude Opus 5.5, effort xhigh.

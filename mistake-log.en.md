@@ -62,6 +62,15 @@ address. What goes out is read before it is pushed.
 - Helper 5: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — `FOR KEY SHARE` section lock in the pipeline and retrying the section insert.
 - Helper 6: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — documentation of how the SQL database is built, then the Cloudflare R2 backup scripts and the panel tile. Entry 27 refers to it.
 - Helper 7: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — research on the R2 billing period.
+- Helper 8: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — group sending to the arena in `arena_wyslij.py`.
+- Helper 9: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — the `przebieg.py` script (background commands and waiting for the result).
+- Helper 10: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — the `wpadka.py` and `zlecenie-recenzja.py` scripts.
+- Helper 11: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — checking what already exists for project saving and service status.
+
+29\. **18:43** — In a code-review request for Codex online I wrote "without sending anything through the arena", so it did not send its answer, I waited for it for over ten minutes and had to ask it a second time.
+   - Model and effort: session Claude Opus 5.5, effort xhigh.
+   - User's time: not read.
+   - Tokens: not read.
 
 28\. **17:46** — A helper started the trial run of candidate 130 three minutes after file 129 was applied, against the database skill's rule (a trial after applying runs only once the WAL segment with that change is archived), and I did not repeat that rule in the order; the trial on the QNAP failed and the user saw the error.
    - Model and effort: helper 1 (a66df4dc) — Claude Opus 5.5, effort medium; session Claude Opus 5.5, effort xhigh.
