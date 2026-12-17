@@ -67,6 +67,11 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 12: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — trzecia runda poprawek `wpadka.py` i `zlecenie-recenzja.py` (wybór użytkownika po dwóch rundach pomocnika 10).
 - Pomocnik 13: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — poprawki `przebieg.py` po ocenie `ef17939c` (wybór użytkownika zamiast pomocnika 9).
 
+31\. **20:29** — Użytkownik kazał wysłać zadanie Codexowi online, a ja zamiast wysłać zatrzymałem się na pytaniu o projekt roboczy w Piaskownicy i dwa razy pytałem, przez co zadanie nie poszło przez ok. 25 minut.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: ok. 25 minut.
+   - Tokeny: nie odczytano.
+
 30\. **19:21** — Zleciłem pisanie skryptów z równoległością, gitem i publikacją pomocnikom Sonnet medium bez listy błędów, których szukają recenzenci, przez co każdy skrypt wracał od recenzentów do poprawki dwa–trzy razy.
    - Model i effort: sesja Claude Opus 5.5, effort xhigh; pomocnicy 8–10 (Opus high, Sonnet medium, Sonnet medium).
    - Czas użytkownika: nie odczytano.
