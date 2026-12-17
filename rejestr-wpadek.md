@@ -59,6 +59,11 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 4: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — test 119 bez `sleep`, sprzątanie katalogów testu.
 - Pomocnik 5: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort medium (`pomocnik-medium`) — blokada sekcji `FOR KEY SHARE` w potoku i ponowienie wstawienia sekcji.
 
+20\. **13:27** — Zapytałem użytkownika, czy ceny notowań oraz ilość i cena jednostkowa faktury mają mieć 2 miejsca po przecinku, zamiast samemu rozróżnić kwoty pieniężne do grosza od kursów i cen papierów wartościowych z dokładnością źródła.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
 19\. **13:10** — Na pytanie użytkownika, czy wysyłałem do Codexa lokalnego `/clear`, odpowiedziałem „Tak”, nie mając potwierdzenia, że się wykonał; `/clear` szedł gołym `tmux send-keys`, wbrew §2 pkt 3 skilla areny (tę drogę sam wpisałem do skilla), a opisy poleceń go nie wymieniały, więc nie ma go w historii rozmowy widocznej dla użytkownika ani w dzienniku areny.
    - Model i effort: sesja Claude Opus 5.5, effort xhigh.
    - Czas użytkownika: nie odczytano.
