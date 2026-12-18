@@ -56,6 +56,18 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — `przywroc-produkcje.sh --sprzed-wgrania` dla etapów z numerami trzycyfrowymi; potem plik SQL 131, zapis porcji, scalanie mikro-sekcji. Wpis 3 dotyczy jego i sesji prowadzącej.
 - Pomocnik 2: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort high (`pomocnik-high`) — porównanie ścieżek starego narzędzia z nową listą plików (odbiór jednostki 3.1); potem drobne usterki skryptów i testów.
 - Pomocnik 3: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — rejestr projektów w bazie SQL.
+- Pomocnik 4: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — zasilanie zbiorów i pomiar scalania.
+- Wpisy 4 i 5 dotyczą sesji prowadzącej.
+
+5\. **21:13** — Dwie strony rysunków w 63 PDF (sklejone „99” w tekście rysunku) potraktowałem jako blokadę importu i zrobiłem z tego dwie rundy pytań do Codexa i do użytkownika, zamiast zgłosić to jednym zdaniem jako drobną różnicę.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
+4\. **20:31** — Podałem użytkownikowi jako fakt, że nasz odczyt PDF „dokłada łącznik”, choć była to nieustalona diagnoza pomocnika; pomocnik ustalił później, że wszystkie 27 łączników są w samych PDF.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 3\. **15:37** — Dwóm równoległym pomocnikom dałem zadania dotykające tego samego pliku testów (`test_migracja.py`) i wspólnego drzewa roboczego, więc pomocnik 1 zacommitował niescommitowane zmiany pomocnika 3 (wycofane przed wypchnięciem), a test lokalny pomocnika 1 nie dał czystego werdyktu.
    - Model i effort: sesja Claude Opus 5.5, effort xhigh; pomocnik 1 Claude Opus 5.5, effort high.

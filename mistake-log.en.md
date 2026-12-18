@@ -58,6 +58,18 @@ address. What goes out is read before it is pushed.
 - Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — `przywroc-produkcje.sh --sprzed-wgrania` for stages with three-digit numbers; then SQL file 131, saving the batch, merging micro-sections. Entry 3 refers to it and to the lead session.
 - Helper 2: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort high (`pomocnik-high`) — comparison of the old tool's paths with the new file list (acceptance of unit 3.1); then minor fixes to scripts and tests.
 - Helper 3: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — the project registry in the SQL database.
+- Helper 4: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — feeding the collections and measuring the merging.
+- Entries 4 and 5 refer to the lead session.
+
+5\. **21:13** — I treated two drawing pages in 63 PDFs (a glued-together "99" in the drawing text) as a blocker for the import and turned it into two rounds of questions to Codex and to the user, instead of reporting it in one sentence as a minor difference.
+   - Model and effort: session Claude Opus 5.5, effort xhigh.
+   - User's time: not read.
+   - Tokens: not read.
+
+4\. **20:31** — I told the user as a fact that our PDF reading "adds a hyphen", although it was a helper's unconfirmed diagnosis; the helper later established that all 27 hyphens are in the PDFs themselves.
+   - Model and effort: session Claude Opus 5.5, effort xhigh.
+   - User's time: not read.
+   - Tokens: not read.
 
 3\. **15:37** — I gave two parallel helpers tasks touching the same test file (`test_migracja.py`) and the shared working tree, so helper 1 committed helper 3's uncommitted changes (withdrawn before pushing), and helper 1's local test did not give a clean verdict.
    - Model and effort: session Claude Opus 5.5, effort xhigh; helper 1 Claude Opus 5.5, effort high.
