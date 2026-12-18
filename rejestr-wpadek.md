@@ -53,8 +53,14 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
 - Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — odczyt stanu bazy SQL i listy, okno podziału, zlecenia. Wpis 1 dotyczy jej.
-- Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — `przywroc-produkcje.sh --sprzed-wgrania` dla etapów z numerami trzycyfrowymi.
-- Pomocnik 2: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort high (`pomocnik-high`) — porównanie ścieżek starego narzędzia z nową listą plików (odbiór jednostki 3.1).
+- Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — `przywroc-produkcje.sh --sprzed-wgrania` dla etapów z numerami trzycyfrowymi; potem plik SQL 131, zapis porcji, scalanie mikro-sekcji. Wpis 3 dotyczy jego i sesji prowadzącej.
+- Pomocnik 2: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort high (`pomocnik-high`) — porównanie ścieżek starego narzędzia z nową listą plików (odbiór jednostki 3.1); potem drobne usterki skryptów i testów.
+- Pomocnik 3: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — rejestr projektów w bazie SQL.
+
+3\. **15:37** — Dwóm równoległym pomocnikom dałem zadania dotykające tego samego pliku testów (`test_migracja.py`) i wspólnego drzewa roboczego, więc pomocnik 1 zacommitował niescommitowane zmiany pomocnika 3 (wycofane przed wypchnięciem), a test lokalny pomocnika 1 nie dał czystego werdyktu.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh; pomocnik 1 Claude Opus 5.5, effort high.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 2\. **14:21** — Listę kontrolną klas błędów, którą poprzednia sesja zostawiła w `/tmp` zamiast w repozytorium, odtworzyłem i znowu zapisałem w `/tmp` (wspólne zlecenie pomocników), choć wiedziałem, że tamta zginęła przy restarcie.
    - Model i effort: sesja Claude Opus 5.5, effort xhigh.
