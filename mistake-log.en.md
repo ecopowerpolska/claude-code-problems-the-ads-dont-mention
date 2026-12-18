@@ -59,7 +59,12 @@ address. What goes out is read before it is pushed.
 - Helper 2: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort high (`pomocnik-high`) — comparison of the old tool's paths with the new file list (acceptance of unit 3.1); then minor fixes to scripts and tests.
 - Helper 3: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — the project registry in the SQL database.
 - Helper 4: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — feeding the collections and measuring the merging.
-- Entries 4 and 5 refer to the lead session.
+- Entries 4, 5 and 6 refer to the lead session.
+
+6\. **22:06** — I gave helper D a window to commit "until 22:45", although helper C was to run the release trial in that time, so D's commit landed one second after C's dry run (22:21:56), invalidated it, and the trial has to be repeated.
+   - Model and effort: session Claude Opus 5.5, effort xhigh.
+   - User's time: not read.
+   - Tokens: not read.
 
 5\. **21:13** — I treated two drawing pages in 63 PDFs (a glued-together "99" in the drawing text) as a blocker for the import and turned it into two rounds of questions to Codex and to the user, instead of reporting it in one sentence as a minor difference.
    - Model and effort: session Claude Opus 5.5, effort xhigh.
