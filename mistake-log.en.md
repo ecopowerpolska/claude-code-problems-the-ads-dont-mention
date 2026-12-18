@@ -58,6 +58,11 @@ address. What goes out is read before it is pushed.
 - Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — `przywroc-produkcje.sh --sprzed-wgrania` for stages with three-digit numbers.
 - Helper 2: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort high (`pomocnik-high`) — comparison of the old tool's paths with the new file list (acceptance of unit 3.1).
 
+2\. **14:21** — The checklist of error classes, which the previous session had left in `/tmp` instead of the repository, I reconstructed and again saved in `/tmp` (the helpers' shared assignment), although I knew the earlier one had been lost on restart.
+   - Model and effort: session Claude Opus 5.5, effort xhigh.
+   - User's time: not read.
+   - Tokens: not read.
+
 1\. **14:15** — In the choice window I gave contradictory options: under the split, unit 3 was to go to the helper of unit 2 (Sonnet), while under the model I recommended Opus for it.
    - Model and effort: session Claude Opus 5.5, effort xhigh.
    - User's time: not read.

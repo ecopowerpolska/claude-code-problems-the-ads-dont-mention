@@ -56,6 +56,11 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — `przywroc-produkcje.sh --sprzed-wgrania` dla etapów z numerami trzycyfrowymi.
 - Pomocnik 2: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort high (`pomocnik-high`) — porównanie ścieżek starego narzędzia z nową listą plików (odbiór jednostki 3.1).
 
+2\. **14:21** — Listę kontrolną klas błędów, którą poprzednia sesja zostawiła w `/tmp` zamiast w repozytorium, odtworzyłem i znowu zapisałem w `/tmp` (wspólne zlecenie pomocników), choć wiedziałem, że tamta zginęła przy restarcie.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
 1\. **14:15** — W oknie wyboru podałem sprzeczne opcje: w podziale jednostka 3 miała przejść do pomocnika jednostki 2 (Sonnet), a w modelu rekomendowałem dla niej Opusa.
    - Model i effort: sesja Claude Opus 5.5, effort xhigh.
    - Czas użytkownika: nie odczytano.
