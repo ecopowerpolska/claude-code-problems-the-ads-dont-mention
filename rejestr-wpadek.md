@@ -57,7 +57,12 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 2: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort high (`pomocnik-high`) — porównanie ścieżek starego narzędzia z nową listą plików (odbiór jednostki 3.1); potem drobne usterki skryptów i testów.
 - Pomocnik 3: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — rejestr projektów w bazie SQL.
 - Pomocnik 4: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — zasilanie zbiorów i pomiar scalania.
-- Wpisy 4, 5 i 6 dotyczą sesji prowadzącej.
+- Wpisy 4, 5, 6 i 7 dotyczą sesji prowadzącej.
+
+7\. **21:23** — Import 63 PDF z załączników poczty uzależniłem od decyzji użytkownika, że dane z maili będą w bazie czytelne dla wszystkich modeli, czyli zadałem pytanie o poufność, którego skill bazy zakazuje, choć użytkownik wybrał już „Załączniki z poczty” i „Tak, po zielonej próbie”.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 6\. **22:06** — Pomocnikowi D dałem okno na commit „do 22:45”, choć w tym czasie pomocnik C miał robić próbę wydaniową, więc commit D wszedł sekundę po próbie na sucho C (22:21:56), unieważnił ją i próbę trzeba powtórzyć.
    - Model i effort: sesja Claude Opus 5.5, effort xhigh.
