@@ -49,6 +49,18 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 ---
 
+## 2026-12-18 — sesja `d95380d0-0b90-4b48-ae50-8ae3340d656e` (baza SQL — kolejne pozycje listy)
+
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — odczyt stanu bazy SQL i listy, okno podziału, zlecenia. Wpis 1 dotyczy jej.
+- Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — `przywroc-produkcje.sh --sprzed-wgrania` dla etapów z numerami trzycyfrowymi.
+- Pomocnik 2: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort high (`pomocnik-high`) — porównanie ścieżek starego narzędzia z nową listą plików (odbiór jednostki 3.1).
+
+1\. **14:15** — W oknie wyboru podałem sprzeczne opcje: w podziale jednostka 3 miała przejść do pomocnika jednostki 2 (Sonnet), a w modelu rekomendowałem dla niej Opusa.
+   - Model i effort: sesja Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
 ## 2026-12-17 — sesja `c11f7a23-74bb-4c21-8c60-b9e26e7b0c5b` (baza SQL — dalsza praca)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**

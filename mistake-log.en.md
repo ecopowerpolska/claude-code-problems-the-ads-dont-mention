@@ -51,6 +51,18 @@ address. What goes out is read before it is pushed.
 
 ---
 
+## 2026-12-18 — session `d95380d0-0b90-4b48-ae50-8ae3340d656e` (SQL database — next items on the list)
+
+**Model and effort — who did what (from the session record):**
+- Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — reading the state of the SQL database and the list, the split window, the assignments. Entry 1 refers to it.
+- Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — `przywroc-produkcje.sh --sprzed-wgrania` for stages with three-digit numbers.
+- Helper 2: Claude Sonnet 5.5 (`claude-sonnet-5-5`), effort high (`pomocnik-high`) — comparison of the old tool's paths with the new file list (acceptance of unit 3.1).
+
+1\. **14:15** — In the choice window I gave contradictory options: under the split, unit 3 was to go to the helper of unit 2 (Sonnet), while under the model I recommended Opus for it.
+   - Model and effort: session Claude Opus 5.5, effort xhigh.
+   - User's time: not read.
+   - Tokens: not read.
+
 ## 2026-12-17 — session `c11f7a23-74bb-4c21-8c60-b9e26e7b0c5b` (SQL database — further work)
 
 **Model and effort — who did what (from the session record):**
