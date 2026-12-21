@@ -54,10 +54,15 @@ address. What goes out is read before it is pushed.
 ## 2026-12-21 — session `a2b046d8-521d-4a9b-a576-ba8a132fc860` (Ollama model download and speed-up plan)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination, report and rollout plan, sending to Codex online. Entry 3 refers to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination, report and rollout plan, sending to Codex online. Entries 3 and 4 refer to it.
 - Helper 1: Claude Opus 5.6 (`claude-opus-5-6`), effort high (`pomocnik-high`) — fix of the model download script. No mistakes.
 - Helper 2: Claude Sonnet 5.6 (`claude-sonnet-5-6`), effort medium (`pomocnik-medium`) — Ollama and ComfyUI recommendations from the documentation. Entry 1 refers to it.
 - Helper 3: Claude Sonnet 5.6 (`claude-sonnet-5-6`), effort medium (`pomocnik-medium`) — reading the state of Ollama and ComfyUI on two machines. Entry 2 refers to it.
+
+4\. **22:41** — I proposed moving the lfm2.5 model from the "tensor" server to the regular one as a speed-up without checking our own measurements from 2026-11-28, which show equal generation and more than two times slower prompt reading on the regular one.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: not read.
+   - Tokens: not read.
 
 3\. **22:37** — I added stages to the rollout plan that switch Open WebUI and the Mail program to the router, which the user had not ordered, and sent that plan to Codex online for review.
    - Model and effort: lead session Claude Opus 5.6, effort medium.
