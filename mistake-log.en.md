@@ -94,7 +94,17 @@ address. What goes out is read before it is pushed.
 ## 2026-12-21 — session `1f12c055-6020-41a5-b7ed-b0bac47eb36d` (preparing an HP ProBook laptop for sale)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort medium — plan for restoring Windows 11 on the ProBook for sale. Entries 1 and 2 refer to it. There were no helpers.
+- Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort medium — plan for restoring Windows 11 on the ProBook for sale. Entries 1–4 refer to it. There were no helpers.
+
+4\. **22:59** — My update automation restarted the laptop four times in 12 minutes although downloading the updates ended with an "Access denied" error, because it did not check the result before restarting.
+   - Model and effort: lead session Claude Opus 5.5, effort medium.
+   - User's time: not read.
+   - Tokens: not read.
+
+3\. **21:53** — I capped the laptop CPU at 60% without turbo before the heavy language installation, so each language took about 47 minutes instead of about 21 and the work took several hours longer.
+   - Model and effort: lead session Claude Opus 5.5, effort medium.
+   - User's time: not read.
+   - Tokens: not read.
 
 2\. **14:14** — Twice I fetched the Windows ISO with an automated tool (Fido) from the laptop over the home connection, which most likely got the address blocked by Microsoft (code 715-123130), so the user could not download the ISO from the website.
    - Model and effort: lead session Claude Opus 5.5, effort medium.

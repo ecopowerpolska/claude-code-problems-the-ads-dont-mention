@@ -92,7 +92,17 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-21 — sesja `1f12c055-6020-41a5-b7ed-b0bac47eb36d` (przygotowanie laptopa HP ProBook do sprzedaży)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort medium — plan przywrócenia Windows 11 na ProBooku do sprzedaży. Wpisy 1 i 2 dotyczą jej. Pomocników nie było.
+- Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort medium — plan przywrócenia Windows 11 na ProBooku do sprzedaży. Wpisy 1–4 dotyczą jej. Pomocników nie było.
+
+4\. **22:59** — Mój automat aktualizacji restartował laptopa cztery razy w ciągu 12 minut, choć pobieranie aktualizacji kończyło się błędem „Odmowa dostępu”, bo nie sprawdzał wyniku przed restartem.
+   - Model i effort: sesja prowadząca Claude Opus 5.5, effort medium.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
+3\. **21:53** — Ograniczyłem procesor laptopa do 60% bez turbo przed ciężką instalacją języków, przez co każdy język trwał około 47 minut zamiast około 21 i praca wydłużyła się o kilka godzin.
+   - Model i effort: sesja prowadząca Claude Opus 5.5, effort medium.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 2\. **14:14** — Dwa razy pobierałem ISO Windows automatem (Fido) z laptopa przez domowe łącze, co najpewniej spowodowało blokadę adresu przez Microsoft (kod 715-123130), przez którą użytkownik nie mógł pobrać ISO ze strony.
    - Model i effort: sesja prowadząca Claude Opus 5.5, effort medium.
