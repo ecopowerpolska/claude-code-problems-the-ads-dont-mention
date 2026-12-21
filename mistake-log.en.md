@@ -73,7 +73,18 @@ address. What goes out is read before it is pushed.
 **Model and effort — who did what (from the session record):**
 - Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — assignments for file 135, arena reviews, the user's choices.
 - Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — SQL database files 135 and 136: the file, tests, trial, upload, save, measurement. Entries 1 and 3 refer to it.
-- Entries 2 and 4 refer to the lead session.
+- Helper 2: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — Codex startup warnings in the sandbox. Entry 5 refers to it.
+- Entries 2, 4 and 6 refer to the lead session.
+
+6\. **17:38** — I preceded a command with an unnecessary `cd` into the project directory, against CLAUDE.md (the rule about not preceding commands with `cd`).
+   - Model and effort: lead session Claude Opus 5.5, effort xhigh.
+   - User's time: not read.
+   - Tokens: not read.
+
+5\. **17:38** — While trying to resume local Codex in a copy of its home directory, the helper appended a line without consent to the real conversation file of the running codex-lokalny session, because the copy's state database pointed to the originals by absolute paths.
+   - Model and effort: helper Claude Opus 5.5, effort high.
+   - User's time: not read.
+   - Tokens: not read.
 
 4\. **16:46** — I told the user something untrue, that local Codex had ended its turn without an answer, inferring it from the missing “Working” bar in a single reading of the window, although the model was still working (a changing reasoning line), and on that basis I asked again about the upload.
    - Model and effort: lead session Claude Opus 5.5, effort xhigh.
