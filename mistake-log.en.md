@@ -51,6 +51,18 @@ address. What goes out is read before it is pushed.
 
 ---
 
+## 2026-12-21 — session `1f12c055-6020-41a5-b7ed-b0bac47eb36d` (preparing an HP ProBook laptop for sale)
+
+**Model and effort — who did what (from the session record):**
+- Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort medium — plan for restoring Windows 11 on the ProBook for sale. Entry 1 refers to it. There were no helpers.
+
+1\. **13:41** — I recommended "Reset this PC" on a Windows 11 installed with a bypass on an unsupported processor without warning about the risk; the reset ended in a blue-screen loop, and when told about the loop I asked the user to wait 15 minutes instead of admitting at once that the system was dead.
+   - Model and effort: lead session Claude Opus 5.5, effort medium.
+   - User's time: not read.
+   - Tokens: not read.
+
+---
+
 ## 2026-12-21 — session `8cd6c48d-59f1-4a2d-994f-5d7a0a75c097` (SQL database — file 135)
 
 **Model and effort — who did what (from the session record):**

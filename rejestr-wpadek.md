@@ -49,6 +49,18 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 ---
 
+## 2026-12-21 — sesja `1f12c055-6020-41a5-b7ed-b0bac47eb36d` (przygotowanie laptopa HP ProBook do sprzedaży)
+
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort medium — plan przywrócenia Windows 11 na ProBooku do sprzedaży. Wpis 1 dotyczy jej. Pomocników nie było.
+
+1\. **13:41** — Doradziłem „Resetuj ten komputer” na Windows 11 postawionym obejściem na nieobsługiwanym procesorze bez ostrzeżenia o ryzyku; reset skończył się pętlą niebieskich ekranów, a na meldunek o pętli kazałem czekać 15 minut zamiast od razu przyznać, że system padł.
+   - Model i effort: sesja prowadząca Claude Opus 5.5, effort medium.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
+---
+
 ## 2026-12-21 — sesja `8cd6c48d-59f1-4a2d-994f-5d7a0a75c097` (baza SQL — plik 135)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
