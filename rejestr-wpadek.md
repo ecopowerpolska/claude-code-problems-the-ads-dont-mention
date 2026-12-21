@@ -71,8 +71,13 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
 - Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — zlecenia pliku 135, recenzje areny, wybory użytkownika.
 - Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — pliki 135 i 136 bazy SQL: plik, testy, próba, wgranie, zapis, pomiar. Wpisy 1 i 3 dotyczą jego.
-- Pomocnik 2: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — ostrzeżenia startowe Codexa w piaskownicy. Wpis 5 dotyczy jego.
+- Pomocnik 2: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — ostrzeżenia startowe Codexa w piaskownicy. Wpisy 5 i 7 dotyczą jego.
 - Wpisy 2, 4 i 6 dotyczą sesji prowadzącej.
+
+7\. **17:39** — Pomocnik wiele razy poprzedził polecenia zbędnym `cd` do katalogu projektu, wbrew CLAUDE.md (reguła o niepoprzedzaniu poleceń `cd`).
+   - Model i effort: pomocnik Claude Opus 5.5, effort high.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 6\. **17:38** — Poprzedziłem polecenie zbędnym `cd` do katalogu projektu, wbrew CLAUDE.md (reguła o niepoprzedzaniu poleceń `cd`).
    - Model i effort: sesja prowadząca Claude Opus 5.5, effort xhigh.

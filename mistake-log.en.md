@@ -73,8 +73,13 @@ address. What goes out is read before it is pushed.
 **Model and effort — who did what (from the session record):**
 - Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — assignments for file 135, arena reviews, the user's choices.
 - Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — SQL database files 135 and 136: the file, tests, trial, upload, save, measurement. Entries 1 and 3 refer to it.
-- Helper 2: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — Codex startup warnings in the sandbox. Entry 5 refers to it.
+- Helper 2: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — Codex startup warnings in the sandbox. Entries 5 and 7 refer to it.
 - Entries 2, 4 and 6 refer to the lead session.
+
+7\. **17:39** — The helper preceded commands with an unnecessary `cd` into the project directory many times, against CLAUDE.md (the rule about not preceding commands with `cd`).
+   - Model and effort: helper Claude Opus 5.5, effort high.
+   - User's time: not read.
+   - Tokens: not read.
 
 6\. **17:38** — I preceded a command with an unnecessary `cd` into the project directory, against CLAUDE.md (the rule about not preceding commands with `cd`).
    - Model and effort: lead session Claude Opus 5.5, effort xhigh.
