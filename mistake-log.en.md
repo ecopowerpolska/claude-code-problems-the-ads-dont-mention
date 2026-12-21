@@ -122,9 +122,14 @@ address. What goes out is read before it is pushed.
 
 **Model and effort — who did what (from the session record):**
 - Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — assignments for file 135, arena reviews, the user's choices.
-- Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — SQL database files 135 and 136: the file, tests, trial, upload, save, measurement; import of 63 PDFs to production and the import check script. Entries 1, 3, 8, 9, 10, 11, 12 and 13 refer to it.
+- Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — SQL database files 135 and 136: the file, tests, trial, upload, save, measurement; import of 63 PDFs to production and the import check script. Entries 1, 3, 8, 9, 10, 11, 12, 13 and 14 refer to it.
 - Helper 2: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — Codex startup warnings in the sandbox. Entries 5 and 7 refer to it.
 - Entries 2, 4 and 6 refer to the lead session.
+
+14\. **23:24** — The helper for the fourth time added `cd` to a command despite the ban in the assignment (`cd /` in the command counting the fingerprints of the state files before the A read).
+   - Model and effort: helper Claude Opus 5.5, effort high.
+   - User's time: not read.
+   - Tokens: not read.
 
 13\. **22:45** — The helper for the sixth time handed in the import check for review with blocking errors (Codex online at 22:44: an input/output error taken as a result, a different normalisation of the directory name in Python and SQL, an assumed JSON type, the waiting deadline exceeded after wake-up).
    - Model and effort: helper Claude Opus 5.5, effort high.
