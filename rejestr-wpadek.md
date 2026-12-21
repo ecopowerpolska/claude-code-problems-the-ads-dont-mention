@@ -70,8 +70,13 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
 - Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — zlecenia pliku 135, recenzje areny, wybory użytkownika.
-- Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — plik 135 bazy SQL: plik, testy, próba, wgranie i zapis. Wpis 1 dotyczy jego.
+- Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — pliki 135 i 136 bazy SQL: plik, testy, próba, wgranie, zapis, pomiar. Wpisy 1 i 3 dotyczą jego.
 - Wpis 2 dotyczy sesji prowadzącej.
+
+3\. **14:52** — Do kontroli składni modułów Python użyłem `py_compile` zamiast `ast.parse`, wbrew skillowi potwor-podzial §C4 (kontrola odczytowa nie może zapisywać plików).
+   - Model i effort: pomocnik Claude Opus 5.5, effort high.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 2\. **13:50** — Pominąłem w zleceniu nakaz planu Codexa (pkt 5: zmierzyć p95 i ponowić te same 63 wiersze przed wydaniem) i przesunąłem pomiar na 63 prawdziwych PDF na po wgraniu; plik 135 wszedł na produkcję z regresją p95 szukania ok. 4× (limit 20: 85–93 → 357 ms, limit 50: 179–194 → 593 ms), której próba wydaniowa nie mierzyła.
    - Model i effort: sesja prowadząca Claude Opus 5.5, effort xhigh.

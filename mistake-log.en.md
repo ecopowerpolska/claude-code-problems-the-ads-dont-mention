@@ -72,8 +72,13 @@ address. What goes out is read before it is pushed.
 
 **Model and effort — who did what (from the session record):**
 - Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — assignments for file 135, arena reviews, the user's choices.
-- Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — SQL database file 135: the file, tests, trial, upload and save. Entry 1 refers to it.
+- Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — SQL database files 135 and 136: the file, tests, trial, upload, save, measurement. Entries 1 and 3 refer to it.
 - Entry 2 refers to the lead session.
+
+3\. **14:52** — To check the syntax of Python modules I used `py_compile` instead of `ast.parse`, against the potwor-podzial skill §C4 (a read-only check must not write files).
+   - Model and effort: helper Claude Opus 5.5, effort high.
+   - User's time: not read.
+   - Tokens: not read.
 
 2\. **13:50** — In the assignment I left out the requirement of Codex's plan (item 5: measure p95 and rerun the same 63 lines before the release) and moved the measurement on 63 real PDFs to after the upload; file 135 went to production with a regression of about 4× in search p95 (limit 20: 85–93 → 357 ms, limit 50: 179–194 → 593 ms), which the release trial did not measure.
    - Model and effort: lead session Claude Opus 5.5, effort xhigh.
