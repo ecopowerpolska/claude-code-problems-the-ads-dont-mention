@@ -70,9 +70,14 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
 - Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — zlecenia pliku 135, recenzje areny, wybory użytkownika.
-- Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — pliki 135 i 136 bazy SQL: plik, testy, próba, wgranie, zapis, pomiar; import 63 PDF na produkcję i skrypt kontroli importu. Wpisy 1, 3, 8, 9, 10 i 11 dotyczą jego.
+- Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — pliki 135 i 136 bazy SQL: plik, testy, próba, wgranie, zapis, pomiar; import 63 PDF na produkcję i skrypt kontroli importu. Wpisy 1, 3, 8, 9, 10, 11 i 12 dotyczą jego.
 - Pomocnik 2: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — ostrzeżenia startowe Codexa w piaskownicy. Wpisy 5 i 7 dotyczą jego.
 - Wpisy 2, 4 i 6 dotyczą sesji prowadzącej.
+
+12\. **22:27** — Pomocnik czwarty i piąty raz oddał do recenzji kontrolę importu z błędami blokującymi (Codex online 19:26 i 22:07: m.in. zamienione kody odmowy, sprawdzenie celu tylko przy pierwszym odczycie sygnału, kolizja nazw wyników w tej samej sekundzie).
+   - Model i effort: pomocnik Claude Opus 5.5, effort high.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 11\. **19:06** — Pomocnik trzeci raz oddał do recenzji skrypt kontroli importu z drogami do fałszywego ZIELONO (Codex online „nie commitować” 19:03: kopia oryginałów jako dowiązanie do repozytorium, kopia bazowa bez katalogu przy samym znaczniku).
    - Model i effort: pomocnik Claude Opus 5.5, effort high.

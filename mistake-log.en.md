@@ -72,9 +72,14 @@ address. What goes out is read before it is pushed.
 
 **Model and effort — who did what (from the session record):**
 - Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — assignments for file 135, arena reviews, the user's choices.
-- Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — SQL database files 135 and 136: the file, tests, trial, upload, save, measurement; import of 63 PDFs to production and the import check script. Entries 1, 3, 8, 9, 10 and 11 refer to it.
+- Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — SQL database files 135 and 136: the file, tests, trial, upload, save, measurement; import of 63 PDFs to production and the import check script. Entries 1, 3, 8, 9, 10, 11 and 12 refer to it.
 - Helper 2: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — Codex startup warnings in the sandbox. Entries 5 and 7 refer to it.
 - Entries 2, 4 and 6 refer to the lead session.
+
+12\. **22:27** — The helper for the fourth and fifth time handed in the import check for review with blocking errors (Codex online at 19:26 and 22:07: among others, swapped refusal codes, the target checked only on the first read of the signal, a collision of result names within the same second).
+   - Model and effort: helper Claude Opus 5.5, effort high.
+   - User's time: not read.
+   - Tokens: not read.
 
 11\. **19:06** — The helper for the third time handed in the import check script for review with paths to a false GREEN (Codex online "do not commit" at 19:03: the copy of originals as a link to the repository, a base backup without its directory when only the marker exists).
    - Model and effort: helper Claude Opus 5.5, effort high.
