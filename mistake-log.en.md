@@ -68,6 +68,12 @@ address. What goes out is read before it is pushed.
 **Model and effort — who did what (from the session record):**
 - Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — assignments for file 135, arena reviews, the user's choices.
 - Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — SQL database file 135: the file, tests, trial, upload and save. Entry 1 refers to it.
+- Entry 2 refers to the lead session.
+
+2\. **13:50** — In the assignment I left out the requirement of Codex's plan (item 5: measure p95 and rerun the same 63 lines before the release) and moved the measurement on 63 real PDFs to after the upload; file 135 went to production with a regression of about 4× in search p95 (limit 20: 85–93 → 357 ms, limit 50: 179–194 → 593 ms), which the release trial did not measure.
+   - Model and effort: lead session Claude Opus 5.5, effort xhigh.
+   - User's time: not read.
+   - Tokens: not read.
 
 1\. **13:21** — I read the `--katalog` option of the `zlecenie-recenzja.py` script as the database directory, although it is the output directory, so two review-request files were created in the repository tree (later moved to `~/.local/state`).
    - Model and effort: helper Claude Opus 5.5, effort high.
