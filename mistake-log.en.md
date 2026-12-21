@@ -72,9 +72,14 @@ address. What goes out is read before it is pushed.
 
 **Model and effort — who did what (from the session record):**
 - Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — assignments for file 135, arena reviews, the user's choices.
-- Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — SQL database files 135 and 136: the file, tests, trial, upload, save, measurement. Entries 1 and 3 refer to it.
+- Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — SQL database files 135 and 136: the file, tests, trial, upload, save, measurement; import of 63 PDFs to production and the import check script. Entries 1, 3 and 8 refer to it.
 - Helper 2: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — Codex startup warnings in the sandbox. Entries 5 and 7 refer to it.
 - Entries 2, 4 and 6 refer to the lead session.
+
+8\. **17:49** — The helper wrote the import check script with two bugs (a doubled directory in the state paths, a corpus fingerprint formula that did not strip the `SEK|` prefix), which produced a false "corpus differs" and state files written to the wrong directory, found only when used on production.
+   - Model and effort: helper Claude Opus 5.5, effort high.
+   - User's time: not read.
+   - Tokens: not read.
 
 7\. **17:39** — The helper preceded commands with an unnecessary `cd` into the project directory many times, against CLAUDE.md (the rule about not preceding commands with `cd`).
    - Model and effort: helper Claude Opus 5.5, effort high.
