@@ -51,6 +51,17 @@ address. What goes out is read before it is pushed.
 
 ---
 
+## 2026-12-21 — session `8cd6c48d-59f1-4a2d-994f-5d7a0a75c097` (SQL database — file 135)
+
+**Model and effort — who did what (from the session record):**
+- Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — assignments for file 135, arena reviews, the user's choices.
+- Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — SQL database file 135: the file, tests, trial, upload and save. Entry 1 refers to it.
+
+1\. **13:21** — I read the `--katalog` option of the `zlecenie-recenzja.py` script as the database directory, although it is the output directory, so two review-request files were created in the repository tree (later moved to `~/.local/state`).
+   - Model and effort: helper Claude Opus 5.5, effort high.
+   - User's time: not read.
+   - Tokens: not read.
+
 ## 2026-12-18 — session `d95380d0-0b90-4b48-ae50-8ae3340d656e` (SQL database — next items on the list)
 
 **Model and effort — who did what (from the session record):**

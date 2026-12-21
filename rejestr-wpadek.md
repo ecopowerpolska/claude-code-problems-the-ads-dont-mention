@@ -49,6 +49,17 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 ---
 
+## 2026-12-21 — sesja `8cd6c48d-59f1-4a2d-994f-5d7a0a75c097` (baza SQL — plik 135)
+
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — zlecenia pliku 135, recenzje areny, wybory użytkownika.
+- Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — plik 135 bazy SQL: plik, testy, próba, wgranie i zapis. Wpis 1 dotyczy jego.
+
+1\. **13:21** — Opcję `--katalog` skryptu `zlecenie-recenzja.py` odczytałem jako katalog bazy, choć to katalog wyniku, więc dwa pliki zlecenia recenzji powstały w drzewie repozytorium (przeniesione potem do `~/.local/state`).
+   - Model i effort: pomocnik Claude Opus 5.5, effort high.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
 ## 2026-12-18 — sesja `d95380d0-0b90-4b48-ae50-8ae3340d656e` (baza SQL — kolejne pozycje listy)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
