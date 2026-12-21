@@ -51,6 +51,31 @@ address. What goes out is read before it is pushed.
 
 ---
 
+## 2026-12-21 — session `a2b046d8-521d-4a9b-a576-ba8a132fc860` (Ollama model download and speed-up plan)
+
+**Model and effort — who did what (from the session record):**
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination, report and rollout plan, sending to Codex online. Entry 3 refers to it.
+- Helper 1: Claude Opus 5.6 (`claude-opus-5-6`), effort high (`pomocnik-high`) — fix of the model download script. No mistakes.
+- Helper 2: Claude Sonnet 5.6 (`claude-sonnet-5-6`), effort medium (`pomocnik-medium`) — Ollama and ComfyUI recommendations from the documentation. Entry 1 refers to it.
+- Helper 3: Claude Sonnet 5.6 (`claude-sonnet-5-6`), effort medium (`pomocnik-medium`) — reading the state of Ollama and ComfyUI on two machines. Entry 2 refers to it.
+
+3\. **22:37** — I added stages to the rollout plan that switch Open WebUI and the Mail program to the router, which the user had not ordered, and sent that plan to Codex online for review.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: not read.
+   - Tokens: not read.
+
+2\. **22:28** — The helper prefixed some commands with `cd`, although the assignment explicitly forbade it.
+   - Model and effort: helper 3 Claude Sonnet 5.6, effort medium.
+   - User's time: not read.
+   - Tokens: not read.
+
+1\. **22:13** — The helper fetched about 55 pages and files instead of the economical mode of up to 30 chosen by the user.
+   - Model and effort: helper 2 Claude Sonnet 5.6, effort medium.
+   - User's time: not read.
+   - Tokens: 241,024 for the helper's whole run.
+
+---
+
 ## 2026-12-21 — session `1f12c055-6020-41a5-b7ed-b0bac47eb36d` (preparing an HP ProBook laptop for sale)
 
 **Model and effort — who did what (from the session record):**

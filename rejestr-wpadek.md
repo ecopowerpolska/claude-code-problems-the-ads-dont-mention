@@ -49,6 +49,31 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 ---
 
+## 2026-12-21 — sesja `a2b046d8-521d-4a9b-a576-ba8a132fc860` (pobieranie modelu Ollamy i plan przyspieszenia)
+
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie, raport i plan wdrożenia, wysyłka do Codexa online. Wpis 3 dotyczy jej.
+- Pomocnik 1: Claude Opus 5.6 (`claude-opus-5-6`), effort high (`pomocnik-high`) — naprawa skryptu pobierania modeli. Bez wpadek.
+- Pomocnik 2: Claude Sonnet 5.6 (`claude-sonnet-5-6`), effort medium (`pomocnik-medium`) — zalecenia Ollamy i ComfyUI z dokumentacji. Wpis 1 dotyczy jego.
+- Pomocnik 3: Claude Sonnet 5.6 (`claude-sonnet-5-6`), effort medium (`pomocnik-medium`) — odczyt stanu Ollamy i ComfyUI na dwóch maszynach. Wpis 2 dotyczy jego.
+
+3\. **22:37** — Dopisałem do planu wdrożenia etapy zmiany Open WebUI i Poczty na router, których użytkownik nie zlecił, i wysłałem taki plan do oceny Codexowi online.
+   - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
+2\. **22:28** — Pomocnik poprzedzał część poleceń przedrostkiem `cd`, choć zlecenie wprost tego zakazywało.
+   - Model i effort: pomocnik 3 Claude Sonnet 5.6, effort medium.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
+1\. **22:13** — Pomocnik pobrał około 55 stron i plików zamiast wybranego przez użytkownika trybu oszczędnego do 30.
+   - Model i effort: pomocnik 2 Claude Sonnet 5.6, effort medium.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: 241 024 na cały przebieg pomocnika.
+
+---
+
 ## 2026-12-21 — sesja `1f12c055-6020-41a5-b7ed-b0bac47eb36d` (przygotowanie laptopa HP ProBook do sprzedaży)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
