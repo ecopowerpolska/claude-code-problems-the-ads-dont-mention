@@ -71,7 +71,12 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
 - Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — zlecenia pliku 135, recenzje areny, wybory użytkownika.
 - Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — pliki 135 i 136 bazy SQL: plik, testy, próba, wgranie, zapis, pomiar. Wpisy 1 i 3 dotyczą jego.
-- Wpis 2 dotyczy sesji prowadzącej.
+- Wpisy 2 i 4 dotyczą sesji prowadzącej.
+
+4\. **16:46** — Podałem użytkownikowi nieprawdę, że Codex lokalny zakończył turę bez odpowiedzi, wnioskując z braku paska „Working” w jednym odczycie okna, choć model nadal pracował (zmieniający się wiersz rozumowania), i na tej podstawie ponowiłem pytanie o wgranie.
+   - Model i effort: sesja prowadząca Claude Opus 5.5, effort xhigh.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 3\. **14:52** — Do kontroli składni modułów Python użyłem `py_compile` zamiast `ast.parse`, wbrew skillowi potwor-podzial §C4 (kontrola odczytowa nie może zapisywać plików).
    - Model i effort: pomocnik Claude Opus 5.5, effort high.
