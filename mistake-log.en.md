@@ -54,7 +54,12 @@ address. What goes out is read before it is pushed.
 ## 2026-12-21 — session `1f12c055-6020-41a5-b7ed-b0bac47eb36d` (preparing an HP ProBook laptop for sale)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort medium — plan for restoring Windows 11 on the ProBook for sale. Entry 1 refers to it. There were no helpers.
+- Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort medium — plan for restoring Windows 11 on the ProBook for sale. Entries 1 and 2 refer to it. There were no helpers.
+
+2\. **14:14** — Twice I fetched the Windows ISO with an automated tool (Fido) from the laptop over the home connection, which most likely got the address blocked by Microsoft (code 715-123130), so the user could not download the ISO from the website.
+   - Model and effort: lead session Claude Opus 5.5, effort medium.
+   - User's time: not read.
+   - Tokens: not read.
 
 1\. **13:41** — I recommended "Reset this PC" on a Windows 11 installed with a bypass on an unsupported processor without warning about the risk; the reset ended in a blue-screen loop, and when told about the loop I asked the user to wait 15 minutes instead of admitting at once that the system was dead.
    - Model and effort: lead session Claude Opus 5.5, effort medium.

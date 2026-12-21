@@ -52,7 +52,12 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-21 — sesja `1f12c055-6020-41a5-b7ed-b0bac47eb36d` (przygotowanie laptopa HP ProBook do sprzedaży)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort medium — plan przywrócenia Windows 11 na ProBooku do sprzedaży. Wpis 1 dotyczy jej. Pomocników nie było.
+- Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort medium — plan przywrócenia Windows 11 na ProBooku do sprzedaży. Wpisy 1 i 2 dotyczą jej. Pomocników nie było.
+
+2\. **14:14** — Dwa razy pobierałem ISO Windows automatem (Fido) z laptopa przez domowe łącze, co najpewniej spowodowało blokadę adresu przez Microsoft (kod 715-123130), przez którą użytkownik nie mógł pobrać ISO ze strony.
+   - Model i effort: sesja prowadząca Claude Opus 5.5, effort medium.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 1\. **13:41** — Doradziłem „Resetuj ten komputer” na Windows 11 postawionym obejściem na nieobsługiwanym procesorze bez ostrzeżenia o ryzyku; reset skończył się pętlą niebieskich ekranów, a na meldunek o pętli kazałem czekać 15 minut zamiast od razu przyznać, że system padł.
    - Model i effort: sesja prowadząca Claude Opus 5.5, effort medium.
