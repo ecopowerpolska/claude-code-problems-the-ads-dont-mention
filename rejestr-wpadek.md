@@ -52,10 +52,15 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-21 — sesja `a2b046d8-521d-4a9b-a576-ba8a132fc860` (pobieranie modelu Ollamy i plan przyspieszenia)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie, raport i plan wdrożenia, wysyłka do Codexa online. Wpisy 3, 4, 5, 6 i 7 dotyczą jej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie, raport i plan wdrożenia, wysyłka do Codexa online. Wpisy 3, 4, 5, 6, 7 i 8 dotyczą jej.
 - Pomocnik 1: Claude Opus 5.6 (`claude-opus-5-6`), effort high (`pomocnik-high`) — naprawa skryptu pobierania modeli. Bez wpadek.
 - Pomocnik 2: Claude Sonnet 5.6 (`claude-sonnet-5-6`), effort medium (`pomocnik-medium`) — zalecenia Ollamy i ComfyUI z dokumentacji. Wpis 1 dotyczy jego.
 - Pomocnik 3: Claude Sonnet 5.6 (`claude-sonnet-5-6`), effort medium (`pomocnik-medium`) — odczyt stanu Ollamy i ComfyUI na dwóch maszynach. Wpis 2 dotyczy jego.
+
+8\. **09:46** (2026-12-22) — W oknie pobierania modeli zabrakło wyboru MTP: dodatek był znany od listopada, ale trafił tylko do zapisu jako „niezbudowany”, więc użytkownik pobierał modele, nie wiedząc, że MTP leży w osobnym pliku.
+   - Model i effort: budowa okna w listopadzie nie odczytano; dziś sesja prowadząca Claude Opus 5.6, effort medium.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 7\. **09:36** (2026-12-22) — Kazałem użytkownikowi pobrać Mistral 5 Nano, nie sprawdzając, że wymaga on nowszej Ollamy (0.40.25) niż zainstalowana (0.40.24), więc pobranie od razu padło.
    - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium.
