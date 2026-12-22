@@ -102,7 +102,12 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-21 — sesja `1f12c055-6020-41a5-b7ed-b0bac47eb36d` (przygotowanie laptopa HP ProBook do sprzedaży)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort medium — plan przywrócenia Windows 11 na ProBooku do sprzedaży. Wpisy 1–5 dotyczą jej. Pomocników nie było.
+- Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort medium — plan przywrócenia Windows 11 na ProBooku do sprzedaży. Wpisy 1–6 dotyczą jej. Pomocników nie było.
+
+6\. **09:50** — Mój automat czekał 25 minut (09:21–09:46) na wynik aktualizacji, choć ich proces padł zaraz po starcie, bo nie sprawdzał, czy proces żyje; zauważyłem to dopiero po pytaniu użytkownika.
+   - Model i effort: sesja prowadząca Claude Opus 5.5, effort medium.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 5\. **09:19** — Podgląd instalacji aktualizacji miał limit godziny i wygasł o 23:59, cztery minuty przed końcem instalacji (00:03), więc laptop stał bez pracy przez 9 godzin, aż użytkownik zapytał o stan.
    - Model i effort: sesja prowadząca Claude Opus 5.5, effort medium.

@@ -104,7 +104,12 @@ address. What goes out is read before it is pushed.
 ## 2026-12-21 — session `1f12c055-6020-41a5-b7ed-b0bac47eb36d` (preparing an HP ProBook laptop for sale)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort medium — plan for restoring Windows 11 on the ProBook for sale. Entries 1–5 refer to it. There were no helpers.
+- Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort medium — plan for restoring Windows 11 on the ProBook for sale. Entries 1–6 refer to it. There were no helpers.
+
+6\. **09:50** — My automation waited 25 minutes (09:21–09:46) for the update result although the update process had died right after starting, because it did not check whether the process was alive; I noticed only when the user asked.
+   - Model and effort: lead session Claude Opus 5.5, effort medium.
+   - User's time: not read.
+   - Tokens: not read.
 
 5\. **09:19** — The update-installation monitor had a one-hour limit and expired at 23:59, four minutes before the installation finished (00:03), so the laptop sat idle for 9 hours until the user asked for the status.
    - Model and effort: lead session Claude Opus 5.5, effort medium.
