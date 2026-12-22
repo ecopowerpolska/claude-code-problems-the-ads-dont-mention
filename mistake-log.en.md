@@ -57,12 +57,17 @@ address. What goes out is read before it is pushed.
 ## 2026-12-22 — session `c478b6c7-1afe-4f30-aab9-418e31015311` (finishing the SQL database, urgent list)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task briefs. Entries 1–10 refer to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task briefs. Entries 1–11 refer to it.
 - Helper 1: opus, effort high (`pomocnik-high`) — "SQL database: urgent list, step 1"; started without the user's choice, stopped. Entry 1 refers to its launch.
 - Helper 2: opus, effort medium (`pomocnik-medium`) — "SQL database: backups and publisher (step 1)".
-- Helper 3: opus, effort medium (`pomocnik-medium`) — "SQL database: documents (steps 4 and 5)". Entries 9 and 10 refer to it.
+- Helper 3: opus, effort medium (`pomocnik-medium`) — "SQL database: documents (steps 4 and 5)". Entries 9, 10 and 11 refer to it.
 - Helper 4: opus, effort medium (`pomocnik-medium`) — "SQL database: panel (steps 3 and 7)".
 - Helper 5: opus, effort medium (`pomocnik-medium`) — "SQL database: law, KSeF, NBP, stock market (step 8)".
+
+11\. **13:42** — THE SAME THING YET AGAIN: in several conversations the user had forbidden dealing with large drawings from attachments, and Claude AGAIN did exactly what it was not supposed to do, AGAIN burned tokens on it and AGAIN took the user's time; this is not a one-off mistake but a repeated disregard of an instruction given many times.
+   - Model and effort: lead session Claude Opus 5.6, effort medium (the task brief); helper 3, opus, effort medium (execution).
+   - User's time: about 9 min this time (13:29:49–13:38:55), already counted in entry 9.
+   - Tokens: this time 69,568 new (input, cache write, output) and 1,939,712 read from cache, already counted in entry 9.
 
 10\. **13:39** — Even though the user had already said in several conversations not to deal with reading large drawings from attachments, Claude still burned tokens and spent time on it; entry 9 put this too mildly, as an instruction given "earlier".
    - Model and effort: lead session Claude Opus 5.6, effort medium (the task brief); helper 3, opus, effort medium (execution).
