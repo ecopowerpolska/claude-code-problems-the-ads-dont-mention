@@ -173,7 +173,12 @@ address. What goes out is read before it is pushed.
 - Helper 2: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — Codex startup warnings in the sandbox. Entries 5 and 7 refer to it.
 - Helper 3: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — evidence matrix for the import check and fixes to the check based on it. Entry 20 refers to it.
 - Helper 4: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — import of the second format (XLSX) and further database build. Entry 23 refers to it.
-- Entries 2, 4, 6, 16, 17, 18, 21, 22 and 24 refer to the lead session.
+- Entries 2, 4, 6, 16, 17, 18, 21, 22, 24 and 25 refer to the lead session.
+
+25\. **12:21** (2026-12-22) — The lead session, on its own and without the user's consent, ordered the DOCX format to be dropped from the database plan (because the source files were missing), instead of checking the reader on test files.
+   - Model and effort: lead session Claude Opus 5.5, effort not read.
+   - User's time: not read.
+   - Tokens: not read.
 
 24\. **12:03** (2026-12-22) — The lead session started a new helper (XLSX import) without the window for choosing the split, model and effort that is required before a new agent; it showed the window only later.
    - Model and effort: lead session Claude Opus 5.5, effort not read.
