@@ -178,7 +178,12 @@ address. What goes out is read before it is pushed.
 - Helper 2: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — Codex startup warnings in the sandbox. Entries 5 and 7 refer to it.
 - Helper 3: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — evidence matrix for the import check and fixes to the check based on it. Entry 20 refers to it.
 - Helper 4: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — import of the second format (XLSX) and further database build. Entry 23 refers to it.
-- Entries 2, 4, 6, 16, 17, 18, 21, 22, 24 and 25 refer to the lead session.
+- Entries 2, 4, 6, 16, 17, 18, 21, 22, 24, 25 and 26 refer to the lead session.
+
+26\. **12:55** (2026-12-22) — A tragic Claude Code mistake that sabotaged the user's work: the lead session did not write the user's 2026-12-22 decisions on building the SQL database the way large companies do, quickly and efficiently (company practice, blocking only for real risk, imports without asking after a green trial, one helper at a time), into the SQL database skill, the build instructions (the list) or DECISIONS.md, despite the instruction to complete the documentation, although it knew that a decision applies only once it is written into the skill and DECISIONS.md — it recorded them only in session memory and briefs, so the next session would have gone back to the old rules and the work would not have moved forward.
+   - Model and effort: lead session Claude Opus 5.5, effort not read.
+   - User's time: not read.
+   - Tokens: not read.
 
 25\. **12:21** (2026-12-22) — The lead session, on its own and without the user's consent, ordered the DOCX format to be dropped from the database plan (because the source files were missing), instead of checking the reader on test files.
    - Model and effort: lead session Claude Opus 5.5, effort not read.
