@@ -118,8 +118,8 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 7\. **11:45** — Nie zastosowałem się do obowiązującego skilla wyglądu panelu: zbudowałem zakładkę „Naprawa Windowsa” w szarym, matowym stylu zamiast według wzorca zakładki Testy i oddałem ją użytkownikowi bez porównania ze zrzutem wzorca, czego skill wymaga przed oddaniem.
    - Model i effort: Claude Opus 5.5, sesja prowadząca effort medium, pomocnik 2 effort high.
-   - Czas użytkownika: nie odczytano; pomocnik 2 pracował 24 min 49 s przy budowie i 5 min 16 s przy sprawdzeniu na żywo (licznik narzędzia Agent).
-   - Tokeny: nie odczytano dla sesji prowadzącej; pomocnik 2 — 214 050 przy budowie i 280 345 przy sprawdzeniu na żywo (licznik narzędzia Agent).
+   - Czas użytkownika: nie odczytano; pomocnik 2 pracował 24 min 49 s przy budowie i 5 min 16 s przy sprawdzeniu na żywo (licznik narzędzia Agent); poprawa wyglądu razem z sekcją kluczy Windows 27 min 22 s.
+   - Tokeny: nie odczytano dla sesji prowadzącej; pomocnik 2 — 214 050 przy budowie i 280 345 przy sprawdzeniu na żywo (licznik narzędzia Agent); poprawa wyglądu razem z sekcją kluczy Windows 257 261.
 
 6\. **09:50** — Mój automat czekał 25 minut (09:21–09:46) na wynik aktualizacji, choć ich proces padł zaraz po starcie, bo nie sprawdzał, czy proces żyje; zauważyłem to dopiero po pytaniu użytkownika.
    - Model i effort: sesja prowadząca Claude Opus 5.5, effort medium.
