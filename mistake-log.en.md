@@ -57,12 +57,17 @@ address. What goes out is read before it is pushed.
 ## 2026-12-22 — session `c478b6c7-1afe-4f30-aab9-418e31015311` (finishing the SQL database, urgent list)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task briefs. Entries 1–9 refer to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task briefs. Entries 1–10 refer to it.
 - Helper 1: opus, effort high (`pomocnik-high`) — "SQL database: urgent list, step 1"; started without the user's choice, stopped. Entry 1 refers to its launch.
 - Helper 2: opus, effort medium (`pomocnik-medium`) — "SQL database: backups and publisher (step 1)".
-- Helper 3: opus, effort medium (`pomocnik-medium`) — "SQL database: documents (steps 4 and 5)". Entry 9 refers to it.
+- Helper 3: opus, effort medium (`pomocnik-medium`) — "SQL database: documents (steps 4 and 5)". Entries 9 and 10 refer to it.
 - Helper 4: opus, effort medium (`pomocnik-medium`) — "SQL database: panel (steps 3 and 7)".
 - Helper 5: opus, effort medium (`pomocnik-medium`) — "SQL database: law, KSeF, NBP, stock market (step 8)".
+
+10\. **13:39** — Even though the user had already said in several conversations not to deal with reading large drawings from attachments, Claude still burned tokens and spent time on it; entry 9 put this too mildly, as an instruction given "earlier".
+   - Model and effort: lead session Claude Opus 5.6, effort medium (the task brief); helper 3, opus, effort medium (execution).
+   - User's time: about 9 min (13:29:49–13:38:55); the same time as in entry 9, not additional.
+   - Tokens: 69,568 new (input, cache write, output) and 1,939,712 read from cache; the same as in entry 9, not additional.
 
 9\. **13:39** — I told a helper to find the cause of and fix the slow reading of attachments, and it therefore worked on reading very large technical drawings, although the user had said earlier that they review e-mails with such attachments themselves and the automation is to skip them; Claude had not recorded that instruction in the rules for building the database.
    - Model and effort: lead session Claude Opus 5.6, effort medium (the task brief); helper 3, opus, effort medium (execution).

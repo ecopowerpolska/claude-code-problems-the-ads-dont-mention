@@ -55,12 +55,17 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-22 — sesja `c478b6c7-1afe-4f30-aab9-418e31015311` (dokończenie bazy SQL, lista pilna)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie i zlecenia. Wpisy 1–9 dotyczą jej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie i zlecenia. Wpisy 1–10 dotyczą jej.
 - Pomocnik 1: opus, effort high (`pomocnik-high`) — „Baza SQL: lista pilna, krok 1”; uruchomiony bez wyboru użytkownika, zatrzymany. Wpis 1 dotyczy jego uruchomienia.
 - Pomocnik 2: opus, effort medium (`pomocnik-medium`) — „Baza SQL: kopie i wydawca (krok 1)”.
-- Pomocnik 3: opus, effort medium (`pomocnik-medium`) — „Baza SQL: dokumenty (kroki 4 i 5)”. Wpis 9 dotyczy jego.
+- Pomocnik 3: opus, effort medium (`pomocnik-medium`) — „Baza SQL: dokumenty (kroki 4 i 5)”. Wpisy 9 i 10 dotyczą jego.
 - Pomocnik 4: opus, effort medium (`pomocnik-medium`) — „Baza SQL: panel (kroki 3 i 7)”.
 - Pomocnik 5: opus, effort medium (`pomocnik-medium`) — „Baza SQL: prawo, KSeF, NBP, giełda (krok 8)”.
+
+10\. **13:39** — Pomimo że użytkownik już w kilku rozmowach mówił, żeby nie zajmować się odczytem dużych rysunków z załączników, Claude nadal spalił na to tokeny i poświęcił czas; wpis 9 podawał to zbyt łagodnie, jako polecenie wydane „wcześniej”.
+   - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium (zlecenie); pomocnik 3, opus, effort medium (wykonanie).
+   - Czas użytkownika: ok. 9 min (13:29:49–13:38:55); ten sam czas co we wpisie 9, nie dodatkowy.
+   - Tokeny: 69 568 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 1 939 712 odczytanych z pamięci podręcznej; te same co we wpisie 9, nie dodatkowe.
 
 9\. **13:39** — Kazałem pomocnikowi szukać przyczyny i naprawy powolnego odczytu załączników, a on przez to opracowywał odczyt bardzo dużych rysunków technicznych, choć użytkownik mówił wcześniej, że maile z takimi załącznikami przegląda sam i automat ma je pomijać; tego polecenia Claude nie zapisał w zasadach budowy bazy.
    - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium (zlecenie); pomocnik 3, opus, effort medium (wykonanie).
