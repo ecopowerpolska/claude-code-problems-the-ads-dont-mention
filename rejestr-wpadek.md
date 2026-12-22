@@ -153,7 +153,12 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — pliki 135 i 136 bazy SQL: plik, testy, próba, wgranie, zapis, pomiar; import 63 PDF na produkcję i skrypt kontroli importu. Wpisy 1, 3, 8, 9, 10, 11, 12, 13, 14, 15 i 19 dotyczą jego.
 - Pomocnik 2: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — ostrzeżenia startowe Codexa w piaskownicy. Wpisy 5 i 7 dotyczą jego.
 - Pomocnik 3: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — macierz dowodów kontroli importu i poprawki kontroli według niej. Wpis 20 dotyczy jego.
-- Wpisy 2, 4, 6, 16, 17, 18 i 21 dotyczą sesji prowadzącej.
+- Wpisy 2, 4, 6, 16, 17, 18, 21 i 22 dotyczą sesji prowadzącej.
+
+22\. **11:43** (2026-12-22) — Sesja prowadząca przerzuciła na użytkownika ręczny odbiór pierwszego formatu (przeglądanie dokumentów w panelu), zamiast wziąć odpowiedzialność za wynik na podstawie zielonych testów automatycznych, jak robi się to w firmach.
+   - Model i effort: sesja prowadząca Claude Opus 5.5, effort nie odczytano.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 21\. **11:25** (2026-12-22) — Sesja prowadząca wymyślała zbędne procedury kontroli importu, które hamowały rozwój projektu: zamiast przyjętej praktyki (transakcja, ograniczenia w bazie, proste sprawdzenia po imporcie, próby odtworzenia) przez 11 rund budowała własny skrypt z najostrzejszą regułą recenzji, wbrew zasadzie skilla bazy SQL »najpierw przyjęty sposób, bez własnego wynalazku«, co kosztowało ok. 7 godzin i setki tysięcy tokenów. Procedury i regułę recenzji wymyśliła i wybrała świadomie — to były jej decyzje, nie przypadek ani wina recenzenta.
    - Model i effort: sesja prowadząca Claude Opus 5.5, effort nie odczytano.
