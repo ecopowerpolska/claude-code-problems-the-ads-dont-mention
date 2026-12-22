@@ -57,12 +57,17 @@ address. What goes out is read before it is pushed.
 ## 2026-12-22 — session `c478b6c7-1afe-4f30-aab9-418e31015311` (finishing the SQL database, urgent list)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task briefs. Entries 1–16 refer to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task briefs. Entries 1–17 refer to it.
 - Helper 1: opus, effort high (`pomocnik-high`) — "SQL database: urgent list, step 1"; started without the user's choice, stopped. Entry 1 refers to its launch.
 - Helper 2: opus, effort medium (`pomocnik-medium`) — "SQL database: backups and publisher (step 1)". Entries 15 and 16 refer to the trials it ran.
-- Helper 3: opus, effort medium (`pomocnik-medium`) — "SQL database: documents (steps 4 and 5)". Entries 9, 10 and 11 refer to it.
+- Helper 3: opus, effort medium (`pomocnik-medium`) — "SQL database: documents (steps 4 and 5)". Entries 9, 10, 11 and 17 refer to it.
 - Helper 4: opus, effort medium (`pomocnik-medium`) — "SQL database: panel (steps 3 and 7)". Entry 12 refers to it.
 - Helper 5: opus, effort medium (`pomocnik-medium`) — "SQL database: law, KSeF, NBP, stock market (step 8)". Entries 15 and 16 refer to it.
+
+17\. **14:53** — Claude prepared and ordered the copying of all 506 e-mails from two mailboxes into the SQL database, including spam and drafts, although the user had never told it to: the database was meant to provide knowledge for answering e-mails; Claude did not say plainly what it was copying until the user asked, and before that only the permission mechanism had stopped it. It then went on searching the conversation records instead of admitting the error at once.
+   - Model and effort: ordered by the lead session Claude Opus 5.6, effort medium; prepared by helper 3, opus, effort medium.
+   - User's time: 1 h 25 min 28 s of work in the wrong direction (13:27:37–14:53:05).
+   - Tokens: 2,175,676 new (input, cache write, output) and 27,392,023 read from cache; this is all the work of helper 3 in this session, including prices from scans and the cost given in entries 9–11, plus the conversation about it in the lead session.
 
 16\. **14:25** — FOR THE SECOND TIME on the same day file 137 (KSeF invoices, NBP exchange rates, market quotes) went to the trial and the review with errors of the same kind: after the three reported cases were fixed, the reviewer found six more places where contradictory data was accepted or skipped silently; the second trial had to be stopped.
    - Model and effort: the fix was written by helper 5, opus, effort medium; the trial was started by helper 2, opus, effort medium; the lead session, Claude Opus 5.6, effort medium, let it go to the trial.

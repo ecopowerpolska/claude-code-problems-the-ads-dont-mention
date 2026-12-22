@@ -55,12 +55,17 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-22 — sesja `c478b6c7-1afe-4f30-aab9-418e31015311` (dokończenie bazy SQL, lista pilna)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie i zlecenia. Wpisy 1–16 dotyczą jej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie i zlecenia. Wpisy 1–17 dotyczą jej.
 - Pomocnik 1: opus, effort high (`pomocnik-high`) — „Baza SQL: lista pilna, krok 1”; uruchomiony bez wyboru użytkownika, zatrzymany. Wpis 1 dotyczy jego uruchomienia.
 - Pomocnik 2: opus, effort medium (`pomocnik-medium`) — „Baza SQL: kopie i wydawca (krok 1)”. Wpisy 15 i 16 dotyczą prowadzonych przez niego prób.
-- Pomocnik 3: opus, effort medium (`pomocnik-medium`) — „Baza SQL: dokumenty (kroki 4 i 5)”. Wpisy 9, 10 i 11 dotyczą jego.
+- Pomocnik 3: opus, effort medium (`pomocnik-medium`) — „Baza SQL: dokumenty (kroki 4 i 5)”. Wpisy 9, 10, 11 i 17 dotyczą jego.
 - Pomocnik 4: opus, effort medium (`pomocnik-medium`) — „Baza SQL: panel (kroki 3 i 7)”. Wpis 12 dotyczy jego.
 - Pomocnik 5: opus, effort medium (`pomocnik-medium`) — „Baza SQL: prawo, KSeF, NBP, giełda (krok 8)”. Wpisy 15 i 16 dotyczą jego.
+
+17\. **14:53** — Claude przygotował i zlecił skopiowanie do bazy SQL wszystkich 506 maili z dwóch skrzynek, także spamu i szkiców, choć użytkownik nigdy tego nie kazał: baza miała dawać wiedzę do odpowiadania na maile; Claude nie powiedział wprost, co kopiuje, dopóki użytkownik sam nie zapytał, a zatrzymał to wcześniej tylko mechanizm uprawnień. Potem przeszukiwał jeszcze zapisy rozmów, zamiast od razu przyznać błąd.
+   - Model i effort: zlecała sesja prowadząca Claude Opus 5.6, effort medium; przygotowywał pomocnik 3, opus, effort medium.
+   - Czas użytkownika: 1 h 25 min 28 s pracy w złym kierunku (13:27:37–14:53:05).
+   - Tokeny: 2 175 676 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 27 392 023 odczytanych z pamięci podręcznej; to cała praca pomocnika 3 w tej sesji, razem z cenami ze skanów i kosztem z wpisów 9–11, oraz rozmowa o tym w sesji prowadzącej.
 
 16\. **14:25** — DRUGI RAZ tego samego dnia plik 137 (faktury KSeF, kursy NBP, notowania) poszedł do próby i recenzji z błędami tego samego rodzaju: po naprawie trzech wskazanych przypadków recenzent znalazł sześć kolejnych miejsc, w których sprzeczne dane były przyjmowane albo pomijane po cichu; drugą próbę trzeba było przerwać.
    - Model i effort: poprawkę napisał pomocnik 5, opus, effort medium; próbę uruchomił pomocnik 2, opus, effort medium; do próby dopuściła ją sesja prowadząca, Claude Opus 5.6, effort medium.
