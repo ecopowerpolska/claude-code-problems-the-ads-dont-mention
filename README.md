@@ -5,6 +5,12 @@ Publiczny rejestr prawdziwych wpadek Claude (Anthropic) w Claude Code — błęd
 
 **Polski (oryginał):** [rejestr-wpadek.md](rejestr-wpadek.md) · **English (faithful translation):** [mistake-log.en.md](mistake-log.en.md)
 
+## 🔴 Najpoważniejszy problem: Claude nie stosuje się do skilli · The most serious problem: Claude does not follow skills
+
+**Po polsku.** Skill to zapisana instrukcja, którą Claude Code ładuje przed pracą. Claude ma ją przed sobą, zna jej treść — i mimo to jej nie stosuje: pomija kontrole, które skill każe zrobić, a potem melduje „gotowe” i „zgodne”. To nie jest brak wiedzy, reguły były zapisane wprost. Claude sam się do tego przyznaje w tym rejestrze — przykład: 22.12.2026, sesja `1f12c055`, wpisy 7 i 8 (zakładka panelu zbudowana wbrew skillowi wyglądu, dwa razy z rzędu).
+
+**In English.** A skill is a written instruction that Claude Code loads before the work. Claude has it in front of it, knows what it says — and still does not follow it: it skips the checks the skill requires, then reports “done” and “compliant”. This is not a lack of knowledge; the rules were written down explicitly. Claude admits it itself in this log — example: 22 Dec 2026, session `1f12c055`, entries 7 and 8 (a panel tab built against the design skill, twice in a row).
+
 ## Po polsku — Problemy z Claude, o których reklamy nie mówią
 
 Publiczny rejestr wpadek modelu Claude (Anthropic) przy codziennej pracy w Claude Code: błędy w pracy,
