@@ -162,7 +162,18 @@ address. What goes out is read before it is pushed.
 - Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — SQL database files 135 and 136: the file, tests, trial, upload, save, measurement; import of 63 PDFs to production and the import check script. Entries 1, 3, 8, 9, 10, 11, 12, 13, 14, 15 and 19 refer to it.
 - Helper 2: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — Codex startup warnings in the sandbox. Entries 5 and 7 refer to it.
 - Helper 3: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — evidence matrix for the import check and fixes to the check based on it. Entry 20 refers to it.
-- Entries 2, 4, 6, 16, 17, 18, 21 and 22 refer to the lead session.
+- Helper 4: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — import of the second format (XLSX) and further database build. Entry 23 refers to it.
+- Entries 2, 4, 6, 16, 17, 18, 21, 22 and 24 refer to the lead session.
+
+24\. **12:03** (2026-12-22) — The lead session started a new helper (XLSX import) without the window for choosing the split, model and effort that is required before a new agent; it showed the window only later.
+   - Model and effort: lead session Claude Opus 5.5, effort not read.
+   - User's time: not read.
+   - Tokens: not read.
+
+23\. **12:03** (2026-12-22) — Helper 4 (XLSX import) twice used `cd /dev/null` at the start of a command despite the ban on `cd` in its brief; the command did not change the directory.
+   - Model and effort: helper 4 Claude Opus 5.5, effort high.
+   - User's time: not read.
+   - Tokens: not read.
 
 22\. **11:43** (2026-12-22) — The lead session pushed the manual acceptance of the first format (browsing the documents in the panel) onto the user, instead of taking responsibility for the result on the basis of green automated tests, as companies do.
    - Model and effort: lead session Claude Opus 5.5, effort not read.

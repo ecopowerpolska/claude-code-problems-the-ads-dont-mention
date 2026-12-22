@@ -160,7 +160,18 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — pliki 135 i 136 bazy SQL: plik, testy, próba, wgranie, zapis, pomiar; import 63 PDF na produkcję i skrypt kontroli importu. Wpisy 1, 3, 8, 9, 10, 11, 12, 13, 14, 15 i 19 dotyczą jego.
 - Pomocnik 2: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — ostrzeżenia startowe Codexa w piaskownicy. Wpisy 5 i 7 dotyczą jego.
 - Pomocnik 3: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — macierz dowodów kontroli importu i poprawki kontroli według niej. Wpis 20 dotyczy jego.
-- Wpisy 2, 4, 6, 16, 17, 18, 21 i 22 dotyczą sesji prowadzącej.
+- Pomocnik 4: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — import drugiego formatu (XLSX) i dalsza budowa bazy. Wpis 23 dotyczy jego.
+- Wpisy 2, 4, 6, 16, 17, 18, 21, 22 i 24 dotyczą sesji prowadzącej.
+
+24\. **12:03** (2026-12-22) — Sesja prowadząca uruchomiła nowego pomocnika (import XLSX) bez okna wyboru podziału, modelu i effortu wymaganego przed nowym agentem; okno pokazała dopiero później.
+   - Model i effort: sesja prowadząca Claude Opus 5.5, effort nie odczytano.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
+
+23\. **12:03** (2026-12-22) — Pomocnik 4 (import XLSX) dwa razy użył `cd /dev/null` na początku polecenia mimo zakazu `cd` w zleceniu; polecenie nie zmieniło katalogu.
+   - Model i effort: pomocnik 4 Claude Opus 5.5, effort high.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 22\. **11:43** (2026-12-22) — Sesja prowadząca przerzuciła na użytkownika ręczny odbiór pierwszego formatu (przeglądanie dokumentów w panelu), zamiast wziąć odpowiedzialność za wynik na podstawie zielonych testów automatycznych, jak robi się to w firmach.
    - Model i effort: sesja prowadząca Claude Opus 5.5, effort nie odczytano.
