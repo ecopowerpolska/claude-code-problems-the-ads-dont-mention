@@ -57,12 +57,17 @@ address. What goes out is read before it is pushed.
 ## 2026-12-22 — session `c478b6c7-1afe-4f30-aab9-418e31015311` (finishing the SQL database, urgent list)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task briefs. Entries 1–17 refer to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task briefs. Entries 1–18 refer to it.
 - Helper 1: opus, effort high (`pomocnik-high`) — "SQL database: urgent list, step 1"; started without the user's choice, stopped. Entry 1 refers to its launch.
 - Helper 2: opus, effort medium (`pomocnik-medium`) — "SQL database: backups and publisher (step 1)". Entries 15 and 16 refer to the trials it ran.
-- Helper 3: opus, effort medium (`pomocnik-medium`) — "SQL database: documents (steps 4 and 5)". Entries 9, 10, 11 and 17 refer to it.
+- Helper 3: opus, effort medium (`pomocnik-medium`) — "SQL database: documents (steps 4 and 5)". Entries 9, 10, 11, 17 and 18 refer to it.
 - Helper 4: opus, effort medium (`pomocnik-medium`) — "SQL database: panel (steps 3 and 7)". Entry 12 refers to it.
 - Helper 5: opus, effort medium (`pomocnik-medium`) — "SQL database: law, KSeF, NBP, stock market (step 8)". Entries 15 and 16 refer to it.
+
+18\. **14:55** — CRITICAL PROBLEM OF THE WHOLE PROJECT, ON CLAUDE'S SIDE: Claude itself invented the copying of all e-mails into the SQL database and ran it as an urgent task, although the database was meant to serve for answering e-mails; it would have clogged the database with spam, drafts and other people's messages and blocked its main purpose. Meanwhile what the mail program really needs was not done: the price list of the first mailbox has 0 items, the second has no price list at all, and the mail program is not connected to the database. The goal of the database as recorded by Claude did not say what it is for: the mail program appeared there only in the order of work, with "everything in the plan" in first place. The user considers this sabotage of the project.
+   - Model and effort: lead session Claude Opus 5.6, effort medium; helper 3, opus, effort medium; the list item was created in previous sessions, whose models are given in their sections.
+   - User's time: 2 min 34 s of conversation on top of the time in entry 17 (14:53:05–14:55:39).
+   - Tokens: 33,196 new (input, cache write, output) and 3,390,849 read from cache on top of the cost in entry 17; the cost of previous sessions is not included.
 
 17\. **14:53** — Claude prepared and ordered the copying of all 506 e-mails from two mailboxes into the SQL database, including spam and drafts, although the user had never told it to: the database was meant to provide knowledge for answering e-mails; Claude did not say plainly what it was copying until the user asked, and before that only the permission mechanism had stopped it. It then went on searching the conversation records instead of admitting the error at once.
    - Model and effort: ordered by the lead session Claude Opus 5.6, effort medium; prepared by helper 3, opus, effort medium.
