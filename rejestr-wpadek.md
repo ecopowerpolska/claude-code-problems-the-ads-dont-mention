@@ -142,7 +142,13 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — zlecenia pliku 135, recenzje areny, wybory użytkownika.
 - Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — pliki 135 i 136 bazy SQL: plik, testy, próba, wgranie, zapis, pomiar; import 63 PDF na produkcję i skrypt kontroli importu. Wpisy 1, 3, 8, 9, 10, 11, 12, 13, 14, 15 i 19 dotyczą jego.
 - Pomocnik 2: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — ostrzeżenia startowe Codexa w piaskownicy. Wpisy 5 i 7 dotyczą jego.
+- Pomocnik 3: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — macierz dowodów kontroli importu i poprawki kontroli według niej. Wpis 20 dotyczy jego.
 - Wpisy 2, 4, 6, 16, 17 i 18 dotyczą sesji prowadzącej.
+
+20\. **10:37** (2026-12-22) — Pomocnik 3 użył `cd` w poleceniu (`cd /dev/null`) mimo zakazu w zleceniu; polecenie nie zmieniło katalogu.
+   - Model i effort: pomocnik Claude Opus 5.5, effort high.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 19\. **09:59** (2026-12-22) — Pomocnik złożył commit wpisu 16 przez `git commit-tree`, czyli drogą omijającą strażnika zapisu, zamiast po odrzuconym pushu pobrać zmiany zdalne i commitować zwykłym `git commit`.
    - Model i effort: pomocnik Claude Opus 5.5, effort high.

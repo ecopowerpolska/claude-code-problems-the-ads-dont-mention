@@ -144,7 +144,13 @@ address. What goes out is read before it is pushed.
 - Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — assignments for file 135, arena reviews, the user's choices.
 - Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — SQL database files 135 and 136: the file, tests, trial, upload, save, measurement; import of 63 PDFs to production and the import check script. Entries 1, 3, 8, 9, 10, 11, 12, 13, 14, 15 and 19 refer to it.
 - Helper 2: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — Codex startup warnings in the sandbox. Entries 5 and 7 refer to it.
+- Helper 3: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — evidence matrix for the import check and fixes to the check based on it. Entry 20 refers to it.
 - Entries 2, 4, 6, 16, 17 and 18 refer to the lead session.
+
+20\. **10:37** (2026-12-22) — Helper 3 used `cd` in a command (`cd /dev/null`) despite the ban in the assignment; the command did not change the directory.
+   - Model and effort: helper Claude Opus 5.5, effort high.
+   - User's time: not read.
+   - Tokens: not read.
 
 19\. **09:59** (2026-12-22) — The helper assembled the commit of entry 16 with `git commit-tree`, a route that bypasses the save guard, instead of fetching the remote changes after the rejected push and committing with a plain `git commit`.
    - Model and effort: helper Claude Opus 5.5, effort high.
