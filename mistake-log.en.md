@@ -54,6 +54,17 @@ address. What goes out is read before it is pushed.
 
 ---
 
+## 2026-12-22 — session `11764556-6cdb-42fd-b293-f0d88265d2a9` (SQL database, price list of the first mailbox)
+
+**Model and effort — who did what (from the session record):**
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and questions to the user. Entry 1 refers to it.
+- Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Reading the first mailbox's prices from the database". Entry 1 refers to its second run (VAT and the way of entering prices).
+
+1\. **18:38** — Claude asked the user about VAT, the scope of the price list and the way of entering prices, although the user had answered this on 2026-11-24 and 2026-12-01 and the answers were in the conversation records and in the rules from the mail program; Claude did not check them before asking, and proposed moving away from the calculator, which the user had ordered to be kept in the database as a copy of the calculator from the website.
+   - Model and effort: lead session Claude Opus 5.6, effort medium; helper 1, sonnet, effort medium.
+   - User's time: 7 min 27 s (18:29:44–18:37:11).
+   - Tokens: 320,407 new (input, cache write, output) and 4,474,673 read from cache; the lead session from the first needless question and the second run of helper 1.
+
 ## 2026-12-22 — session `c478b6c7-1afe-4f30-aab9-418e31015311` (finishing the SQL database, urgent list)
 
 **Model and effort — who did what (from the session record):**

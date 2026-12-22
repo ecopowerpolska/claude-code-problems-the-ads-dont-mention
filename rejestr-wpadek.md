@@ -52,6 +52,17 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 ---
 
+## 2026-12-22 — sesja `11764556-6cdb-42fd-b293-f0d88265d2a9` (baza SQL, cennik pierwszej skrzynki)
+
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie i pytania do użytkownika. Wpis 1 dotyczy jej.
+- Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Odczyt cen pierwszej skrzynki z bazy”. Wpis 1 dotyczy jego drugiego przebiegu (VAT i droga wpisu).
+
+1\. **18:38** — Claude pytał użytkownika o VAT, zakres cennika i sposób wpisu cen, choć użytkownik odpowiedział na to 2026-11-24 i 2026-12-01, a odpowiedzi były w zapisach rozmów i w regułach z Poczty; Claude ich nie sprawdził przed zadaniem pytań i zaproponował odejście od kalkulatora, który użytkownik kazał trzymać w bazie jako kopię kalkulatora ze strony.
+   - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium; pomocnik 1, sonnet, effort medium.
+   - Czas użytkownika: 7 min 27 s (18:29:44–18:37:11).
+   - Tokeny: 320 407 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 4 474 673 odczytanych z pamięci podręcznej; sesja prowadząca od pierwszego zbędnego pytania i drugi przebieg pomocnika 1.
+
 ## 2026-12-22 — sesja `c478b6c7-1afe-4f30-aab9-418e31015311` (dokończenie bazy SQL, lista pilna)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
