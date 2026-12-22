@@ -114,7 +114,14 @@ address. What goes out is read before it is pushed.
 ## 2026-12-21 — session `1f12c055-6020-41a5-b7ed-b0bac47eb36d` (preparing an HP ProBook laptop for sale)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort medium — plan for restoring Windows 11 on the ProBook for sale. Entries 1–6 refer to it. There were no helpers.
+- Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort medium — plan for restoring Windows 11 on the ProBook for sale, then coordination of the “Windows Repair” cockpit. Entries 1–7 refer to it.
+- Helper 1: Claude Opus 5.5, effort high — scripts `potwor/narzedzia/windows-laptop/` and the `potwor-windows-laptop` skill.
+- Helper 2: Claude Opus 5.5, effort high — the “Windows Repair” panel tab.
+
+7\. **11:45** — I did not follow the current panel design skill: I built the “Windows Repair” tab in a grey, matte style instead of following the Tests tab pattern and handed it to the user without comparing it with the pattern's screenshot, which the skill requires before handover.
+   - Model and effort: Claude Opus 5.5, lead session effort medium, helper 2 effort high.
+   - User's time: not read.
+   - Tokens: not read.
 
 6\. **09:50** — My automation waited 25 minutes (09:21–09:46) for the update result although the update process had died right after starting, because it did not check whether the process was alive; I noticed only when the user asked.
    - Model and effort: lead session Claude Opus 5.5, effort medium.
