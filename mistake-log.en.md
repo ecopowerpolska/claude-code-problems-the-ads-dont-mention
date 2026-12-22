@@ -55,9 +55,14 @@ address. What goes out is read before it is pushed.
 
 **Model and effort — who did what (from the session record):**
 - Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination, report and rollout plan, sending to Codex online. Entries 3, 4, 5, 6, 7 and 8 refer to it.
-- Helper 1: Claude Opus 5.6 (`claude-opus-5-6`), effort high (`pomocnik-high`) — fix of the model download script. No mistakes.
+- Helper 1: Claude Opus 5.6 (`claude-opus-5-6`), effort high (`pomocnik-high`) — fix of the model download script, rebuild of the add-on windows and the MTP field. Entry 9 refers to it.
 - Helper 2: Claude Sonnet 5.6 (`claude-sonnet-5-6`), effort medium (`pomocnik-medium`) — Ollama and ComfyUI recommendations from the documentation. Entry 1 refers to it.
 - Helper 3: Claude Sonnet 5.6 (`claude-sonnet-5-6`), effort medium (`pomocnik-medium`) — reading the state of Ollama and ComfyUI on two machines. Entry 2 refers to it.
+
+9\. **10:58** (2026-12-22) — The helper ran the panel tests against the live panel instead of a mock, so the user's actions really ran: an attempt to download a non-existent model, two project reviews, a terminal window, and a plugin switched off and on again.
+   - Model and effort: helper 1, Claude Opus 5.6, effort high; the lead session's brief did not forbid tests against the live panel.
+   - User's time: not read.
+   - Tokens: not read.
 
 8\. **09:46** (2026-12-22) — The model download window had no MTP option: the add-on had been known since November but was only written down as "not built", so the user downloaded models without knowing that MTP sits in a separate file.
    - Model and effort: building the window in November not read; today lead session Claude Opus 5.6, effort medium.

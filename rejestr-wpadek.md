@@ -53,9 +53,14 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
 - Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie, raport i plan wdrożenia, wysyłka do Codexa online. Wpisy 3, 4, 5, 6, 7 i 8 dotyczą jej.
-- Pomocnik 1: Claude Opus 5.6 (`claude-opus-5-6`), effort high (`pomocnik-high`) — naprawa skryptu pobierania modeli. Bez wpadek.
+- Pomocnik 1: Claude Opus 5.6 (`claude-opus-5-6`), effort high (`pomocnik-high`) — naprawa skryptu pobierania modeli, przebudowa okien dodatków i pola MTP. Wpis 9 dotyczy jego.
 - Pomocnik 2: Claude Sonnet 5.6 (`claude-sonnet-5-6`), effort medium (`pomocnik-medium`) — zalecenia Ollamy i ComfyUI z dokumentacji. Wpis 1 dotyczy jego.
 - Pomocnik 3: Claude Sonnet 5.6 (`claude-sonnet-5-6`), effort medium (`pomocnik-medium`) — odczyt stanu Ollamy i ComfyUI na dwóch maszynach. Wpis 2 dotyczy jego.
+
+9\. **10:58** (2026-12-22) — Pomocnik puścił testy panelu na działającym panelu zamiast na atrapie, więc naprawdę uruchomiły się czynności użytkownika: próba pobrania nieistniejącego modelu, dwa przeglądy projektu, okno terminala oraz wyłączenie i włączenie wtyczki.
+   - Model i effort: pomocnik 1, Claude Opus 5.6, effort high; zlecenie sesji prowadzącej nie zabraniało testów na działającym panelu.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 8\. **09:46** (2026-12-22) — W oknie pobierania modeli zabrakło wyboru MTP: dodatek był znany od listopada, ale trafił tylko do zapisu jako „niezbudowany”, więc użytkownik pobierał modele, nie wiedząc, że MTP leży w osobnym pliku.
    - Model i effort: budowa okna w listopadzie nie odczytano; dziś sesja prowadząca Claude Opus 5.6, effort medium.
