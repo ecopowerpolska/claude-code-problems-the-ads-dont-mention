@@ -144,7 +144,12 @@ address. What goes out is read before it is pushed.
 - Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — assignments for file 135, arena reviews, the user's choices.
 - Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — SQL database files 135 and 136: the file, tests, trial, upload, save, measurement; import of 63 PDFs to production and the import check script. Entries 1, 3, 8, 9, 10, 11, 12, 13, 14 and 15 refer to it.
 - Helper 2: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — Codex startup warnings in the sandbox. Entries 5 and 7 refer to it.
-- Entries 2, 4, 6, 16 and 17 refer to the lead session.
+- Entries 2, 4, 6, 16, 17 and 18 refer to the lead session.
+
+18\. **09:58** (2026-12-22) — The lead session itself stopped the work on the import check and proposed skipping it, instead of fixing the way of working, although the stage has to be done properly.
+   - Model and effort: lead session Claude Opus 5.5, effort not read.
+   - User's time: not read.
+   - Tokens: not read.
 
 17\. **09:56** (2026-12-22) — The lead session blamed the reviewer (“it keeps inventing ever more artificial cases”), although the errors found were real errors in code written under its supervision.
    - Model and effort: lead session Claude Opus 5.5, effort not read.
