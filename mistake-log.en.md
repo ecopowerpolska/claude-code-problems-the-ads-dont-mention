@@ -57,12 +57,17 @@ address. What goes out is read before it is pushed.
 ## 2026-12-22 — session `c478b6c7-1afe-4f30-aab9-418e31015311` (finishing the SQL database, urgent list)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task briefs. Entries 1–15 refer to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task briefs. Entries 1–16 refer to it.
 - Helper 1: opus, effort high (`pomocnik-high`) — "SQL database: urgent list, step 1"; started without the user's choice, stopped. Entry 1 refers to its launch.
-- Helper 2: opus, effort medium (`pomocnik-medium`) — "SQL database: backups and publisher (step 1)". Entry 15 refers to the trial it ran.
+- Helper 2: opus, effort medium (`pomocnik-medium`) — "SQL database: backups and publisher (step 1)". Entries 15 and 16 refer to the trials it ran.
 - Helper 3: opus, effort medium (`pomocnik-medium`) — "SQL database: documents (steps 4 and 5)". Entries 9, 10 and 11 refer to it.
 - Helper 4: opus, effort medium (`pomocnik-medium`) — "SQL database: panel (steps 3 and 7)". Entry 12 refers to it.
-- Helper 5: opus, effort medium (`pomocnik-medium`) — "SQL database: law, KSeF, NBP, stock market (step 8)". Entry 15 refers to it.
+- Helper 5: opus, effort medium (`pomocnik-medium`) — "SQL database: law, KSeF, NBP, stock market (step 8)". Entries 15 and 16 refer to it.
+
+16\. **14:25** — FOR THE SECOND TIME on the same day file 137 (KSeF invoices, NBP exchange rates, market quotes) went to the trial and the review with errors of the same kind: after the three reported cases were fixed, the reviewer found six more places where contradictory data was accepted or skipped silently; the second trial had to be stopped.
+   - Model and effort: the fix was written by helper 5, opus, effort medium; the trial was started by helper 2, opus, effort medium; the lead session, Claude Opus 5.6, effort medium, let it go to the trial.
+   - User's time: 3 min 58 s of delay (14:21:00–14:24:58, candidate, trial and review), without the time of both fixes.
+   - Tokens: 388,729 new (input, cache write, output) and 5,332,299 read from cache, helper 2 and the lead session together, without the cost of the fixes.
 
 15\. **14:04** — File 137 of the SQL database (KSeF invoices, NBP exchange rates, market quotes) went to the trial and the review with three data errors: a correction could be linked to the wrong invoice, a second invoice with a similar number was skipped as a duplicate, and a contradictory currency of a quote was silently ignored; the trial was wasted and the deployment was delayed.
    - Model and effort: the file was written by helper 5, opus, effort medium; the trial was run by helper 2, opus, effort medium; the lead session, Claude Opus 5.6, effort medium, let it go to the trial.
