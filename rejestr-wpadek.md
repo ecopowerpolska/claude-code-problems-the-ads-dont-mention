@@ -18,8 +18,11 @@ pogrupowane tematycznie i tak zostaje.
 
 **4. Wzór wpisu — krótko, w punktach:** jedno zdanie o tym, co zostało zrobione źle, i trzy punkty pod nim:
 `N\. **GG:MM** — co zrobiłem źle (jedno zdanie).` / `- Model i effort: …` / `- Czas użytkownika: …` / `- Tokeny: …`
-Bez opisu przebiegu, bez tłumaczenia się, bez akapitów. Godzina z odczytu (`date '+%H:%M'`), liczby z odczytu; czego nie odczytano,
-pisze się „nie odczytano”. Numer rośnie z czasem (najnowszy wpis ma najwyższy numer i stoi najwyżej), kropka po numerze
+Bez opisu przebiegu, bez tłumaczenia się, bez akapitów. Godzina z odczytu (`date '+%H:%M'`), liczby z odczytu.
+**Czas i tokeny zawsze liczbami, policzone PRZED wpisem** z zapisu sesji (pkt 5) i zapisów pomocników
+`<identyfikator sesji>/subagents/`: czas z pól `timestamp` od błędnego działania do naprawy albo wpisu, tokeny z pól `usage`
+(każda odpowiedź raz, po `message.id`; nowe osobno, odczyt z pamięci podręcznej osobno). „Nie odczytano” wolno napisać tylko,
+gdy zapis nie istnieje, razem z nazwą brakującego pliku. Numer rośnie z czasem (najnowszy wpis ma najwyższy numer i stoi najwyżej), kropka po numerze
 z ukośnikiem `\.`, między wpisami pusty wiersz. **Pisze się „użytkownik”, nigdy imię.**
 
 **5. Model i effort — kto czym się zajmował:** pod nagłówkiem sesji stoi lista: sesja prowadząca (model, effort,
@@ -52,12 +55,17 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-22 — sesja `c478b6c7-1afe-4f30-aab9-418e31015311` (dokończenie bazy SQL, lista pilna)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie i zlecenia. Wpisy 1–7 dotyczą jej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie i zlecenia. Wpisy 1–8 dotyczą jej.
 - Pomocnik 1: opus, effort high (`pomocnik-high`) — „Baza SQL: lista pilna, krok 1”; uruchomiony bez wyboru użytkownika, zatrzymany. Wpis 1 dotyczy jego uruchomienia.
 - Pomocnik 2: opus, effort medium (`pomocnik-medium`) — „Baza SQL: kopie i wydawca (krok 1)”.
 - Pomocnik 3: opus, effort medium (`pomocnik-medium`) — „Baza SQL: dokumenty (kroki 4 i 5)”.
 - Pomocnik 4: opus, effort medium (`pomocnik-medium`) — „Baza SQL: panel (kroki 3 i 7)”.
 - Pomocnik 5: opus, effort medium (`pomocnik-medium`) — „Baza SQL: prawo, KSeF, NBP, giełda (krok 8)”.
+
+8\. **13:34** — We wpisach 1–7 podałem „nie odczytano” przy czasie i tokenach, choć nie próbowałem ich odczytać, a miałem do nich dostęp w zapisie sesji; rejestr zaniżał przez to pokazany koszt błędów Claude, a zasada, która na to pozwalała, nie została zmieniona mimo polecenia użytkownika z 2026-12-22 11:47, żeby takie ilości dopisywać.
+   - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 1 min 26 s (13:33:19–13:34:45, do chwili wpisu).
+   - Tokeny: 31 201 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 1 136 082 odczytanych z pamięci podręcznej, do chwili wpisu.
 
 7\. **13:32** — Wpadek 3–6 nie wpisałem do rejestru od razu, choć taki jest obowiązek; zrobiłem to dopiero na polecenie użytkownika.
    - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium.

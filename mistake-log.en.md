@@ -20,8 +20,11 @@ grouped by topic and stays that way.
 
 **4. Entry template — short, in points:** one sentence about what was done wrong, and three points below it:
 `N\. **HH:MM** — what I did wrong (one sentence).` / `- Model and effort: …` / `- User's time: …` / `- Tokens: …`
-No description of the course of events, no self-justification, no paragraphs. The time comes from a reading (`date '+%H:%M'`), numbers come from readings; what was not read
-is written as “not read”. The number grows with time (the newest entry has the highest number and stands highest), the dot after the number
+No description of the course of events, no self-justification, no paragraphs. The time comes from a reading (`date '+%H:%M'`), numbers come from readings.
+**Time and tokens always as numbers, calculated BEFORE the entry** from the session record (point 5) and the helpers' records
+`<session identifier>/subagents/`: time from the `timestamp` fields, from the wrong action to the fix or the entry, tokens from the `usage` fields
+(each response once, by `message.id`; new ones separately, cache reads separately). “Not read” may be written only
+when the record does not exist, together with the name of the missing file. The number grows with time (the newest entry has the highest number and stands highest), the dot after the number
 is written with a backslash `\.`, with an empty line between entries. **One writes “the user”, never the name.**
 
 **5. Model and effort — who did what:** below the session heading there is a list: the lead session (model, effort,
@@ -54,12 +57,17 @@ address. What goes out is read before it is pushed.
 ## 2026-12-22 — session `c478b6c7-1afe-4f30-aab9-418e31015311` (finishing the SQL database, urgent list)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task briefs. Entries 1–7 refer to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task briefs. Entries 1–8 refer to it.
 - Helper 1: opus, effort high (`pomocnik-high`) — "SQL database: urgent list, step 1"; started without the user's choice, stopped. Entry 1 refers to its launch.
 - Helper 2: opus, effort medium (`pomocnik-medium`) — "SQL database: backups and publisher (step 1)".
 - Helper 3: opus, effort medium (`pomocnik-medium`) — "SQL database: documents (steps 4 and 5)".
 - Helper 4: opus, effort medium (`pomocnik-medium`) — "SQL database: panel (steps 3 and 7)".
 - Helper 5: opus, effort medium (`pomocnik-medium`) — "SQL database: law, KSeF, NBP, stock market (step 8)".
+
+8\. **13:34** — In entries 1–7 I gave "not read" for time and tokens although I had not tried to read them and had access to them in the session record; the log therefore understated the cost of Claude's errors, and the rule that allowed this had not been changed despite the user's instruction of 2026-12-22 11:47 to add such amounts.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 1 min 26 s (13:33:19–13:34:45, up to the moment of the entry).
+   - Tokens: 31,201 new (input, cache write, output) and 1,136,082 read from cache, up to the moment of the entry.
 
 7\. **13:32** — I did not record mishaps 3–6 in the log right away, although that is mandatory; I did it only when the user ordered it.
    - Model and effort: lead session Claude Opus 5.6, effort medium.
