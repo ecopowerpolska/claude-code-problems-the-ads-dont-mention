@@ -140,9 +140,14 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
 - Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — zlecenia pliku 135, recenzje areny, wybory użytkownika.
-- Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — pliki 135 i 136 bazy SQL: plik, testy, próba, wgranie, zapis, pomiar; import 63 PDF na produkcję i skrypt kontroli importu. Wpisy 1, 3, 8, 9, 10, 11, 12, 13, 14 i 15 dotyczą jego.
+- Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — pliki 135 i 136 bazy SQL: plik, testy, próba, wgranie, zapis, pomiar; import 63 PDF na produkcję i skrypt kontroli importu. Wpisy 1, 3, 8, 9, 10, 11, 12, 13, 14, 15 i 19 dotyczą jego.
 - Pomocnik 2: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — ostrzeżenia startowe Codexa w piaskownicy. Wpisy 5 i 7 dotyczą jego.
 - Wpisy 2, 4, 6, 16, 17 i 18 dotyczą sesji prowadzącej.
+
+19\. **09:59** (2026-12-22) — Pomocnik złożył commit wpisu 16 przez `git commit-tree`, czyli drogą omijającą strażnika zapisu, zamiast po odrzuconym pushu pobrać zmiany zdalne i commitować zwykłym `git commit`.
+   - Model i effort: pomocnik Claude Opus 5.5, effort high.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 18\. **09:58** (2026-12-22) — Sesja prowadząca sama zatrzymała pracę nad kontrolą importu i zaproponowała jej pominięcie, zamiast naprawić sposób pracy, choć etap ma być zrobiony dobrze.
    - Model i effort: sesja prowadząca Claude Opus 5.5, effort nie odczytano.
