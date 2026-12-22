@@ -54,10 +54,15 @@ address. What goes out is read before it is pushed.
 ## 2026-12-21 — session `a2b046d8-521d-4a9b-a576-ba8a132fc860` (Ollama model download and speed-up plan)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination, report and rollout plan, sending to Codex online. Entries 3, 4, 5 and 6 refer to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination, report and rollout plan, sending to Codex online. Entries 3, 4, 5, 6 and 7 refer to it.
 - Helper 1: Claude Opus 5.6 (`claude-opus-5-6`), effort high (`pomocnik-high`) — fix of the model download script. No mistakes.
 - Helper 2: Claude Sonnet 5.6 (`claude-sonnet-5-6`), effort medium (`pomocnik-medium`) — Ollama and ComfyUI recommendations from the documentation. Entry 1 refers to it.
 - Helper 3: Claude Sonnet 5.6 (`claude-sonnet-5-6`), effort medium (`pomocnik-medium`) — reading the state of Ollama and ComfyUI on two machines. Entry 2 refers to it.
+
+7\. **09:36** (2026-12-22) — I told the user to download Mistral 5 Nano without checking that it requires a newer Ollama (0.40.25) than the installed one (0.40.24), so the download failed at once.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: not read.
+   - Tokens: not read.
 
 6\. **22:59** — I left out Mistral 5 Nano 95B from the user's list because I checked only the installed models, while the official version with MTP weights is in the Ollama library.
    - Model and effort: lead session Claude Opus 5.6, effort medium.
