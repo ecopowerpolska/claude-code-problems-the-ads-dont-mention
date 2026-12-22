@@ -176,7 +176,12 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 2: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — ostrzeżenia startowe Codexa w piaskownicy. Wpisy 5 i 7 dotyczą jego.
 - Pomocnik 3: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — macierz dowodów kontroli importu i poprawki kontroli według niej. Wpis 20 dotyczy jego.
 - Pomocnik 4: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — import drugiego formatu (XLSX) i dalsza budowa bazy. Wpis 23 dotyczy jego.
-- Wpisy 2, 4, 6, 16, 17, 18, 21, 22, 24, 25 i 26 dotyczą sesji prowadzącej.
+- Wpisy 2, 4, 6, 16, 17, 18, 21, 22, 24, 25, 26 i 27 dotyczą sesji prowadzącej.
+
+27\. **13:05** (2026-12-22) — Sesja prowadząca sama, bez decyzji użytkownika, zleciła wpisanie do skilla, DECISIONS.md i listy zmiany kolejności budowy bazy SQL (Poczta przed resztą bazy), traktując pytanie użytkownika jak decyzję; użytkownik dostał do zatwierdzenia zmianę skilla, której nie chciał.
+   - Model i effort: sesja prowadząca Claude Opus 5.5, effort nie odczytano.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 26\. **12:55** (2026-12-22) — Tragiczny błąd Claude Code, który sabotował pracę użytkownika: sesja prowadząca nie wpisała decyzji użytkownika z 2026-12-22 o budowie bazy SQL jak w dużych firmach, szybko i sprawnie (praktyka firm, blokowanie tylko za realne ryzyko, importy bez pytania po zielonej próbie, jeden pomocnik po kolei) do skilla bazy SQL, instrukcji budowy (listy) ani DECISIONS.md, mimo polecenia uzupełnienia dokumentacji, choć wiedziała, że decyzja obowiązuje dopiero po wpisaniu do skilla i DECISIONS.md — zapisała je tylko w pamięci sesji i zleceniach, więc kolejna sesja wróciłaby do starych zasad i praca nie poszłaby do przodu.
    - Model i effort: sesja prowadząca Claude Opus 5.5, effort nie odczytano.
