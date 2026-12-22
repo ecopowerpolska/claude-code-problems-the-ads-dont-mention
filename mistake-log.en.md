@@ -57,8 +57,14 @@ address. What goes out is read before it is pushed.
 ## 2026-12-22 — session `11764556-6cdb-42fd-b293-f0d88265d2a9` (SQL database, price list of the first mailbox)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and questions to the user. Entry 1 refers to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and questions to the user. Entries 1 and 2 refer to it.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Reading the first mailbox's prices from the database". Entry 1 refers to its second run (VAT and the way of entering prices).
+- Helper 2: sonnet, effort medium (`pomocnik-medium`) — "Saving the changes and the trial run of file 137" (later files 138 and 139). Entry 2 includes its usage.
+
+2\. **23:19** — The review requests sent to the arena asked for a verdict and blocking errors instead of directly asking for a list of all errors, so the errors in files 137 and 138 surfaced piece by piece in successive rounds.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 1 h 37 min (21:42:10–23:19).
+   - Tokens: 1,219,480 new (input, cache write, output) and 27,671,969 read from cache; lead session and helper 2 during that time.
 
 1\. **18:38** — Claude asked the user about VAT, the scope of the price list and the way of entering prices, although the user had answered this on 2026-11-24 and 2026-12-01 and the answers were in the conversation records and in the rules from the mail program; Claude did not check them before asking, and proposed moving away from the calculator, which the user had ordered to be kept in the database as a copy of the calculator from the website.
    - Model and effort: lead session Claude Opus 5.6, effort medium; helper 1, sonnet, effort medium.

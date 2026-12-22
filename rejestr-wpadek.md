@@ -55,8 +55,14 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-22 — sesja `11764556-6cdb-42fd-b293-f0d88265d2a9` (baza SQL, cennik pierwszej skrzynki)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie i pytania do użytkownika. Wpis 1 dotyczy jej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie i pytania do użytkownika. Wpisy 1 i 2 dotyczą jej.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Odczyt cen pierwszej skrzynki z bazy”. Wpis 1 dotyczy jego drugiego przebiegu (VAT i droga wpisu).
+- Pomocnik 2: sonnet, effort medium (`pomocnik-medium`) — „Zapis zmian i próba pliku 137” (potem pliki 138 i 139). Wpis 2 obejmuje jego zużycie.
+
+2\. **23:19** — Zlecenia oceny na arenę pytały o werdykt i błędy blokujące zamiast wprost o wypisanie wszystkich błędów, więc błędy plików 137 i 138 wychodziły po kawałku w kolejnych rundach.
+   - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 1 h 37 min (21:42:10–23:19).
+   - Tokeny: 1 219 480 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 27 671 969 odczytanych z pamięci podręcznej; sesja prowadząca i pomocnik 2 w tym czasie.
 
 1\. **18:38** — Claude pytał użytkownika o VAT, zakres cennika i sposób wpisu cen, choć użytkownik odpowiedział na to 2026-11-24 i 2026-12-01, a odpowiedzi były w zapisach rozmów i w regułach z Poczty; Claude ich nie sprawdził przed zadaniem pytań i zaproponował odejście od kalkulatora, który użytkownik kazał trzymać w bazie jako kopię kalkulatora ze strony.
    - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium; pomocnik 1, sonnet, effort medium.
