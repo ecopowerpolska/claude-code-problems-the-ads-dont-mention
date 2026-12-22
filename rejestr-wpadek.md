@@ -92,7 +92,12 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-21 — sesja `1f12c055-6020-41a5-b7ed-b0bac47eb36d` (przygotowanie laptopa HP ProBook do sprzedaży)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort medium — plan przywrócenia Windows 11 na ProBooku do sprzedaży. Wpisy 1–4 dotyczą jej. Pomocników nie było.
+- Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort medium — plan przywrócenia Windows 11 na ProBooku do sprzedaży. Wpisy 1–5 dotyczą jej. Pomocników nie było.
+
+5\. **09:19** — Podgląd instalacji aktualizacji miał limit godziny i wygasł o 23:59, cztery minuty przed końcem instalacji (00:03), więc laptop stał bez pracy przez 9 godzin, aż użytkownik zapytał o stan.
+   - Model i effort: sesja prowadząca Claude Opus 5.5, effort medium.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 4\. **22:59** — Mój automat aktualizacji restartował laptopa cztery razy w ciągu 12 minut, choć pobieranie aktualizacji kończyło się błędem „Odmowa dostępu”, bo nie sprawdzał wyniku przed restartem.
    - Model i effort: sesja prowadząca Claude Opus 5.5, effort medium.
