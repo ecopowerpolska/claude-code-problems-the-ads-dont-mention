@@ -52,10 +52,15 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-21 — sesja `a2b046d8-521d-4a9b-a576-ba8a132fc860` (pobieranie modelu Ollamy i plan przyspieszenia)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie, raport i plan wdrożenia, wysyłka do Codexa online. Wpisy 3, 4, 5, 6, 7, 8, 10, 11, 12 i 13 dotyczą jej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie, raport i plan wdrożenia, wysyłka do Codexa online. Wpisy 3, 4, 5, 6, 7, 8, 10, 11, 12, 13 i 14 dotyczą jej.
 - Pomocnik 1: Claude Opus 5.6 (`claude-opus-5-6`), effort high (`pomocnik-high`) — naprawa skryptu pobierania modeli, przebudowa okien dodatków i pola MTP. Wpis 9 dotyczy jego.
 - Pomocnik 2: Claude Sonnet 5.6 (`claude-sonnet-5-6`), effort medium (`pomocnik-medium`) — zalecenia Ollamy i ComfyUI z dokumentacji. Wpis 1 dotyczy jego.
 - Pomocnik 3: Claude Sonnet 5.6 (`claude-sonnet-5-6`), effort medium (`pomocnik-medium`) — odczyt stanu Ollamy i ComfyUI na dwóch maszynach. Wpis 2 dotyczy jego.
+
+14\. **13:18** (2026-12-22) — Skrypt pobierania modeli był według użytkownika naprawiany około 15 razy i za każdym razem wychodził nowy błąd (historia repozytorium: 28 zapisanych zmian tego pliku od 2026-08-28, razem z rozbudową), a w podsumowaniu dnia podałem jako osiągnięcie ustawienie domyślnego kontekstu 150 000, które jest pracą na kilka sekund.
+   - Model i effort: wcześniejsze naprawy nie odczytano; dziś sesja prowadząca Claude Opus 5.6, effort medium.
+   - Czas użytkownika: nie odczytano.
+   - Tokeny: nie odczytano.
 
 13\. **13:13** (2026-12-22) — Użytkownik chciał filtr N-gram w oknie pobierania modeli, a ja dodałem go tylko na liście modeli już zainstalowanych; potem bez jego polecenia kazałem pomocnikowi usunąć ten filtr z listy i pomocnik go usunął, a po odwołaniu przywracał.
    - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium.

@@ -54,10 +54,15 @@ address. What goes out is read before it is pushed.
 ## 2026-12-21 — session `a2b046d8-521d-4a9b-a576-ba8a132fc860` (Ollama model download and speed-up plan)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination, report and rollout plan, sending to Codex online. Entries 3, 4, 5, 6, 7, 8, 10, 11, 12 and 13 refer to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination, report and rollout plan, sending to Codex online. Entries 3, 4, 5, 6, 7, 8, 10, 11, 12, 13 and 14 refer to it.
 - Helper 1: Claude Opus 5.6 (`claude-opus-5-6`), effort high (`pomocnik-high`) — fix of the model download script, rebuild of the add-on windows and the MTP field. Entry 9 refers to it.
 - Helper 2: Claude Sonnet 5.6 (`claude-sonnet-5-6`), effort medium (`pomocnik-medium`) — Ollama and ComfyUI recommendations from the documentation. Entry 1 refers to it.
 - Helper 3: Claude Sonnet 5.6 (`claude-sonnet-5-6`), effort medium (`pomocnik-medium`) — reading the state of Ollama and ComfyUI on two machines. Entry 2 refers to it.
+
+14\. **13:18** (2026-12-22) — According to the user, the model download script had been fixed about 15 times and a new bug came up every time (repository history: 28 recorded changes to this file since 2026-08-28, including extensions), and in the summary of the day I presented setting the default context of 150,000 as an achievement, although it is a few seconds of work.
+   - Model and effort: earlier fixes not read; today lead session Claude Opus 5.6, effort medium.
+   - User's time: not read.
+   - Tokens: not read.
 
 13\. **13:13** (2026-12-22) — The user wanted the N-gram filter in the model download window, but I added it only to the list of already installed models; then, without the user's order, I told the helper to remove that filter from the list, and the helper removed it and, after I called it off, had to restore it.
    - Model and effort: lead session Claude Opus 5.6, effort medium.
