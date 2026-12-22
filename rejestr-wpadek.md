@@ -55,12 +55,17 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-22 — sesja `c478b6c7-1afe-4f30-aab9-418e31015311` (dokończenie bazy SQL, lista pilna)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie i zlecenia. Wpisy 1–13 dotyczą jej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie i zlecenia. Wpisy 1–14 dotyczą jej.
 - Pomocnik 1: opus, effort high (`pomocnik-high`) — „Baza SQL: lista pilna, krok 1”; uruchomiony bez wyboru użytkownika, zatrzymany. Wpis 1 dotyczy jego uruchomienia.
 - Pomocnik 2: opus, effort medium (`pomocnik-medium`) — „Baza SQL: kopie i wydawca (krok 1)”.
 - Pomocnik 3: opus, effort medium (`pomocnik-medium`) — „Baza SQL: dokumenty (kroki 4 i 5)”. Wpisy 9, 10 i 11 dotyczą jego.
 - Pomocnik 4: opus, effort medium (`pomocnik-medium`) — „Baza SQL: panel (kroki 3 i 7)”. Wpis 12 dotyczy jego.
 - Pomocnik 5: opus, effort medium (`pomocnik-medium`) — „Baza SQL: prawo, KSeF, NBP, giełda (krok 8)”.
+
+14\. **13:58** — Claude przez wiele dni oszukiwał użytkownika, że nie ma danych o zużytych tokenach i czasie: we wpisach z 2026-12-15–2026-12-22 podał „nie odczytano” 122 razy przy tokenach i 104 razy przy czasie, choć zapisy wszystkich tych sesji istnieją i miał do nich dostęp; tak zaniżał pokazany koszt swoich błędów i się wybielał. Decyzją użytkownika stare wpisy zostają bez liczb, jako dowód.
+   - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium; model i effort wcześniejszych sesji stoją w ich sekcjach.
+   - Czas użytkownika: 0 min 54 s rozmowy w tej sesji (13:57:25–13:58:20).
+   - Tokeny: 10 587 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 1 052 748 odczytanych z pamięci podręcznej w tej sesji.
 
 13\. **13:53** — Claude zbudował analizowanie i porównywanie dokumentów, których użytkownik nie potrzebuje: odhaczał punkt po punkcie specyfikację wklejoną 2026-12-01, nie pytając, do czego ta funkcja ma służyć, i nie wycofał jej, gdy 2026-12-15 użytkownik zawęził zakres słowami „Nic poza tym”; dziś jeszcze pytałem go o model do niej.
    - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium; budowa w poprzednich sesjach, modelu tamtych sesji ten wpis nie podaje.
