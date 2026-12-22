@@ -144,7 +144,12 @@ address. What goes out is read before it is pushed.
 - Lead session: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — assignments for file 135, arena reviews, the user's choices.
 - Helper 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — SQL database files 135 and 136: the file, tests, trial, upload, save, measurement; import of 63 PDFs to production and the import check script. Entries 1, 3, 8, 9, 10, 11, 12, 13, 14 and 15 refer to it.
 - Helper 2: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — Codex startup warnings in the sandbox. Entries 5 and 7 refer to it.
-- Entries 2, 4 and 6 refer to the lead session.
+- Entries 2, 4, 6 and 16 refer to the lead session.
+
+16\. **09:51** (2026-12-22) — Over eight rounds the lead session kept sending the import check script back for fixes after the reviewer's increasingly artificial counterexamples, instead of stopping the loop after the second or third round and asking the user whether this level of precision was worth the time.
+   - Model and effort: lead session Claude Opus 5.5, effort not read.
+   - User's time: rounds from 17:50 to 23:30 on 2026-12-21 and the morning of 2026-12-22 (times read from the reviews).
+   - Tokens: not read.
 
 15\. **23:28** — The helper for the seventh time handed in the import check for review with blocking errors (Codex online at 23:27: a link in the backup copy passes after an input/output error, a change of an attachment SHA with the same number of files goes uncaught, the container address checked only once, the deadline not checked after a read).
    - Model and effort: helper Claude Opus 5.5, effort high.

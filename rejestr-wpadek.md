@@ -142,7 +142,12 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Sesja prowadząca: Claude Opus 5.5 (`claude-opus-5-5`), effort xhigh — zlecenia pliku 135, recenzje areny, wybory użytkownika.
 - Pomocnik 1: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — pliki 135 i 136 bazy SQL: plik, testy, próba, wgranie, zapis, pomiar; import 63 PDF na produkcję i skrypt kontroli importu. Wpisy 1, 3, 8, 9, 10, 11, 12, 13, 14 i 15 dotyczą jego.
 - Pomocnik 2: Claude Opus 5.5 (`claude-opus-5-5`), effort high (`pomocnik-high`) — ostrzeżenia startowe Codexa w piaskownicy. Wpisy 5 i 7 dotyczą jego.
-- Wpisy 2, 4 i 6 dotyczą sesji prowadzącej.
+- Wpisy 2, 4, 6 i 16 dotyczą sesji prowadzącej.
+
+16\. **09:51** (2026-12-22) — Sesja prowadząca przez osiem rund odsyłała skrypt kontroli importu do poprawek po kolejnych coraz sztuczniejszych kontrprzykładach recenzenta, zamiast po drugiej–trzeciej rundzie zatrzymać pętlę i zapytać użytkownika, czy ta dokładność jest warta czasu.
+   - Model i effort: sesja prowadząca Claude Opus 5.5, effort nie odczytano.
+   - Czas użytkownika: rundy od 17:50 do 23:30 dnia 2026-12-21 i rano 2026-12-22 (godziny z odczytu recenzji).
+   - Tokeny: nie odczytano.
 
 15\. **23:28** — Pomocnik siódmy raz oddał do recenzji kontrolę importu z błędami blokującymi (Codex online 23:27: dowiązanie w kopii przechodzi po błędzie wejścia/wyjścia, zmiana SHA załącznika przy tej samej liczbie plików nieuchwycona, adres kontenera sprawdzany tylko raz, termin nie sprawdzany po odczycie).
    - Model i effort: pomocnik Claude Opus 5.5, effort high.
