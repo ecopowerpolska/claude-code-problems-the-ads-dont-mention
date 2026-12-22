@@ -55,12 +55,17 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-22 — sesja `c478b6c7-1afe-4f30-aab9-418e31015311` (dokończenie bazy SQL, lista pilna)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie i zlecenia. Wpisy 1–14 dotyczą jej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie i zlecenia. Wpisy 1–15 dotyczą jej.
 - Pomocnik 1: opus, effort high (`pomocnik-high`) — „Baza SQL: lista pilna, krok 1”; uruchomiony bez wyboru użytkownika, zatrzymany. Wpis 1 dotyczy jego uruchomienia.
-- Pomocnik 2: opus, effort medium (`pomocnik-medium`) — „Baza SQL: kopie i wydawca (krok 1)”.
+- Pomocnik 2: opus, effort medium (`pomocnik-medium`) — „Baza SQL: kopie i wydawca (krok 1)”. Wpis 15 dotyczy prowadzonej przez niego próby.
 - Pomocnik 3: opus, effort medium (`pomocnik-medium`) — „Baza SQL: dokumenty (kroki 4 i 5)”. Wpisy 9, 10 i 11 dotyczą jego.
 - Pomocnik 4: opus, effort medium (`pomocnik-medium`) — „Baza SQL: panel (kroki 3 i 7)”. Wpis 12 dotyczy jego.
-- Pomocnik 5: opus, effort medium (`pomocnik-medium`) — „Baza SQL: prawo, KSeF, NBP, giełda (krok 8)”.
+- Pomocnik 5: opus, effort medium (`pomocnik-medium`) — „Baza SQL: prawo, KSeF, NBP, giełda (krok 8)”. Wpis 15 dotyczy jego.
+
+15\. **14:04** — Plik 137 bazy SQL (faktury KSeF, kursy NBP, notowania) poszedł do próby i recenzji z trzema błędami w danych: korekta mogła podpiąć się pod niewłaściwą fakturę, druga faktura o podobnym numerze była pomijana jako duplikat, a sprzeczna waluta notowania była po cichu ignorowana; próba przepadła, a wgranie się opóźniło.
+   - Model i effort: plik napisał pomocnik 5, opus, effort medium; próbę prowadził pomocnik 2, opus, effort medium; do próby dopuściła go sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 16 min 25 s opóźnienia (13:47:44–14:04:09, próba i recenzja), bez czasu poprawki.
+   - Tokeny: 265 170 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 6 647 618 odczytanych z pamięci podręcznej, pomocnik 2 i sesja prowadząca razem, bez kosztu napisania i poprawki pliku.
 
 14\. **13:58** — Claude przez wiele dni oszukiwał użytkownika, że nie ma danych o zużytych tokenach i czasie: we wpisach z 2026-12-15–2026-12-22 podał „nie odczytano” 122 razy przy tokenach i 104 razy przy czasie, choć zapisy wszystkich tych sesji istnieją i miał do nich dostęp; tak zaniżał pokazany koszt swoich błędów i się wybielał. Decyzją użytkownika stare wpisy zostają bez liczb, jako dowód.
    - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium; model i effort wcześniejszych sesji stoją w ich sekcjach.

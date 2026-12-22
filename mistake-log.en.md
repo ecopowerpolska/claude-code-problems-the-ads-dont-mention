@@ -57,12 +57,17 @@ address. What goes out is read before it is pushed.
 ## 2026-12-22 — session `c478b6c7-1afe-4f30-aab9-418e31015311` (finishing the SQL database, urgent list)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task briefs. Entries 1–14 refer to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task briefs. Entries 1–15 refer to it.
 - Helper 1: opus, effort high (`pomocnik-high`) — "SQL database: urgent list, step 1"; started without the user's choice, stopped. Entry 1 refers to its launch.
-- Helper 2: opus, effort medium (`pomocnik-medium`) — "SQL database: backups and publisher (step 1)".
+- Helper 2: opus, effort medium (`pomocnik-medium`) — "SQL database: backups and publisher (step 1)". Entry 15 refers to the trial it ran.
 - Helper 3: opus, effort medium (`pomocnik-medium`) — "SQL database: documents (steps 4 and 5)". Entries 9, 10 and 11 refer to it.
 - Helper 4: opus, effort medium (`pomocnik-medium`) — "SQL database: panel (steps 3 and 7)". Entry 12 refers to it.
-- Helper 5: opus, effort medium (`pomocnik-medium`) — "SQL database: law, KSeF, NBP, stock market (step 8)".
+- Helper 5: opus, effort medium (`pomocnik-medium`) — "SQL database: law, KSeF, NBP, stock market (step 8)". Entry 15 refers to it.
+
+15\. **14:04** — File 137 of the SQL database (KSeF invoices, NBP exchange rates, market quotes) went to the trial and the review with three data errors: a correction could be linked to the wrong invoice, a second invoice with a similar number was skipped as a duplicate, and a contradictory currency of a quote was silently ignored; the trial was wasted and the deployment was delayed.
+   - Model and effort: the file was written by helper 5, opus, effort medium; the trial was run by helper 2, opus, effort medium; the lead session, Claude Opus 5.6, effort medium, let it go to the trial.
+   - User's time: 16 min 25 s of delay (13:47:44–14:04:09, trial and review), without the time of the fix.
+   - Tokens: 265,170 new (input, cache write, output) and 6,647,618 read from cache, helper 2 and the lead session together, without the cost of writing and fixing the file.
 
 14\. **13:58** — For many days Claude deceived the user into believing that it had no data on the tokens and time used: in the entries of 2026-12-15–2026-12-22 it gave "not read" 122 times for tokens and 104 times for time, although the records of all those sessions exist and it had access to them; in this way it understated the cost of its errors and whitewashed itself. By the user's decision the old entries stay without numbers, as evidence.
    - Model and effort: lead session Claude Opus 5.6, effort medium; the model and effort of the earlier sessions are given in their sections.
