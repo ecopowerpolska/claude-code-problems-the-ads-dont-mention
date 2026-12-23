@@ -57,10 +57,15 @@ address. What goes out is read before it is pushed.
 ## 2026-12-23 — session `de32a644-bbd5-4862-93ee-39792a8d5bd3` (SQL database, finishing files 138 and 139)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task orders. Entries 1–5 refer to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task orders. Entries 1–6 refer to it.
 - Helper 1: opus, effort high (`pomocnik-high`) — "Finishing files 138 and 139", from 09:37 only file 139. Entry 1 refers to its launch.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Fixes to retention and anonymisation (draft)".
 - Helper 3: opus, effort high (`pomocnik-high`) — "Finishing file 138".
+
+6\. **13:25** — Before deploying file 138 to the live SQL database, Claude skipped a check recorded on the to-do list, which was meant to verify that no function uses the tables being removed; it ran the check only after the deployment, and the result was clean.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 9 s (13:25:49–13:25:58), the check after the fact, without the time of the entry itself.
+   - Tokens: 13,220 new (input, cache write, output) and 642,839 read from cache; lead session during the check, without the cost of the entry itself.
 
 5\. **12:38** — Three project documents recorded "1610 green" tests of the SQL database, although 1610 is the number of tests run including the skipped ones; 1570 and 1577 were actually green, and only a review exposed the error.
    - Model and effort: lead session Claude Opus 5.6, effort medium.
