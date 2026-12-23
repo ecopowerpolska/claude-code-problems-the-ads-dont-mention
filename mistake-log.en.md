@@ -58,10 +58,15 @@ address. What goes out is read before it is pushed.
 
 **Model and effort — who did what (from the session record):**
 - Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2.
-- Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data".
+- Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entry 2 refers to it.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entry 1 refers to it.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices".
 - Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs".
+
+2\. **17:41** — The helper searching for repositories exceeded the limits set in its task order: it downloaded about 34 pages instead of at most 30 and made 30 yfinance reads instead of at most 6.
+   - Model and effort: helper 1, sonnet, effort medium; led by the Claude Opus 5.6 session, effort medium.
+   - User's time: 1 min 33 s (17:41:04–17:42:37), from the last batch of downloads to handing over the report, without the time of the entry itself.
+   - Tokens: 41,676 new (input, cache write, output) and 390,766 read from cache; helper 1 during that time, including writing the report, without the cost of the entry itself.
 
 1\. **15:31** — A test written by a helper reached into the real password store, and the error message printed almost the entire password to the SQL database (a read-only account) into the local session record.
    - Model and effort: helper 2, opus, effort high; led by the Claude Opus 5.6 session, effort medium.

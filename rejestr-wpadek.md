@@ -56,10 +56,15 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
 - Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2.
-- Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”.
+- Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpis 2 dotyczy jego.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpis 1 dotyczy jego.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”.
+
+2\. **17:41** — Pomocnik szukający repozytoriów przekroczył limity ze zlecenia: pobrał około 34 strony zamiast najwyżej 30 i zrobił 30 odczytów yfinance zamiast najwyżej 6.
+   - Model i effort: pomocnik 1, sonnet, effort medium; prowadziła sesja Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 1 min 33 s (17:41:04–17:42:37), od ostatniej serii pobrań do oddania raportu, bez czasu samego wpisu.
+   - Tokeny: 41 676 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 390 766 odczytanych z pamięci podręcznej; pomocnik 1 w tym czasie, razem z pisaniem raportu, bez kosztu samego wpisu.
 
 1\. **15:31** — Test napisany przez pomocnika sięgnął do prawdziwego magazynu haseł, a komunikat błędu wypisał prawie całe hasło do bazy SQL (konto tylko do odczytu) do lokalnego zapisu sesji.
    - Model i effort: pomocnik 2, opus, effort high; prowadziła sesja Claude Opus 5.6, effort medium.
