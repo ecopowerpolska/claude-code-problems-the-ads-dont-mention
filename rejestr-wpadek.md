@@ -52,6 +52,20 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 ---
 
+## 2026-12-23 — sesja `12efbdad-3d48-4457-b3a2-4723c7368391` (program giełdowy, krok 1)
+
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2.
+- Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”.
+- Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpis 1 dotyczy jego.
+- Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”.
+- Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”.
+
+1\. **15:31** — Test napisany przez pomocnika sięgnął do prawdziwego magazynu haseł, a komunikat błędu wypisał prawie całe hasło do bazy SQL (konto tylko do odczytu) do lokalnego zapisu sesji.
+   - Model i effort: pomocnik 2, opus, effort high; prowadziła sesja Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 1 min 46 s (15:31:22–15:33:08), od wypisania hasła do odcięcia testów od magazynu, bez czasu zmiany hasła i samego wpisu.
+   - Tokeny: 30 149 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 715 744 odczytanych z pamięci podręcznej; pomocnik 2 w tym czasie, bez kosztu samego wpisu.
+
 ## 2026-12-23 — sesja `de32a644-bbd5-4862-93ee-39792a8d5bd3` (baza SQL, dokończenie plików 138 i 139)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**

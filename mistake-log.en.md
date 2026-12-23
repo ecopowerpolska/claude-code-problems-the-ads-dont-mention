@@ -54,6 +54,20 @@ address. What goes out is read before it is pushed.
 
 ---
 
+## 2026-12-23 — session `12efbdad-3d48-4457-b3a2-4723c7368391` (stock market program, step 1)
+
+**Model and effort — who did what (from the session record):**
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2.
+- Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data".
+- Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entry 1 refers to it.
+- Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices".
+- Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs".
+
+1\. **15:31** — A test written by a helper reached into the real password store, and the error message printed almost the entire password to the SQL database (a read-only account) into the local session record.
+   - Model and effort: helper 2, opus, effort high; led by the Claude Opus 5.6 session, effort medium.
+   - User's time: 1 min 46 s (15:31:22–15:33:08), from the password being printed to the tests being cut off from the store, without the time of changing the password and of the entry itself.
+   - Tokens: 30,149 new (input, cache write, output) and 715,744 read from cache; helper 2 during that time, without the cost of the entry itself.
+
 ## 2026-12-23 — session `de32a644-bbd5-4862-93ee-39792a8d5bd3` (SQL database, finishing files 138 and 139)
 
 **Model and effort — who did what (from the session record):**
