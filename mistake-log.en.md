@@ -57,11 +57,21 @@ address. What goes out is read before it is pushed.
 ## 2026-12-23 — session `12efbdad-3d48-4457-b3a2-4723c7368391` (stock market program, step 1)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4 and 5 to itself.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entries 2 and 3 refer to it.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entry 1 refers to it.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices".
 - Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs".
+
+5\. **22:14** — Asked simply for the name of the key in the panel, the lead session replied with a long text with the name buried in the middle, so the user had to ask a second time.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 2 min 4 s (22:11:58–22:14:02), from the first answer to the repeated question.
+   - Tokens: 4,188 new (input, cache writes, output) and 1,229,147 read from cache; the lead session from that answer to this entry, without helpers.
+
+4\. **22:11** — The lead session told the user that the GitHub token had no expiry date, although it was due to expire on 22 January 2027; it took missing information in the service's response for a missing expiry.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 3 min 48 s (22:08:10–22:11:58), from the wrong information to the correction.
+   - Tokens: 19,178 new (input, cache writes, output) and 877,507 read from cache; the lead session during this time, without helpers.
 
 3\. **21:56** — At 17:38 the helper searching for repositories sent the GitHub access key in four requests to an unrelated service (pypi.org), because its script attached the key to every address; the lead session only discovered this while checking a blocked command.
    - Model and effort: helper 1, sonnet, effort medium; led by the Claude Opus 5.6 session, effort medium.
