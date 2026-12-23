@@ -58,10 +58,15 @@ address. What goes out is read before it is pushed.
 
 **Model and effort — who did what (from the session record):**
 - Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2.
-- Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entry 2 refers to it.
+- Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entries 2 and 3 refer to it.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entry 1 refers to it.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices".
 - Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs".
+
+3\. **21:56** — At 17:38 the helper searching for repositories sent the GitHub access key in four requests to an unrelated service (pypi.org), because its script attached the key to every address; the lead session only discovered this while checking a blocked command.
+   - Model and effort: helper 1, sonnet, effort medium; led by the Claude Opus 5.6 session, effort medium.
+   - User's time: 1 min 12 s (21:55:31–21:56:43), from the report of the block to this entry, excluding the time to replace the key.
+   - Tokens: 237,167 new (input, cache writes, output) and 2,022,509 read from cache; the lead session during this time, without helpers.
 
 2\. **17:41** — The helper searching for repositories exceeded the limits set in its task order: it downloaded about 34 pages instead of at most 30 and made 30 yfinance reads instead of at most 6.
    - Model and effort: helper 1, sonnet, effort medium; led by the Claude Opus 5.6 session, effort medium.

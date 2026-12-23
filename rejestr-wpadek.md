@@ -56,10 +56,15 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
 - Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2.
-- Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpis 2 dotyczy jego.
+- Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpisy 2 i 3 dotyczą jego.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpis 1 dotyczy jego.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”.
+
+3\. **21:56** — Pomocnik szukający repozytoriów o 17:38 wysłał klucz dostępu do GitHuba w czterech zapytaniach do obcego serwisu (pypi.org), bo jego skrypt doklejał klucz do każdego adresu; sesja prowadząca wykryła to dopiero przy kontroli zablokowanego polecenia.
+   - Model i effort: pomocnik 1, sonnet, effort medium; prowadziła sesja Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 1 min 12 s (21:55:31–21:56:43), od zgłoszenia blokady do wpisu, bez czasu wymiany klucza.
+   - Tokeny: 237 167 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 2 022 509 odczytanych z pamięci podręcznej; sesja prowadząca w tym czasie, bez pomocników.
 
 2\. **17:41** — Pomocnik szukający repozytoriów przekroczył limity ze zlecenia: pobrał około 34 strony zamiast najwyżej 30 i zrobił 30 odczytów yfinance zamiast najwyżej 6.
    - Model i effort: pomocnik 1, sonnet, effort medium; prowadziła sesja Claude Opus 5.6, effort medium.
