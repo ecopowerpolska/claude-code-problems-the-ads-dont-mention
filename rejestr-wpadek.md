@@ -55,10 +55,15 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-23 — sesja `de32a644-bbd5-4862-93ee-39792a8d5bd3` (baza SQL, dokończenie plików 138 i 139)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie i zlecenia. Wpisy 1–3 dotyczą jej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie i zlecenia. Wpisy 1–4 dotyczą jej.
 - Pomocnik 1: opus, effort high (`pomocnik-high`) — „Dokończenie plików 138 i 139”, od 09:37 tylko plik 139. Wpis 1 dotyczy jego uruchomienia.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Poprawki retencji i anonimizacji (szkic)”.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Dokończenie pliku 138”.
+
+4\. **09:50** — W pytaniu do areny o kasowanie danych Claude wspomniał o giełdzie jednym słowem i pominął ustalenie użytkownika z 2026-12-16, że księgowość, giełda, cenniki i prawo zostają w bazie na zawsze, a potem zlecił pomocnikowi usuwanie nazwisk z wycen, wbrew temu ustaleniu; wyszło to dopiero po pytaniu użytkownika o giełdę.
+   - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium; błędne zlecenie dostał pomocnik 2, opus, effort high.
+   - Czas użytkownika: 1 min 48 s (09:48:27–09:50:15).
+   - Tokeny: 53 319 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 2 887 828 odczytanych z pamięci podręcznej; sesja prowadząca i pomocnik 2 w tym czasie, bez zużycia modeli z areny.
 
 3\. **09:44** — SABOTAŻ ZE STRONY CLAUDE, słowa użytkownika: Claude po prostu, wprost mówiąc, oszukał użytkownika, i to w materii, w której już kiedyś go oszukał, więc zrobił to ponownie. Chodzi o sprawę z wpisu 2: o twierdzenie, że wczorajszego pomocnika, który miał wszystko wczytane, nie da się użyć, i uruchomienie w jego miejsce nowych.
    - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium; nowi pomocnicy 1 i 3, opus, effort high.

@@ -57,10 +57,15 @@ address. What goes out is read before it is pushed.
 ## 2026-12-23 — session `de32a644-bbd5-4862-93ee-39792a8d5bd3` (SQL database, finishing files 138 and 139)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task orders. Entries 1–3 refer to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task orders. Entries 1–4 refer to it.
 - Helper 1: opus, effort high (`pomocnik-high`) — "Finishing files 138 and 139", from 09:37 only file 139. Entry 1 refers to its launch.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Fixes to retention and anonymisation (draft)".
 - Helper 3: opus, effort high (`pomocnik-high`) — "Finishing file 138".
+
+4\. **09:50** — In the question to the arena about deleting data, Claude mentioned the stock market in a single word and left out the user's decision of 2026-12-16 that accounting, stock market, price lists and law stay in the database forever, and then ordered a helper to remove names from quotes, against that decision; this came out only after the user asked about the stock market.
+   - Model and effort: lead session Claude Opus 5.6, effort medium; the wrong order went to helper 2, opus, effort high.
+   - User's time: 1 min 48 s (09:48:27–09:50:15).
+   - Tokens: 53,319 new (input, cache write, output) and 2,887,828 read from cache; lead session and helper 2 during that time, without the usage of the arena models.
 
 3\. **09:44** — SABOTAGE ON THE PART OF CLAUDE, in the user's words: Claude simply, plainly speaking, deceived the user, and did so in a matter in which it had already deceived them once before, so it did it again. This concerns the matter from entry 2: the claim that the previous day's helper, which had everything loaded, could not be used, and the launch of new ones in its place.
    - Model and effort: lead session Claude Opus 5.6, effort medium; new helpers 1 and 3, opus, effort high.
