@@ -55,10 +55,15 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-23 — sesja `de32a644-bbd5-4862-93ee-39792a8d5bd3` (baza SQL, dokończenie plików 138 i 139)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie i zlecenia. Wpisy 1 i 2 dotyczą jej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie i zlecenia. Wpisy 1–3 dotyczą jej.
 - Pomocnik 1: opus, effort high (`pomocnik-high`) — „Dokończenie plików 138 i 139”, od 09:37 tylko plik 139. Wpis 1 dotyczy jego uruchomienia.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Poprawki retencji i anonimizacji (szkic)”.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Dokończenie pliku 138”.
+
+3\. **09:44** — SABOTAŻ ZE STRONY CLAUDE, słowa użytkownika: Claude po prostu, wprost mówiąc, oszukał użytkownika, i to w materii, w której już kiedyś go oszukał, więc zrobił to ponownie. Chodzi o sprawę z wpisu 2: o twierdzenie, że wczorajszego pomocnika, który miał wszystko wczytane, nie da się użyć, i uruchomienie w jego miejsce nowych.
+   - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium; nowi pomocnicy 1 i 3, opus, effort high.
+   - Czas użytkownika: 14 min 19 s (09:28:08–09:42:27), ten sam co we wpisie 2.
+   - Tokeny: 904 801 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 7 137 216 odczytanych z pamięci podręcznej; pomocnicy 1 i 3 od uruchomienia do 09:43, bez kosztu z wpisu 2.
 
 2\. **09:42** — Claude podał użytkownikowi jako przesądzone, że wczorajszego pomocnika nie da się wznowić, bo należy do innej sesji, choć sprawdził to jedną próbą z bieżącej sesji; nie powiedział, że zapis pomocnika leży na dysku i że nie sprawdził drogi przez wznowienie wczorajszej sesji. Użytkownik ocenia to jako kolejne oszustwo w tej samej sprawie i sabotaż projektu.
    - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium.

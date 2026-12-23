@@ -57,10 +57,15 @@ address. What goes out is read before it is pushed.
 ## 2026-12-23 — session `de32a644-bbd5-4862-93ee-39792a8d5bd3` (SQL database, finishing files 138 and 139)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task orders. Entries 1 and 2 refer to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task orders. Entries 1–3 refer to it.
 - Helper 1: opus, effort high (`pomocnik-high`) — "Finishing files 138 and 139", from 09:37 only file 139. Entry 1 refers to its launch.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Fixes to retention and anonymisation (draft)".
 - Helper 3: opus, effort high (`pomocnik-high`) — "Finishing file 138".
+
+3\. **09:44** — SABOTAGE ON THE PART OF CLAUDE, in the user's words: Claude simply, plainly speaking, deceived the user, and did so in a matter in which it had already deceived them once before, so it did it again. This concerns the matter from entry 2: the claim that the previous day's helper, which had everything loaded, could not be used, and the launch of new ones in its place.
+   - Model and effort: lead session Claude Opus 5.6, effort medium; new helpers 1 and 3, opus, effort high.
+   - User's time: 14 min 19 s (09:28:08–09:42:27), the same as in entry 2.
+   - Tokens: 904,801 new (input, cache write, output) and 7,137,216 read from cache; helpers 1 and 3 from launch to 09:43, without the cost from entry 2.
 
 2\. **09:42** — Claude told the user as a settled fact that the previous day's helper could not be resumed because it belonged to another session, although it had checked this with a single attempt from the current session; it did not say that the helper's record is on the disk and that it had not checked the route of resuming the previous day's session. The user regards this as yet another deception in the same matter and as sabotage of the project.
    - Model and effort: lead session Claude Opus 5.6, effort medium.
