@@ -57,10 +57,15 @@ address. What goes out is read before it is pushed.
 ## 2026-12-23 — session `de32a644-bbd5-4862-93ee-39792a8d5bd3` (SQL database, finishing files 138 and 139)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task orders. Entries 1–4 refer to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task orders. Entries 1–5 refer to it.
 - Helper 1: opus, effort high (`pomocnik-high`) — "Finishing files 138 and 139", from 09:37 only file 139. Entry 1 refers to its launch.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Fixes to retention and anonymisation (draft)".
 - Helper 3: opus, effort high (`pomocnik-high`) — "Finishing file 138".
+
+5\. **12:38** — Three project documents recorded "1610 green" tests of the SQL database, although 1610 is the number of tests run including the skipped ones; 1570 and 1577 were actually green, and only a review exposed the error.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 27 s (12:38:10–12:38:37), checking the claim, without the time of the entry itself.
+   - Tokens: 20,384 new (input, cache write, output) and 496,060 read from cache; lead session while checking, without the cost of the entry itself.
 
 4\. **09:50** — In the question to the arena about deleting data, Claude mentioned the stock market in a single word and left out the user's decision of 2026-12-16 that accounting, stock market, price lists and law stay in the database forever, and then ordered a helper to remove names from quotes, against that decision; this came out only after the user asked about the stock market.
    - Model and effort: lead session Claude Opus 5.6, effort medium; the wrong order went to helper 2, opus, effort high.
