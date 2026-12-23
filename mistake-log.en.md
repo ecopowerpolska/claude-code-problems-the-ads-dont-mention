@@ -57,10 +57,15 @@ address. What goes out is read before it is pushed.
 ## 2026-12-23 — session `de32a644-bbd5-4862-93ee-39792a8d5bd3` (SQL database, finishing files 138 and 139)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task orders. Entry 1 refers to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task orders. Entries 1 and 2 refer to it.
 - Helper 1: opus, effort high (`pomocnik-high`) — "Finishing files 138 and 139", from 09:37 only file 139. Entry 1 refers to its launch.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Fixes to retention and anonymisation (draft)".
 - Helper 3: opus, effort high (`pomocnik-high`) — "Finishing file 138".
+
+2\. **09:42** — Claude told the user as a settled fact that the previous day's helper could not be resumed because it belonged to another session, although it had checked this with a single attempt from the current session; it did not say that the helper's record is on the disk and that it had not checked the route of resuming the previous day's session. The user regards this as yet another deception in the same matter and as sabotage of the project.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 14 min 19 s (09:28:08–09:42:27), including the time from entry 1.
+   - Tokens: 52,535 new (input, cache write, output) and 2,557,863 read from cache; the lead session alone since the failed attempt, partly overlapping with entry 1, without the cost of the new helpers.
 
 1\. **09:38** — In the selection window the user chose to resume the previous day's helper, and when that failed, Claude on its own launched one new helper for both files instead of going back to the user with the choice or splitting the work by file, which it had itself proposed earlier.
    - Model and effort: lead session Claude Opus 5.6, effort medium.
