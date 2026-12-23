@@ -54,6 +54,19 @@ address. What goes out is read before it is pushed.
 
 ---
 
+## 2026-12-23 — session `de32a644-bbd5-4862-93ee-39792a8d5bd3` (SQL database, finishing files 138 and 139)
+
+**Model and effort — who did what (from the session record):**
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task orders. Entry 1 refers to it.
+- Helper 1: opus, effort high (`pomocnik-high`) — "Finishing files 138 and 139", from 09:37 only file 139. Entry 1 refers to its launch.
+- Helper 2: opus, effort high (`pomocnik-high`) — "Fixes to retention and anonymisation (draft)".
+- Helper 3: opus, effort high (`pomocnik-high`) — "Finishing file 138".
+
+1\. **09:38** — In the selection window the user chose to resume the previous day's helper, and when that failed, Claude on its own launched one new helper for both files instead of going back to the user with the choice or splitting the work by file, which it had itself proposed earlier.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 9 min 20 s (09:28:25–09:37:45).
+   - Tokens: 438,300 new (input, cache write, output) and 4,011,463 read from cache; lead session and helper 1 during that time, including helper 1's work that is still being used.
+
 ## 2026-12-22 — session `11764556-6cdb-42fd-b293-f0d88265d2a9` (SQL database, price list of the first mailbox)
 
 **Model and effort — who did what (from the session record):**
