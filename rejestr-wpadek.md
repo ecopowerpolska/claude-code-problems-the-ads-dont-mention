@@ -78,11 +78,16 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-23 — sesja `12efbdad-3d48-4457-b3a2-4723c7368391` (program giełdowy, krok 1)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4 i 5 jej samej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5 i 6 jej samej.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpisy 2 i 3 dotyczą jego.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpis 1 dotyczy jego.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”.
+
+6\. **09:17** — Sesja prowadząca podała użytkownikowi źle policzoną tabelę opłacalności prognoz według obrotu spółek i wyciągnęła z niej za mocny wniosek, bo jej skrypt przesunął daty notowań o jeden dzień.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 11 min 7 s (09:05:57–09:17:04), od podania błędnej tabeli do przyznania się do błędu.
+   - Tokeny: 44 556 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 2 395 188 odczytanych z pamięci podręcznej; sesja prowadząca od uruchomienia błędnego skryptu do przyznania się, bez pomocników.
 
 5\. **22:14** — Na proste pytanie o nazwę klucza w panelu sesja prowadząca odpowiedziała długim tekstem z nazwą schowaną w środku, więc użytkownik musiał zapytać drugi raz.
    - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.

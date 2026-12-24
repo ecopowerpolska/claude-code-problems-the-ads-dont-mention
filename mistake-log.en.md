@@ -80,11 +80,16 @@ address. What goes out is read before it is pushed.
 ## 2026-12-23 — session `12efbdad-3d48-4457-b3a2-4723c7368391` (stock market program, step 1)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4 and 5 to itself.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5 and 6 to itself.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entries 2 and 3 refer to it.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entry 1 refers to it.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices".
 - Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs".
+
+6\. **09:17** — The lead session gave the user a miscalculated table of forecast profitability by company turnover and drew too strong a conclusion from it, because its script shifted the price dates by one day.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 11 min 7 s (09:05:57–09:17:04), from giving the wrong table to admitting the error.
+   - Tokens: 44,556 new (input, cache writes, output) and 2,395,188 read from cache; the lead session from running the faulty script to admitting the error, without helpers.
 
 5\. **22:14** — Asked simply for the name of the key in the panel, the lead session replied with a long text with the name buried in the middle, so the user had to ask a second time.
    - Model and effort: lead session, Claude Opus 5.6, effort medium.
