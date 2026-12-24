@@ -94,7 +94,12 @@ address. What goes out is read before it is pushed.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entries 2 and 3 refer to it.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entry 1 refers to it.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices".
-- Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entry 8 refers to it.
+- Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8 and 9 refer to it.
+
+9\. **15:06** — The helper wrote changes to six files not in its own copy of the code but in the copy that installs itself for the user; it noticed and undid this before anything reached the program.
+   - Model and effort: helper 4, Claude Opus 5.6, effort high.
+   - User's time: 0 min; nothing reached the user's program.
+   - Tokens: 16,848 new (input, cache writes, output) and 546,319 read from cache; detecting and undoing it.
 
 8\. **14:10** — The helper, on the lead session's order, started a trial desktop that was meant to be invisible, but the trial crashed and the system's crash report window opened on the user's screen.
    - Model and effort: helper 4, Claude Opus 5.6, effort high; the order came from the lead session, Claude Opus 5.6, effort medium.

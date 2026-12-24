@@ -92,7 +92,12 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpisy 2 i 3 dotyczą jego.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpis 1 dotyczy jego.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”.
-- Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpis 8 dotyczy jego.
+- Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8 i 9 dotyczą jego.
+
+9\. **15:06** — Pomocnik zapisał zmiany w sześciu plikach nie w swojej kopii kodu, tylko w kopii, która sama wgrywa się użytkownikowi; zauważył to i cofnął, zanim cokolwiek trafiło do programu.
+   - Model i effort: pomocnik 4, Claude Opus 5.6, effort high.
+   - Czas użytkownika: 0 min; do programu użytkownika nic nie trafiło.
+   - Tokeny: 16 848 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 546 319 odczytanych z pamięci podręcznej; wykrycie i cofnięcie.
 
 8\. **14:10** — Pomocnik, na zlecenie sesji prowadzącej, uruchomił próbny pulpit, który miał być niewidoczny, a próba się wywróciła i na ekranie użytkownika otworzyło się systemowe okno raportu awarii.
    - Model i effort: pomocnik 4, Claude Opus 5.6, effort high; zlecenie dała sesja prowadząca, Claude Opus 5.6, effort medium.
