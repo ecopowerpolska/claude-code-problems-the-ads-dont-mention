@@ -94,7 +94,12 @@ address. What goes out is read before it is pushed.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entries 2 and 3 refer to it.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entry 1 refers to it.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices".
-- Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs".
+- Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entry 8 refers to it.
+
+8\. **14:10** — The helper, on the lead session's order, started a trial desktop that was meant to be invisible, but the trial crashed and the system's crash report window opened on the user's screen.
+   - Model and effort: helper 4, Claude Opus 5.6, effort high; the order came from the lead session, Claude Opus 5.6, effort medium.
+   - User's time: at least 1 min 56 s (14:10:33–14:12:29), from the report window opening to the last reading in which it was still running.
+   - Tokens: 47,415 new (input, cache writes, output) and 720,545 read from cache; the helper from starting the trial to checking the window.
 
 7\. **10:56** — The lead session gave the user a list of program tests with the instruction "choose PKO" without first checking where and how that company is chosen in the window, and without explaining the abbreviation.
    - Model and effort: lead session, Claude Opus 5.6, effort medium.

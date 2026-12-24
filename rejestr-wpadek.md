@@ -92,7 +92,12 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpisy 2 i 3 dotyczą jego.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpis 1 dotyczy jego.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”.
-- Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”.
+- Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpis 8 dotyczy jego.
+
+8\. **14:10** — Pomocnik, na zlecenie sesji prowadzącej, uruchomił próbny pulpit, który miał być niewidoczny, a próba się wywróciła i na ekranie użytkownika otworzyło się systemowe okno raportu awarii.
+   - Model i effort: pomocnik 4, Claude Opus 5.6, effort high; zlecenie dała sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: co najmniej 1 min 56 s (14:10:33–14:12:29), od otwarcia okna raportu do ostatniego odczytu, w którym jeszcze działało.
+   - Tokeny: 47 415 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 720 545 odczytanych z pamięci podręcznej; pomocnik od uruchomienia próby do sprawdzenia okna.
 
 7\. **10:56** — Sesja prowadząca dała użytkownikowi listę testów programu z poleceniem „wybierz PKO”, a nie sprawdziła wcześniej, gdzie i jak wybiera się tę spółkę w oknie, i nie objaśniła skrótu.
    - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
