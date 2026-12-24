@@ -57,13 +57,18 @@ address. What goes out is read before it is pushed.
 ## 2026-12-24 — session `75649924-a95b-41e9-b63a-27cec563712a` (standalone accounting program)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — decisions, task orders, acceptance and releases. Entries 1 and 2 refer to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — decisions, task orders, acceptance and releases. Entries 1, 2 and 3 refer to it.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Searching for accounting repositories".
 - Helper 2: opus, effort high (`pomocnik-high`) — "Window, palette and live preview".
 - Helper 3: opus, effort high (`pomocnik-high`) — "Connection to PostgreSQL".
 - Helper 4: opus, effort high (`pomocnik-high`) — "Company settings and CIT".
 - Helper 5: opus, effort high (`pomocnik-high`) — "Linux and Windows installers".
 - Helper 6: sonnet, effort medium (`pomocnik-medium`) — "Repositories and ideas for the accounting program".
+
+3\. **10:26** — The lead session ordered the program to be built and checked on Mac and Windows before it had been finished on the user's own Linux machine, and the user had to point out the wrong order.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium; the work was done by helper 5, opus, effort high.
+   - User's time: 2 h 7 min 29 s (08:18:51–10:26:20), from the order to build for both systems to the user's remark; other work on the program was also going on during that time.
+   - Tokens: 2,403,177 new (input, cache writes, output) and 38,191,938 read from cache; helper 5 from that order to this entry, including the feature catalogue it worked on in the same period, without the lead session.
 
 2\. **09:14** — The lead session asked the user twice for consent to download the tools for the virtual Windows machine, although consent already followed from the user's instruction to set that machine up.
    - Model and effort: lead session, Claude Opus 5.6, effort medium.

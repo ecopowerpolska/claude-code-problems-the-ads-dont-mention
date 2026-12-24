@@ -55,13 +55,18 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-24 — sesja `75649924-a95b-41e9-b63a-27cec563712a` (samodzielny program księgowy)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — ustalenia, zlecenia, odbiór i wydania. Wpisy 1 i 2 dotyczą jej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — ustalenia, zlecenia, odbiór i wydania. Wpisy 1, 2 i 3 dotyczą jej.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Szukanie repozytoriów księgowych”.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Okno, paleta i podgląd na żywo”.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Połączenie z PostgreSQL”.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Ustawienia spółki i CIT”.
 - Pomocnik 5: opus, effort high (`pomocnik-high`) — „Instalatory Linux i Windows”.
 - Pomocnik 6: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i pomysły do Księgowości”.
+
+3\. **10:26** — Sesja prowadząca zleciła budowę i sprawdzanie programu na Macu i Windowsie, zanim program został dopracowany na Linuksie u użytkownika, który sam musiał wskazać błędną kolejność.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium; pracę wykonywał pomocnik 5, opus, effort high.
+   - Czas użytkownika: 2 h 7 min 29 s (08:18:51–10:26:20), od zlecenia budowy na oba systemy do uwagi użytkownika; w tym czasie trwały też inne prace nad programem.
+   - Tokeny: 2 403 177 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 38 191 938 odczytanych z pamięci podręcznej; pomocnik 5 od tego zlecenia do wpisu, łącznie z katalogiem funkcji, który robił w tym samym czasie, bez sesji prowadzącej.
 
 2\. **09:14** — Sesja prowadząca dwa razy zapytała użytkownika o zgodę na pobranie narzędzi do wirtualnego Windowsa, choć zgoda wynikała już z jego polecenia postawienia tej maszyny.
    - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
