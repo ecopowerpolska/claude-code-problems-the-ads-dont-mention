@@ -57,13 +57,18 @@ address. What goes out is read before it is pushed.
 ## 2026-12-24 — session `75649924-a95b-41e9-b63a-27cec563712a` (standalone accounting program)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — decisions, task orders, acceptance and releases. Entries 1, 2 and 3 refer to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — decisions, task orders, acceptance and releases. Entries 1, 2 and 3 refer to it; entry 4 refers to helper 4.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Searching for accounting repositories".
 - Helper 2: opus, effort high (`pomocnik-high`) — "Window, palette and live preview".
 - Helper 3: opus, effort high (`pomocnik-high`) — "Connection to PostgreSQL".
 - Helper 4: opus, effort high (`pomocnik-high`) — "Company settings and CIT".
 - Helper 5: opus, effort high (`pomocnik-high`) — "Linux and Windows installers".
 - Helper 6: sonnet, effort medium (`pomocnik-medium`) — "Repositories and ideas for the accounting program".
+
+4\. **13:29** — Helper 4 ran a script that, through leftover symlinks, overwrote files in another helper's working copy; no work was lost, because it had already been saved in a patch.
+   - Model and effort: helper 4, opus, effort high.
+   - User's time: 0 min; the damage happened at 11:08, and the helper detected it and restored the copy by 11:09:56, without involving the user.
+   - Tokens: 38,260 new (input, cache writes, output) and 1,299,086 read from cache; helper 4 from 11:08 to 11:09:59.
 
 3\. **10:26** — The lead session ordered the program to be built and checked on Mac and Windows before it had been finished on the user's own Linux machine, and the user had to point out the wrong order.
    - Model and effort: lead session, Claude Opus 5.6, effort medium; the work was done by helper 5, opus, effort high.
