@@ -90,11 +90,17 @@ address. What goes out is read before it is pushed.
 ## 2026-12-23 — session `12efbdad-3d48-4457-b3a2-4723c7368391` (stock market program, step 1)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6 and 7 to itself.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6, 7 and 10 to itself.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entries 2 and 3 refer to it.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entry 1 refers to it.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices".
 - Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8 and 9 refer to it.
+- Helper 5: opus, effort high (`pomocnik-high`) — "Stock market: CatBoost, XGBoost, TimesFM, Kronos".
+
+10\. **19:22** — The lead session rejected the newest forecasting model because of its non-commercial licence and took an older one, although the user's rule that such a licence rules nothing out in the user's private projects had been written down since August 2026.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 16 min 15 s (19:05:58–19:22:13), from the message about skipping the model to the user's remark.
+   - Tokens: 35,429 new (input, cache writes, output) and 1,706,429 read from cache; the lead session from that message until this entry was calculated, without helpers.
 
 9\. **15:06** — The helper wrote changes to six files not in its own copy of the code but in the copy that installs itself for the user; it noticed and undid this before anything reached the program.
    - Model and effort: helper 4, Claude Opus 5.6, effort high.

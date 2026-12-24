@@ -88,11 +88,17 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-23 — sesja `12efbdad-3d48-4457-b3a2-4723c7368391` (program giełdowy, krok 1)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6 i 7 jej samej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7 i 10 jej samej.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpisy 2 i 3 dotyczą jego.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpis 1 dotyczy jego.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8 i 9 dotyczą jego.
+- Pomocnik 5: opus, effort high (`pomocnik-high`) — „Giełda: CatBoost, XGBoost, TimesFM, Kronos”.
+
+10\. **19:22** — Sesja prowadząca odrzuciła najnowszy model prognoz z powodu licencji niekomercyjnej i wzięła starszy, choć zasada użytkownika, że w jego prywatnych projektach taka licencja niczego nie wyklucza, była zapisana od sierpnia 2026.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 16 min 15 s (19:05:58–19:22:13), od informacji o pominięciu modelu do uwagi użytkownika.
+   - Tokeny: 35 429 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 1 706 429 odczytanych z pamięci podręcznej; sesja prowadząca od tej informacji do policzenia wpisu, bez pomocników.
 
 9\. **15:06** — Pomocnik zapisał zmiany w sześciu plikach nie w swojej kopii kodu, tylko w kopii, która sama wgrywa się użytkownikowi; zauważył to i cofnął, zanim cokolwiek trafiło do programu.
    - Model i effort: pomocnik 4, Claude Opus 5.6, effort high.
