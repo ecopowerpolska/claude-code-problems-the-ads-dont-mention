@@ -88,12 +88,32 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-23 — sesja `12efbdad-3d48-4457-b3a2-4723c7368391` (program giełdowy, krok 1)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10 i 12 jej samej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10, 12, 14 i 15 jej samej.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpisy 2 i 3 dotyczą jego.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpis 1 dotyczy jego.
-- Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”, potem kolejne części programu. Wpis 11 dotyczy jego.
-- Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8 i 9 dotyczą jego.
+- Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”, potem kolejne części programu. Wpisy 11 i 16 dotyczą jego.
+- Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8, 9 i 13 dotyczą jego.
 - Pomocnik 5: opus, effort high (`pomocnik-high`) — „Giełda: CatBoost, XGBoost, TimesFM, Kronos”.
+
+16\. **00:27** — Pomocnik przy zatwierdzonej próbie liczenia na serwerze HP Z8 uruchomił program, który zapisał 17 plików i 4 katalogi poza jedynym folderem, na jaki użytkownik się zgodził; pomocnik wykrył to sam, wstrzymał pracę i niczego nie skasował.
+   - Model i effort: pomocnik 3, Claude Opus 5.6, effort high.
+   - Czas użytkownika: 0 min do chwili wpisu; pliki zajmują 223 KB i czekają na decyzję użytkownika.
+   - Tokeny: 74 845 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 6 113 523 odczytanych z pamięci podręcznej; pomocnik od pierwszego zapisu poza folderem do zgłoszenia i poprawki kodu (00:27–00:44).
+
+15\. **00:20** — Sesja prowadząca podała użytkownikowi i zapisała w dwóch dokumentach błędną ścieżkę folderu, który ma skasować na HP Z8 przy rezygnacji, bo nie sprawdziła nazwy konta na tym serwerze.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 27 min 16 s (00:20:44–00:48:00), od błędnego zapisu do policzenia tego wpisu; w tym czasie trwały też inne prace.
+   - Tokeny: 302 701 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 6 338 184 odczytanych z pamięci podręcznej; sesja prowadząca od błędnego zapisu do policzenia wpisu, razem z innymi pracami z tego czasu, bez pomocników.
+
+14\. **00:13** — Sesja prowadząca podała użytkownikowi niedokładny powód odmowy amerykańskiego urzędu SEC (brak adresu e-mail) i na tej podstawie poprosiła go o decyzję, choć urząd odpisał, że program pyta zbyt często.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 28 min 0 s (00:13:56–00:41:56), od błędnej informacji do sprostowania; w tym czasie trwały też inne prace.
+   - Tokeny: 282 550 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 6 309 420 odczytanych z pamięci podręcznej; sesja prowadząca od błędnej informacji do sprostowania, razem z innymi pracami z tego czasu, bez pomocników.
+
+13\. **00:09** — Pomocnik po czterech odmowach urzędu SEC odczekał kilkanaście minut i znów pobierał z niego dane, choć zlecenie kazało po odmowie stanąć i zgłosić.
+   - Model i effort: pomocnik 4, Claude Opus 5.6, effort high.
+   - Czas użytkownika: 0 min; urząd kolejnych pytań nie odrzucił.
+   - Tokeny: 88 684 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 2 726 045 odczytanych z pamięci podręcznej; pomocnik od wznowienia pytań do zapisania wyników (00:09–00:24).
 
 12\. **23:25** — Sesja prowadząca zapisała w planie i na liście zadań, że to użytkownik odłożył dane o zakupach akcji przez zarządy spółek, a odłożenie zaproponowała ona sama; przy następnym pytaniu powtórzyła mu to jako jego decyzję.
    - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
