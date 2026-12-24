@@ -52,6 +52,24 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 ---
 
+## 2026-12-24 — sesja `75649924-a95b-41e9-b63a-27cec563712a` (samodzielny program księgowy)
+
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — ustalenia, zlecenia, odbiór i wydania. Wpis 1 dotyczy jej.
+- Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Szukanie repozytoriów księgowych”.
+- Pomocnik 2: opus, effort high (`pomocnik-high`) — „Okno, paleta i podgląd na żywo”.
+- Pomocnik 3: opus, effort high (`pomocnik-high`) — „Połączenie z PostgreSQL”.
+- Pomocnik 4: opus, effort high (`pomocnik-high`) — „Ustawienia spółki i CIT”.
+- Pomocnik 5: opus, effort high (`pomocnik-high`) — „Instalatory Linux i Windows”.
+- Pomocnik 6: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i pomysły do Księgowości”.
+
+1\. **09:03** — Sesja prowadząca zaproponowała i zaczęła pobierać z internetu angielską wersję próbną Windows 11, choć polski obraz i gotowa instrukcja instalacji były już zapisane u użytkownika, który musiał o tym przypomnieć.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 1 min 48 s (09:01:40–09:03:28), od błędnej propozycji do przypomnienia użytkownika.
+   - Tokeny: 249 570 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 5 149 558 odczytanych z pamięci podręcznej; sesja prowadząca od propozycji do wpisu, bez pomocników.
+
+---
+
 ## 2026-12-23 — sesja `12efbdad-3d48-4457-b3a2-4723c7368391` (program giełdowy, krok 1)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**

@@ -54,6 +54,24 @@ address. What goes out is read before it is pushed.
 
 ---
 
+## 2026-12-24 — session `75649924-a95b-41e9-b63a-27cec563712a` (standalone accounting program)
+
+**Model and effort — who did what (from the session record):**
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — decisions, task orders, acceptance and releases. Entry 1 refers to it.
+- Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Searching for accounting repositories".
+- Helper 2: opus, effort high (`pomocnik-high`) — "Window, palette and live preview".
+- Helper 3: opus, effort high (`pomocnik-high`) — "Connection to PostgreSQL".
+- Helper 4: opus, effort high (`pomocnik-high`) — "Company settings and CIT".
+- Helper 5: opus, effort high (`pomocnik-high`) — "Linux and Windows installers".
+- Helper 6: sonnet, effort medium (`pomocnik-medium`) — "Repositories and ideas for the accounting program".
+
+1\. **09:03** — The lead session proposed and started downloading an English trial version of Windows 11 from the internet, although the user already had a Polish image and ready installation instructions on record and had to point this out.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 1 min 48 s (09:01:40–09:03:28), from the wrong proposal to the user's reminder.
+   - Tokens: 249,570 new (input, cache writes, output) and 5,149,558 read from cache; the lead session from the proposal to this entry, without helpers.
+
+---
+
 ## 2026-12-23 — session `12efbdad-3d48-4457-b3a2-4723c7368391` (stock market program, step 1)
 
 **Model and effort — who did what (from the session record):**
