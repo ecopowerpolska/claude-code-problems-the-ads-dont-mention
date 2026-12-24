@@ -57,13 +57,18 @@ address. What goes out is read before it is pushed.
 ## 2026-12-24 — session `75649924-a95b-41e9-b63a-27cec563712a` (standalone accounting program)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — decisions, task orders, acceptance and releases. Entry 1 refers to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — decisions, task orders, acceptance and releases. Entries 1 and 2 refer to it.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Searching for accounting repositories".
 - Helper 2: opus, effort high (`pomocnik-high`) — "Window, palette and live preview".
 - Helper 3: opus, effort high (`pomocnik-high`) — "Connection to PostgreSQL".
 - Helper 4: opus, effort high (`pomocnik-high`) — "Company settings and CIT".
 - Helper 5: opus, effort high (`pomocnik-high`) — "Linux and Windows installers".
 - Helper 6: sonnet, effort medium (`pomocnik-medium`) — "Repositories and ideas for the accounting program".
+
+2\. **09:14** — The lead session asked the user twice for consent to download the tools for the virtual Windows machine, although consent already followed from the user's instruction to set that machine up.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 2 min 20 s (09:12:10–09:14:30), from the first unnecessary question to the user's answer.
+   - Tokens: 45,377 new (input, cache writes, output) and 2,316,242 read from cache; the lead session from that question to this entry, without helpers.
 
 1\. **09:03** — The lead session proposed and started downloading an English trial version of Windows 11 from the internet, although the user already had a Polish image and ready installation instructions on record and had to point this out.
    - Model and effort: lead session, Claude Opus 5.6, effort medium.

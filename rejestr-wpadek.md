@@ -55,13 +55,18 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-24 — sesja `75649924-a95b-41e9-b63a-27cec563712a` (samodzielny program księgowy)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — ustalenia, zlecenia, odbiór i wydania. Wpis 1 dotyczy jej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — ustalenia, zlecenia, odbiór i wydania. Wpisy 1 i 2 dotyczą jej.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Szukanie repozytoriów księgowych”.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Okno, paleta i podgląd na żywo”.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Połączenie z PostgreSQL”.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Ustawienia spółki i CIT”.
 - Pomocnik 5: opus, effort high (`pomocnik-high`) — „Instalatory Linux i Windows”.
 - Pomocnik 6: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i pomysły do Księgowości”.
+
+2\. **09:14** — Sesja prowadząca dwa razy zapytała użytkownika o zgodę na pobranie narzędzi do wirtualnego Windowsa, choć zgoda wynikała już z jego polecenia postawienia tej maszyny.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 2 min 20 s (09:12:10–09:14:30), od pierwszego zbędnego pytania do odpowiedzi użytkownika.
+   - Tokeny: 45 377 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 2 316 242 odczytanych z pamięci podręcznej; sesja prowadząca od tego pytania do wpisu, bez pomocników.
 
 1\. **09:03** — Sesja prowadząca zaproponowała i zaczęła pobierać z internetu angielską wersję próbną Windows 11, choć polski obraz i gotowa instrukcja instalacji były już zapisane u użytkownika, który musiał o tym przypomnieć.
    - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
