@@ -85,11 +85,16 @@ address. What goes out is read before it is pushed.
 ## 2026-12-23 — session `12efbdad-3d48-4457-b3a2-4723c7368391` (stock market program, step 1)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5 and 6 to itself.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6 and 7 to itself.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entries 2 and 3 refer to it.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entry 1 refers to it.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices".
 - Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs".
+
+7\. **10:56** — The lead session gave the user a list of program tests with the instruction "choose PKO" without first checking where and how that company is chosen in the window, and without explaining the abbreviation.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 6 min 58 s (10:49:04–10:56:02), from sending the list of tests to saying where to choose the company.
+   - Tokens: 39,469 new (input, cache writes, output) and 1,513,918 read from cache; the lead session from the question that the list of tests answered to the calculation for this entry, without helpers.
 
 6\. **09:17** — The lead session gave the user a miscalculated table of forecast profitability by company turnover and drew too strong a conclusion from it, because its script shifted the price dates by one day.
    - Model and effort: lead session, Claude Opus 5.6, effort medium.

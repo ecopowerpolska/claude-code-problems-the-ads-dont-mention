@@ -83,11 +83,16 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-23 — sesja `12efbdad-3d48-4457-b3a2-4723c7368391` (program giełdowy, krok 1)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5 i 6 jej samej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6 i 7 jej samej.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpisy 2 i 3 dotyczą jego.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpis 1 dotyczy jego.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”.
+
+7\. **10:56** — Sesja prowadząca dała użytkownikowi listę testów programu z poleceniem „wybierz PKO”, a nie sprawdziła wcześniej, gdzie i jak wybiera się tę spółkę w oknie, i nie objaśniła skrótu.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 6 min 58 s (10:49:04–10:56:02), od wysłania listy testów do podania, gdzie wybrać spółkę.
+   - Tokeny: 39 469 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 1 513 918 odczytanych z pamięci podręcznej; sesja prowadząca od pytania, na które odpowiadała lista testów, do policzenia tego wpisu, bez pomocników.
 
 6\. **09:17** — Sesja prowadząca podała użytkownikowi źle policzoną tabelę opłacalności prognoz według obrotu spółek i wyciągnęła z niej za mocny wniosek, bo jej skrypt przesunął daty notowań o jeden dzień.
    - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
