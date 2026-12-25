@@ -96,12 +96,17 @@ address. What goes out is read before it is pushed.
 ## 2026-12-23 — session `12efbdad-3d48-4457-b3a2-4723c7368391` (stock market program, step 1)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6, 7, 10, 12, 14, 15, 20, 22 and 23 to itself.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23 and 24 to itself.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entries 2 and 3 refer to it.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entries 1 and 19 refer to it.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices", then further parts of the program. Entries 11, 16 and 18 refer to it.
 - Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8, 9, 13, 17 and 21 refer to it.
 - Helper 5: opus, effort high (`pomocnik-high`) — "Stock market: CatBoost, XGBoost, TimesFM, Kronos".
+
+24\. **16:13** — The lead session did not permanently save three long texts the user had pasted on 23 and 24 December (in full they existed only in a temporary directory), and 14 groups of ideas from them had left no trace in the task list; this came out only after the user asked.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 0 min reported; 42 h 27 min passed from the first text to saving it (from 23 Dec, 21:46, to 25 Dec, 16:13, Polish time).
+   - Tokens: 80,309 new (input, cache writes, output) and 1,826,505 read from cache; reading and checking again (16:09–16:13).
 
 23\. **15:50** — In two consecutive queries to the program's database the lead session used columns that do not exist there (`rowid` and `klucz`), although it had already got both names wrong before (24 Dec at 11:02 and 25 Dec at 10:31), and it reported the second error and the omitted ETF result only after the user asked.
    - Model and effort: lead session, Claude Opus 5.6, effort medium.
