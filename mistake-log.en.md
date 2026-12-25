@@ -256,12 +256,29 @@ address. What goes out is read before it is pushed.
 ## 2026-12-23 — session `de32a644-bbd5-4862-93ee-39792a8d5bd3` (SQL database, finishing files 138 and 139)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task orders. Entries 1–24 refer to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task orders. Entries 1–27 refer to it.
 - Helper 1: opus, effort high (`pomocnik-high`) — "Finishing files 138 and 139", from 09:37 only file 139. Entry 1 refers to its launch.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Fixes to retention and anonymisation (draft)".
 - Helper 3: opus, effort high (`pomocnik-high`) — "Finishing file 138".
 - Helper 4: opus, effort high (`pomocnik-high`) — "Acceptance of 13 acts in the SQL database", from 24 December file 144.
 - Helper 5: sonnet, effort medium (`pomocnik-medium`) — "Searching for ready-made repositories on GitHub".
+- Helper 6: opus, effort high (`pomocnik-high`) — "Tooltips in the PostgreSQL database tab", then the documentation buttons.
+- Helper 7: opus, effort high (`pomocnik-high`) — "Complete SQL database documentation".
+
+27\. **22:49 (25.12)** — Claude delivered the database manual and documentation as bare file paths, without buttons in the panel tab, and added them only after the user pointed it out.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 2 h 33 min 12 s (20:33:41–23:06:53), from delivering the documentation to working buttons, including a break in the conversation.
+   - Tokens: 763,833 new (input, cache write, output) and 6,391,088 read from cache; lead session and helper 6 during that time.
+
+26\. **19:20 (25.12)** — Claude built the database without a full user manual and without tooltips on all buttons, although the user wanted documentation written along the way, and did not say on its own that they were missing.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 1 h 12 min 44 s (19:20:57–20:33:41), from the user's question to the finished set, including about 36 min of waiting for the usage limit.
+   - Tokens: 3,566,909 new (input, cache write, output) and 26,001,475 read from cache; lead session and helpers 6 and 7, including writing the documentation itself.
+
+25\. **15:52 (25.12)** — Claude, in the list of remaining work, presented as waiting for the user matters the user had already answered, and also adding legal acts for accounting, although it had been agreed that the accounting program holds them.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 24 min 1 s (15:52:50–16:16:51), from the first list to removing the item.
+   - Tokens: 258,024 new (input, cache write, output) and 6,340,445 read from cache; lead session during that time, including other work.
 
 24\. **12:56 (25.12)** — Claude started the tests of files 143 and 144 the wrong way twice because it had not read the script, and told the user about it as if the script were at fault, although the script had worked correctly.
    - Model and effort: lead session Claude Opus 5.6, effort medium.
