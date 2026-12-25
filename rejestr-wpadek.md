@@ -94,12 +94,17 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-23 — sesja `12efbdad-3d48-4457-b3a2-4723c7368391` (program giełdowy, krok 1)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10, 12, 14, 15, 20 i 22 jej samej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10, 12, 14, 15, 20, 22 i 23 jej samej.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpisy 2 i 3 dotyczą jego.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpisy 1 i 19 dotyczą jego.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”, potem kolejne części programu. Wpisy 11, 16 i 18 dotyczą jego.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8, 9, 13, 17 i 21 dotyczą jego.
 - Pomocnik 5: opus, effort high (`pomocnik-high`) — „Giełda: CatBoost, XGBoost, TimesFM, Kronos”.
+
+23\. **15:50** — Sesja prowadząca w dwóch kolejnych zapytaniach do bazy programu użyła kolumn, których tam nie ma (`rowid` i `klucz`), choć na obu tych nazwach pomyliła się już wcześniej (24.12 o 11:02 i 25.12 o 10:31), a o drugim błędzie i o pominiętym wyniku dla ETF-ów napisała dopiero po pytaniu użytkownika.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 0 min zgłoszonych; od pierwszego błędu do odczytu kursów minęło 20 s, ale użytkownik musiał zapytać, czyj to błąd.
+   - Tokeny: 244 012 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 428 959 odczytanych z pamięci podręcznej; dwie tury z błędnymi zapytaniami (15:50:03–15:50:34), razem z innymi odczytami z tych tur.
 
 22\. **15:33** — Sesja prowadząca napisała użytkownikowi, że większość pomysłów z jego list jest sprawdzona i prawie żaden nie pomógł, a część z nich, na przykład arkusz zleceń, prawdziwe transakcje, opcje i komunikaty ESPI, nie była sprawdzona wcale, bo program nie ma tych danych.
    - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.

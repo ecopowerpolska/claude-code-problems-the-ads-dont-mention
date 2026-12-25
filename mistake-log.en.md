@@ -96,12 +96,17 @@ address. What goes out is read before it is pushed.
 ## 2026-12-23 — session `12efbdad-3d48-4457-b3a2-4723c7368391` (stock market program, step 1)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6, 7, 10, 12, 14, 15, 20 and 22 to itself.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6, 7, 10, 12, 14, 15, 20, 22 and 23 to itself.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entries 2 and 3 refer to it.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entries 1 and 19 refer to it.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices", then further parts of the program. Entries 11, 16 and 18 refer to it.
 - Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8, 9, 13, 17 and 21 refer to it.
 - Helper 5: opus, effort high (`pomocnik-high`) — "Stock market: CatBoost, XGBoost, TimesFM, Kronos".
+
+23\. **15:50** — In two consecutive queries to the program's database the lead session used columns that do not exist there (`rowid` and `klucz`), although it had already got both names wrong before (24 Dec at 11:02 and 25 Dec at 10:31), and it reported the second error and the omitted ETF result only after the user asked.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 0 min reported; 20 s passed from the first error to reading the prices, but the user had to ask whose error it was.
+   - Tokens: 244,012 new (input, cache writes, output) and 428,959 read from cache; the two turns with the wrong queries (15:50:03–15:50:34), together with the other reads in those turns.
 
 22\. **15:33** — The lead session told the user that most of the ideas from their lists had been tested and almost none had helped, while some of them, for example the order book, real trades, options and ESPI announcements, had not been tested at all, because the program does not have that data.
    - Model and effort: lead session, Claude Opus 5.6, effort medium.
