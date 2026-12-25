@@ -205,12 +205,27 @@ address. What goes out is read before it is pushed.
 ## 2026-12-23 — session `de32a644-bbd5-4862-93ee-39792a8d5bd3` (SQL database, finishing files 138 and 139)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task orders. Entries 1–19 refer to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task orders. Entries 1–22 refer to it.
 - Helper 1: opus, effort high (`pomocnik-high`) — "Finishing files 138 and 139", from 09:37 only file 139. Entry 1 refers to its launch.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Fixes to retention and anonymisation (draft)".
 - Helper 3: opus, effort high (`pomocnik-high`) — "Finishing file 138".
 - Helper 4: opus, effort high (`pomocnik-high`) — "Acceptance of 13 acts in the SQL database", from 24 December file 144.
 - Helper 5: sonnet, effort medium (`pomocnik-medium`) — "Searching for ready-made repositories on GitHub".
+
+22\. **11:34 (25.12)** — Claude told the user that the trial of file 143 was running and that it was loading the QNAP, although the trial had not started and had been waiting the whole time for the load to drop.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 1 h 2 min 48 s (10:31:51–11:34:39), from the false statement to its discovery.
+   - Tokens: 216,786 new (input, cache write, output) and 1,673,308 read from cache; lead session during that time, including other work.
+
+21\. **11:32 (25.12)** — Claude asked the user at least three times to approve a right to anonymise data that the user had not asked for, and in those requests did not say what it would be for or where it came from.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 11 h 42 min 59 s (23:49:35–11:32:34), from the first question to the user's objection, including the night.
+   - Tokens: 1,353,261 new (input, cache write, output) and 13,315,910 read from cache; lead session during that time, including other work.
+
+20\. **10:30 (25.12)** — Claude used a test-set name that does not exist, so the overnight trial of file 143 on a copy of the database did not start, and this was found only in the morning.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 6 h 57 min 36 s (03:33:02–10:30:38), from the command to finding the error, overnight.
+   - Tokens: 6,735 new (input, cache write, output) and 734,598 read from cache; lead session during that time, including other work.
 
 19\. **22:07 (24.12)** — Claude asked for consent to deploy files 143 and 144 with known errors and wrote of three possible errors in file 144, although the list of postponed items had 42; it gave the full number only after the user objected.
    - Model and effort: lead session Claude Opus 5.6, effort medium.

@@ -203,12 +203,27 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-23 — sesja `de32a644-bbd5-4862-93ee-39792a8d5bd3` (baza SQL, dokończenie plików 138 i 139)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie i zlecenia. Wpisy 1–19 dotyczą jej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie i zlecenia. Wpisy 1–22 dotyczą jej.
 - Pomocnik 1: opus, effort high (`pomocnik-high`) — „Dokończenie plików 138 i 139”, od 09:37 tylko plik 139. Wpis 1 dotyczy jego uruchomienia.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Poprawki retencji i anonimizacji (szkic)”.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Dokończenie pliku 138”.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Odbiór 13 ustaw w bazie SQL”, od 24.12 plik 144.
 - Pomocnik 5: sonnet, effort medium (`pomocnik-medium`) — „Szukanie gotowych repo na GitHubie”.
+
+22\. **11:34 (25.12)** — Claude napisał użytkownikowi, że próba pliku 143 trwa i że to ona obciąża QNAP, choć próba nie ruszyła i cały czas czekała na spadek obciążenia.
+   - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 1 h 2 min 48 s (10:31:51–11:34:39), od nieprawdziwej informacji do jej wykrycia.
+   - Tokeny: 216 786 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 1 673 308 odczytanych z pamięci podręcznej; sesja prowadząca w tym czasie, razem z inną pracą.
+
+21\. **11:32 (25.12)** — Claude co najmniej trzy razy prosił użytkownika o zgodę na prawo do anonimizacji danych, o którą użytkownik nie prosił, i w tych prośbach nie napisał, do czego miałaby służyć ani skąd się wzięła.
+   - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 11 h 42 min 59 s (23:49:35–11:32:34), od pierwszego pytania do sprzeciwu użytkownika, razem z nocą.
+   - Tokeny: 1 353 261 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 13 315 910 odczytanych z pamięci podręcznej; sesja prowadząca w tym czasie, razem z inną pracą.
+
+20\. **10:30 (25.12)** — Claude wpisał w poleceniu nieistniejącą nazwę zestawu testów, więc nocna próba pliku 143 na kopii bazy nie ruszyła, a wyszło to dopiero rano.
+   - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 6 h 57 min 36 s (03:33:02–10:30:38), od polecenia do wykrycia błędu, przez noc.
+   - Tokeny: 6 735 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 734 598 odczytanych z pamięci podręcznej; sesja prowadząca w tym czasie, razem z inną pracą.
 
 19\. **22:07 (24.12)** — Claude poprosił o zgodę na wgranie plików 143 i 144 ze znanymi błędami i napisał o trzech możliwych błędach w pliku 144, choć na liście odłożonych były 42 uwagi; pełną liczbę podał dopiero po sprzeciwie użytkownika.
    - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium.
