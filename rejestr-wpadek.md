@@ -99,12 +99,17 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-23 — sesja `12efbdad-3d48-4457-b3a2-4723c7368391` (program giełdowy, krok 1)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23 i 24 jej samej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24 i 25 jej samej.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpisy 2 i 3 dotyczą jego.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpisy 1 i 19 dotyczą jego.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”, potem kolejne części programu. Wpisy 11, 16 i 18 dotyczą jego.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8, 9, 13, 17 i 21 dotyczą jego.
 - Pomocnik 5: opus, effort high (`pomocnik-high`) — „Giełda: CatBoost, XGBoost, TimesFM, Kronos”.
+
+25\. **19:22** — Sesja prowadząca przez całą budowę programu giełdowego prowadziła tylko dokumentację techniczną: nie zleciła instrukcji używania programu, nie wpisała jej do zadań i nie powiedziała użytkownikowi, że jej nie ma; wyszło to dopiero po pytaniu użytkownika.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 0 min zgłoszonych; od polecenia budowania dokumentacji na bieżąco do pytania minęło 45 h 19 min (od 23.12, 22:02, do 25.12, 19:21), w tym czasie trwały inne prace nad programem.
+   - Tokeny: 8 947 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 587 990 odczytanych z pamięci podręcznej; od pytania użytkownika do wpisu (19:21–19:22), bez pisania samej instrukcji.
 
 24\. **16:13** — Sesja prowadząca nie zapisała na trwałe trzech długich materiałów, które użytkownik wkleił 23 i 24 grudnia (leżały w całości tylko w katalogu tymczasowym), a po 14 grupach pomysłów z nich nie było śladu w zadaniach; wyszło to dopiero po pytaniu użytkownika.
    - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
