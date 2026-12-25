@@ -66,6 +66,11 @@ address. What goes out is read before it is pushed.
 - Helper 6: sonnet, effort medium (`pomocnik-medium`) — "Repositories and ideas for the accounting program".
 - Helper 7: opus, effort high (`pomocnik-high`) — "One 'Update everything' button".
 
+6\. **19:21** — Throughout the building of the program the lead session kept only technical documentation, did not commission a user manual and did not tell the user that there was none.
+   - Model and effort: lead session, Claude Opus 5.6, medium effort.
+   - User's time: 45 h 19 min (from 23 Dec, 22:01, to 25 Dec, 19:20), from the instruction to build documentation continuously to the user's question; other work on the program was going on during that time.
+   - Tokens: 13,490 new (input, cache writes, output) and 774,854 read from cache; the lead session from the user's question to this entry, not counting the writing of the manual itself.
+
 5\. **15:47** — Instead of building in the ready-made modules from the eLiczydło repository, as agreed with the user, the lead session had most of the program written from scratch, did not say so plainly, and extended the work to company types other than the limited liability company (sp. z o.o.).
    - Model and effort: lead session, Claude Opus 5.6, effort medium; the code was written by helpers 2, 3, 4, 5 and 7, opus, effort high.
    - User's time: 50 h 18 min (from 23 Dec, 13:29, to 25 Dec, 15:47), from the build order to the user's remark; parts not found in any repository were also built in that time.
