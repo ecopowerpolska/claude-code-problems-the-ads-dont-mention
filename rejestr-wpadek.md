@@ -90,10 +90,15 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
 - Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10, 12, 14 i 15 jej samej.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpisy 2 i 3 dotyczą jego.
-- Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpis 1 dotyczy jego.
+- Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpisy 1 i 19 dotyczą jego.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”, potem kolejne części programu. Wpisy 11, 16 i 18 dotyczą jego.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8, 9, 13 i 17 dotyczą jego.
 - Pomocnik 5: opus, effort high (`pomocnik-high`) — „Giełda: CatBoost, XGBoost, TimesFM, Kronos”.
+
+19\. **01:23** — Pomocnik wysłał dwa pytania o dane do francuskiego serwisu z raportami spółek w tym samym poleceniu, w którym dopiero czytał jego zasady (`robots.txt`), a te zabraniają tego programom; zgłosił to dopiero w meldunku o 03:03.
+   - Model i effort: pomocnik 2, Claude Opus 5.6, effort high.
+   - Czas użytkownika: 0 min; pomocnik po odczycie zasad przestał pytać i wstrzymał to zadanie.
+   - Tokeny: 10 639 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 809 237 odczytanych z pamięci podręcznej; pomocnik od pytań do wstrzymania zadania (01:23:04–01:23:24).
 
 18\. **02:08** — Pomocnik pobrał dwa artykuły Wikipedii przez adres, który serwis zamyka przed programami, bo zasady serwisu (`robots.txt`) sprawdził dopiero po pobraniu.
    - Model i effort: pomocnik 3, Claude Opus 5.6, effort high.

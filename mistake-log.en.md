@@ -92,10 +92,15 @@ address. What goes out is read before it is pushed.
 **Model and effort — who did what (from the session record):**
 - Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6, 7, 10, 12, 14 and 15 to itself.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entries 2 and 3 refer to it.
-- Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entry 1 refers to it.
+- Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entries 1 and 19 refer to it.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices", then further parts of the program. Entries 11, 16 and 18 refer to it.
 - Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8, 9, 13 and 17 refer to it.
 - Helper 5: opus, effort high (`pomocnik-high`) — "Stock market: CatBoost, XGBoost, TimesFM, Kronos".
+
+19\. **01:23** — The helper sent two data requests to a French service with company reports in the same command in which it was only just reading the service's rules (`robots.txt`), and those rules forbid this to programs; it reported this only in its 03:03 report.
+   - Model and effort: helper 2, Claude Opus 5.6, effort high.
+   - User's time: 0 min; after reading the rules the helper stopped asking and put the task on hold.
+   - Tokens: 10,639 new (input, cache writes, output) and 809,237 read from cache; the helper from the requests until it put the task on hold (01:23:04–01:23:24).
 
 18\. **02:08** — The helper downloaded two Wikipedia articles through an address the site closes to programs, because it checked the site's rules (`robots.txt`) only after the download.
    - Model and effort: helper 3, Claude Opus 5.6, effort high.
