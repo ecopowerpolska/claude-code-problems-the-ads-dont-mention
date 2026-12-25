@@ -180,10 +180,77 @@ address. What goes out is read before it is pushed.
 ## 2026-12-23 — session `de32a644-bbd5-4862-93ee-39792a8d5bd3` (SQL database, finishing files 138 and 139)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task orders. Entries 1–6 refer to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task orders. Entries 1–19 refer to it.
 - Helper 1: opus, effort high (`pomocnik-high`) — "Finishing files 138 and 139", from 09:37 only file 139. Entry 1 refers to its launch.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Fixes to retention and anonymisation (draft)".
 - Helper 3: opus, effort high (`pomocnik-high`) — "Finishing file 138".
+- Helper 4: opus, effort high (`pomocnik-high`) — "Acceptance of 13 acts in the SQL database", from 24 December file 144.
+- Helper 5: sonnet, effort medium (`pomocnik-medium`) — "Searching for ready-made repositories on GitHub".
+
+19\. **22:07 (24.12)** — Claude asked for consent to deploy files 143 and 144 with known errors and wrote of three possible errors in file 144, although the list of postponed items had 42; it gave the full number only after the user objected.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 41 min 58 s (21:25:59–22:07:57), from the request for consent to its withdrawal, including waiting for the reply.
+   - Tokens: 4,073 new (input, cache write, output) and 347,678 read from cache; lead session during that time.
+
+18\. **21:15 (24.12)** — Two trials of files 143 and 144 on a copy of the database were wasted by tests that did not allow for real data; the second of these errors was of the same kind as in entry 9 from the previous day.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 30 min 1 s (20:55:58–21:25:59), from the start of the first trial to the result of the third, successful one.
+   - Tokens: 48,629 new (input, cache write, output) and 4,601,644 read from cache; lead session during that time.
+
+17\. **11:05 (24.12)** — Claude assured the user that with the changes in file 144 the database refuses when it cannot read the whole number of a provision and does not return a different act, while the arena review showed this to be untrue.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 10 min 32 s (10:55:01–11:05:33), from the assurance to the correction.
+   - Tokens: 15,776 new (input, cache write, output) and 1,802,208 read from cache; lead session during that time.
+
+16\. **10:27 (24.12)** — Claude started the trial of file 143 on the QNAP without checking its load; the disks were busy with synchronisation and photo indexing, so the trial stopped after a minute.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 15 min 41 s (10:12:13–10:27:54), from the start to establishing the cause.
+   - Tokens: 59,316 new (input, cache write, output) and 4,148,093 read from cache; lead session during that time.
+
+15\. **08:58 (24.12)** — Claude asked for a second time about downloading the current acts from the Sejm and about the disks and login on the QNAP, although the user had settled these matters earlier.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 21 min 12 s (08:36:54–08:58:06), from the question to its withdrawal; the deployment of files 140–142 was also under way during that time.
+   - Tokens: 148,903 new (input, cache write, output) and 6,089,756 read from cache; lead session during that time.
+
+14\. **08:18 (24.12)** — The deployment of files 140–142 was refused because after the night-time trial an automatic commit of currency rates appeared in the repository, which Claude had not foreseen, and the trial had to be repeated.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 25 min 20 s (08:18:43–08:44:03), the repeated trial.
+   - Tokens: 20,885 new (input, cache write, output) and 1,261,973 read from cache; lead session during that time.
+
+13\. **03:47 (24.12)** — Claude advised deploying files 140–142 to the live database despite two errors in invoice corrections that it had itself confirmed; the files went in with them at 08:44, when the database held no invoices.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 4 min 29 s (03:42:43–03:47:12), preparing the wrong advice.
+   - Tokens: 19,757 new (input, cache write, output) and 1,402,506 read from cache; lead session during that time.
+
+12\. **22:05** — The SQL database documentation had not been updated since 17 December and Claude did not report this on its own; it came out only after the user asked.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 13 s (22:05:16–22:05:30), from the user's question to the answer, without the later work on the documentation.
+   - Tokens: 814 new (input, cache write, output) and 261,032 read from cache; lead session during that time.
+
+11\. **21:57** — Claude gave the user a choice between two ways of recording invoices, each of them flawed; the user replied that this was a choice of "whether to cut off my arm or my leg" and that it should be done properly, as in accounting software.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 2 min 4 s (21:56:38–21:58:42), from the question to adopting the proper solution.
+   - Tokens: 245,898 new (input, cache write, output) and 1,431,884 read from cache; lead session during that time.
+
+10\. **21:56** — Claude wrote that it had read the whole change in file 141 and found no new error, while the arena review showed serious errors in files 140–142, some of them later confirmed in the code.
+   - Model and effort: lead session Claude Opus 5.6, effort medium; the change in file 141 was written by helper 1, opus, effort high.
+   - User's time: 38 min 51 s (21:17:47–21:56:38), from the assurance to admitting the errors.
+   - Tokens: 348,539 new (input, cache write, output) and 10,486,767 read from cache; lead session and the helper during that time.
+
+9\. **17:38** — The trial of files 140–142 on a copy of the database was wasted because a test on the list created 10,100 rows and rolled them back, which the database housekeeping check reported as overdue cleaning.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 6 min 24 s (17:32:07–17:38:31), the wasted trial.
+   - Tokens: 38,357 new (input, cache write, output) and 1,947,827 read from cache; lead session during that time.
+
+8\. **16:17** — A script written by Claude treated windows reading "FINISHED" as tests still in progress and held back the trial of files 140–142 on a copy of the database.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 4 min 19 s (16:13:14–16:17:33), from the start of the script to the launch of the trial.
+   - Tokens: 16,845 new (input, cache write, output) and 1,833,967 read from cache; lead session during that time.
+
+7\. **13:34** — Since the morning Claude had been asking the user for the tax numbers of "10 companies", although those 10 rows in the database are the user's websites and brands, not separate companies; it withdrew the request only after information from another session.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 30 s (13:34:03–13:34:33), checking and withdrawing a request repeated since 09:28:54.
+   - Tokens: 10,652 new (input, cache write, output) and 847,852 read from cache; lead session during that time.
 
 6\. **13:25** — Before deploying file 138 to the live SQL database, Claude skipped a check recorded on the to-do list, which was meant to verify that no function uses the tables being removed; it ran the check only after the deployment, and the result was clean.
    - Model and effort: lead session Claude Opus 5.6, effort medium.
