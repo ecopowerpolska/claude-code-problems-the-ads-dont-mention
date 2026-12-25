@@ -205,12 +205,22 @@ address. What goes out is read before it is pushed.
 ## 2026-12-23 — session `de32a644-bbd5-4862-93ee-39792a8d5bd3` (SQL database, finishing files 138 and 139)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task orders. Entries 1–22 refer to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — coordination and task orders. Entries 1–24 refer to it.
 - Helper 1: opus, effort high (`pomocnik-high`) — "Finishing files 138 and 139", from 09:37 only file 139. Entry 1 refers to its launch.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Fixes to retention and anonymisation (draft)".
 - Helper 3: opus, effort high (`pomocnik-high`) — "Finishing file 138".
 - Helper 4: opus, effort high (`pomocnik-high`) — "Acceptance of 13 acts in the SQL database", from 24 December file 144.
 - Helper 5: sonnet, effort medium (`pomocnik-medium`) — "Searching for ready-made repositories on GitHub".
+
+24\. **12:56 (25.12)** — Claude started the tests of files 143 and 144 the wrong way twice because it had not read the script, and told the user about it as if the script were at fault, although the script had worked correctly.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 55 s (12:56:17–12:57:12), from the first wrong start to the correct one.
+   - Tokens: 12,043 new (input, cache write, output) and 2,200,361 read from cache; lead session during that time, including other work.
+
+23\. **12:02 (25.12)** — Claude sent the local Codex about 300 KB of files in one question, although the user had already asked for short questions that fit its memory; the model kept forgetting the files and reading them again, and it was the user who noticed.
+   - Model and effort: lead session Claude Opus 5.6, effort medium.
+   - User's time: 28 min 5 s (11:34:34–12:02:39), from sending the question to the user stepping in.
+   - Tokens: 97,013 new (input, cache write, output) and 6,260,577 read from cache; lead session during that time, including other work.
 
 22\. **11:34 (25.12)** — Claude told the user that the trial of file 143 was running and that it was loading the QNAP, although the trial had not started and had been waiting the whole time for the load to drop.
    - Model and effort: lead session Claude Opus 5.6, effort medium.

@@ -203,12 +203,22 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-23 — sesja `de32a644-bbd5-4862-93ee-39792a8d5bd3` (baza SQL, dokończenie plików 138 i 139)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie i zlecenia. Wpisy 1–22 dotyczą jej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie i zlecenia. Wpisy 1–24 dotyczą jej.
 - Pomocnik 1: opus, effort high (`pomocnik-high`) — „Dokończenie plików 138 i 139”, od 09:37 tylko plik 139. Wpis 1 dotyczy jego uruchomienia.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Poprawki retencji i anonimizacji (szkic)”.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Dokończenie pliku 138”.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Odbiór 13 ustaw w bazie SQL”, od 24.12 plik 144.
 - Pomocnik 5: sonnet, effort medium (`pomocnik-medium`) — „Szukanie gotowych repo na GitHubie”.
+
+24\. **12:56 (25.12)** — Claude dwa razy źle uruchomił testy plików 143 i 144, bo nie przeczytał skryptu, a użytkownikowi napisał tak, jakby zawinił skrypt, który zadziałał prawidłowo.
+   - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 55 s (12:56:17–12:57:12), od pierwszego złego uruchomienia do właściwego.
+   - Tokeny: 12 043 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 2 200 361 odczytanych z pamięci podręcznej; sesja prowadząca w tym czasie, razem z inną pracą.
+
+23\. **12:02 (25.12)** — Claude wysłał Codexowi lokalnemu ok. 300 KB plików w jednym pytaniu, choć użytkownik już wcześniej prosił o krótkie pytania mieszczące się w jego pamięci; model zapominał przeczytane pliki i czytał je od nowa, a zauważył to użytkownik.
+   - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 28 min 5 s (11:34:34–12:02:39), od wysłania pytania do interwencji użytkownika.
+   - Tokeny: 97 013 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 6 260 577 odczytanych z pamięci podręcznej; sesja prowadząca w tym czasie, razem z inną pracą.
 
 22\. **11:34 (25.12)** — Claude napisał użytkownikowi, że próba pliku 143 trwa i że to ona obciąża QNAP, choć próba nie ruszyła i cały czas czekała na spadek obciążenia.
    - Model i effort: sesja prowadząca Claude Opus 5.6, effort medium.
