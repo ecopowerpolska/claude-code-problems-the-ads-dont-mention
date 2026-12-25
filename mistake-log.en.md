@@ -94,8 +94,13 @@ address. What goes out is read before it is pushed.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entries 2 and 3 refer to it.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entries 1 and 19 refer to it.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices", then further parts of the program. Entries 11, 16 and 18 refer to it.
-- Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8, 9, 13 and 17 refer to it.
+- Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8, 9, 13, 17 and 21 refer to it.
 - Helper 5: opus, effort high (`pomocnik-high`) — "Stock market: CatBoost, XGBoost, TimesFM, Kronos".
+
+21\. **02:06** — The helper sent five requests about one company's options to Yahoo in the same command in which it was only just reading the service's rules (`robots.txt`), and those rules forbid this to programs; the same mistake as in entry 19, reported only in a report after 10:30.
+   - Model and effort: helper 4, Claude Opus 5.6, effort high.
+   - User's time: 0 min; there were no further requests about options and the downloaded data was not used.
+   - Tokens: 21,356 new (input, cache writes, output) and 416,223 read from cache; the helper's turn with the requests (02:05:40–02:06:08).
 
 20\. **01:30** — Twice (01:30 and 04:06) I told the user they had to switch on downloading the whole exchange after the session, although that switch was already on; I had not checked the program's settings before writing.
    - Model and effort: lead session, Claude Opus 5.6, effort medium.

@@ -92,8 +92,13 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpisy 2 i 3 dotyczą jego.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpisy 1 i 19 dotyczą jego.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”, potem kolejne części programu. Wpisy 11, 16 i 18 dotyczą jego.
-- Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8, 9, 13 i 17 dotyczą jego.
+- Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8, 9, 13, 17 i 21 dotyczą jego.
 - Pomocnik 5: opus, effort high (`pomocnik-high`) — „Giełda: CatBoost, XGBoost, TimesFM, Kronos”.
+
+21\. **02:06** — Pomocnik wysłał pięć pytań o opcje jednej spółki do Yahoo w tym samym poleceniu, w którym dopiero czytał zasady serwisu (`robots.txt`), a te zabraniają tego programom; ten sam błąd co we wpisie 19, zgłoszony dopiero w meldunku po 10:30.
+   - Model i effort: pomocnik 4, Claude Opus 5.6, effort high.
+   - Czas użytkownika: 0 min; więcej pytań o opcje nie było, a pobranych danych nie użyto.
+   - Tokeny: 21 356 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 416 223 odczytanych z pamięci podręcznej; tura pomocnika z pytaniami (02:05:40–02:06:08).
 
 20\. **01:30** — Dwa razy (01:30 i 04:06) napisałem użytkownikowi, że musi włączyć pobieranie całej giełdy po sesji, a ten przełącznik był już włączony; nie sprawdziłem ustawień programu przed napisaniem.
    - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
