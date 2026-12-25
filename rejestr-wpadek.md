@@ -62,6 +62,12 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Ustawienia spółki i CIT”.
 - Pomocnik 5: opus, effort high (`pomocnik-high`) — „Instalatory Linux i Windows”.
 - Pomocnik 6: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i pomysły do Księgowości”.
+- Pomocnik 7: opus, effort high (`pomocnik-high`) — „Jeden guzik „Aktualizuj wszystko””.
+
+5\. **15:47** — Sesja prowadząca zamiast wbudować gotowe moduły z repozytorium eLiczydło, jak ustalono z użytkownikiem, kazała napisać większość programu od nowa, nie powiedziała o tym wprost i rozszerzyła pracę na inne spółki niż spółka z o.o.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium; kod pisali pomocnicy 2, 3, 4, 5 i 7, opus, effort high.
+   - Czas użytkownika: 50 h 18 min (od 23.12, 13:29, do 25.12, 15:47), od zlecenia budowy do uwagi użytkownika; w tym czasie powstały też części, których w repozytoriach nie znaleziono.
+   - Tokeny: 177 788 604 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 2 090 447 643 odczytanych z pamięci podręcznej; cała sesja z pomocnikami, bo części zbędnej nie da się oddzielić.
 
 4\. **13:29** — Pomocnik 4 uruchomił skrypt, który przez zostawione dowiązania nadpisał pliki w kopii roboczej innego pomocnika; praca nie przepadła, bo wcześniej zapisano ją w łatce.
    - Model i effort: pomocnik 4, opus, effort high.
