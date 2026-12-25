@@ -99,12 +99,32 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-23 — sesja `12efbdad-3d48-4457-b3a2-4723c7368391` (program giełdowy, krok 1)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24 i 25 jej samej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24, 25, 26, 27 i 29 jej samej.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpisy 2 i 3 dotyczą jego.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpisy 1 i 19 dotyczą jego.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”, potem kolejne części programu. Wpisy 11, 16 i 18 dotyczą jego.
-- Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8, 9, 13, 17 i 21 dotyczą jego.
+- Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8, 9, 13, 17, 21 i 28 dotyczą jego.
 - Pomocnik 5: opus, effort high (`pomocnik-high`) — „Giełda: CatBoost, XGBoost, TimesFM, Kronos”.
+
+29\. **21:29** — Sesja prowadząca znów zapytała bazę programu o kolumnę, której w tej tabeli nie ma (`kod`), mimo że taki sam błąd opisują wpisy 22 i 23.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 0 min; brakującego podziału na spółki nie odczytano drugi raz, a użytkownik dostał same sumy.
+   - Tokeny: 2 952 nowe (wejście, zapis do pamięci podręcznej, wyjście) i 745 293 odczytane z pamięci podręcznej; tura z zapytaniem i odpowiedź (21:29:45–21:30:30).
+
+28\. **21:28** — Pomocnik 4 wykonał przy sprawdzaniu strony spółki 4 pobrania zamiast 3 dozwolonych w zleceniu, bo po przekierowaniu na inny adres czytał plik `robots.txt` drugi raz i nie zatrzymał się na limicie.
+   - Model i effort: pomocnik 4, Claude Opus 5.6, effort high.
+   - Czas użytkownika: 0 min; dodatkowe pobranie zmieściło się w dwóch poleceniach wydanych w odstępie 32 s.
+   - Tokeny: 24 617 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 691 824 odczytane z pamięci podręcznej; dwie tury z pobraniami (21:28:05–21:28:37).
+
+27\. **20:31** — Sesja prowadząca zapisała i wysłała do repozytorium programu giełdowego scalenie z nierozwiązanym konfliktem w jednym dokumencie, bo połączyła naprawę i zapis w jednym poleceniu bez sprawdzenia, czy naprawa się udała.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 0 min; błędny dokument był w gałęzi roboczej 19 s, do programu użytkownika nie trafił.
+   - Tokeny: 8 196 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 844 783 odczytane z pamięci podręcznej; scalenie i naprawa (20:31:50–20:32:30).
+
+26\. **19:26** — Sesja prowadząca wgrała do programu moduł zdarzeń branżowych, o który użytkownik prosił, ale nie powiedziała, że jest pusty i wyłączony, dopóki ktoś go nie uruchomi; wyszło to dopiero po pytaniu użytkownika.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 0 min zgłoszonych; od wgrania modułu do pytania minęło 19 h 21 min (25.12, 00:03–19:25), a użytkownik musiał osobno napisać, że moduł ma zostać uruchomiony.
+   - Tokeny: 319 169 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 6 772 635 odczytanych z pamięci podręcznej; od pytania do zdarzeń w bazie (19:25–19:41), razem z innymi pracami z tego czasu.
 
 25\. **19:22** — Sesja prowadząca przez całą budowę programu giełdowego prowadziła tylko dokumentację techniczną: nie zleciła instrukcji używania programu, nie wpisała jej do zadań i nie powiedziała użytkownikowi, że jej nie ma; wyszło to dopiero po pytaniu użytkownika.
    - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.

@@ -101,12 +101,32 @@ address. What goes out is read before it is pushed.
 ## 2026-12-23 — session `12efbdad-3d48-4457-b3a2-4723c7368391` (stock market program, step 1)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24 and 25 to itself.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24, 25, 26, 27 and 29 to itself.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entries 2 and 3 refer to it.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entries 1 and 19 refer to it.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices", then further parts of the program. Entries 11, 16 and 18 refer to it.
-- Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8, 9, 13, 17 and 21 refer to it.
+- Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8, 9, 13, 17, 21 and 28 refer to it.
 - Helper 5: opus, effort high (`pomocnik-high`) — "Stock market: CatBoost, XGBoost, TimesFM, Kronos".
+
+29\. **21:29** — The lead session again queried the program's database for a column that the table does not have (`kod`), although entries 22 and 23 describe the same mistake.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 0 min; the missing breakdown by company was not read again, and the user got only the totals.
+   - Tokens: 2,952 new (input, cache writes, output) and 745,293 read from cache; the turn with the query and the reply (21:29:45–21:30:30).
+
+28\. **21:28** — While checking a company's website, helper 4 made 4 downloads instead of the 3 allowed in the task order, because after a redirect to another address it read the `robots.txt` file a second time and did not stop at the limit.
+   - Model and effort: helper 4, Claude Opus 5.6, effort high.
+   - User's time: 0 min; the extra download fell within two commands issued 32 s apart.
+   - Tokens: 24,617 new (input, cache writes, output) and 691,824 read from cache; the two turns with the downloads (21:28:05–21:28:37).
+
+27\. **20:31** — The lead session committed and pushed to the stock market program's repository a merge with an unresolved conflict in one document, because it put the repair and the commit in one command without checking that the repair had worked.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 0 min; the faulty document was in the working branch for 19 s and did not reach the user's program.
+   - Tokens: 8,196 new (input, cache writes, output) and 844,783 read from cache; the merge and the repair (20:31:50–20:32:30).
+
+26\. **19:26** — The lead session put the industry events module, which the user had asked for, into the program but did not say that it stays empty and switched off until someone starts it; this came out only after the user asked.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 0 min reported; 19 h 21 min passed from the module's release to the question (25 Dec, 00:03–19:25, Polish time), and the user had to write separately that the module was to be started.
+   - Tokens: 319,169 new (input, cache writes, output) and 6,772,635 read from cache; from the question to the events being in the database (19:25–19:41), together with other work from that time.
 
 25\. **19:22** — Throughout the building of the stock market program the lead session kept only technical documentation: it did not order a user guide for the program, did not put one on the task list and did not tell the user that there was none; this came out only after the user asked.
    - Model and effort: lead session, Claude Opus 5.6, effort medium.
