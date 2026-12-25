@@ -88,12 +88,17 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-23 — sesja `12efbdad-3d48-4457-b3a2-4723c7368391` (program giełdowy, krok 1)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10, 12, 14, 15 i 20 jej samej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10, 12, 14, 15, 20 i 22 jej samej.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpisy 2 i 3 dotyczą jego.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpisy 1 i 19 dotyczą jego.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”, potem kolejne części programu. Wpisy 11, 16 i 18 dotyczą jego.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8, 9, 13, 17 i 21 dotyczą jego.
 - Pomocnik 5: opus, effort high (`pomocnik-high`) — „Giełda: CatBoost, XGBoost, TimesFM, Kronos”.
+
+22\. **15:33** — Sesja prowadząca napisała użytkownikowi, że większość pomysłów z jego list jest sprawdzona i prawie żaden nie pomógł, a część z nich, na przykład arkusz zleceń, prawdziwe transakcje, opcje i komunikaty ESPI, nie była sprawdzona wcale, bo program nie ma tych danych.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 0 min zgłoszonych; użytkownik sam wykrył sprzeczność i musiał napisać następną wiadomość.
+   - Tokeny: 6 521 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 718 392 odczytanych z pamięci podręcznej; tura z błędną odpowiedzią (15:31–15:34).
 
 21\. **02:06** — Pomocnik wysłał pięć pytań o opcje jednej spółki do Yahoo w tym samym poleceniu, w którym dopiero czytał zasady serwisu (`robots.txt`), a te zabraniają tego programom; ten sam błąd co we wpisie 19, zgłoszony dopiero w meldunku po 10:30.
    - Model i effort: pomocnik 4, Claude Opus 5.6, effort high.

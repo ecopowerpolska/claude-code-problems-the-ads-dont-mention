@@ -90,12 +90,17 @@ address. What goes out is read before it is pushed.
 ## 2026-12-23 — session `12efbdad-3d48-4457-b3a2-4723c7368391` (stock market program, step 1)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6, 7, 10, 12, 14, 15 and 20 to itself.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6, 7, 10, 12, 14, 15, 20 and 22 to itself.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entries 2 and 3 refer to it.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entries 1 and 19 refer to it.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices", then further parts of the program. Entries 11, 16 and 18 refer to it.
 - Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8, 9, 13, 17 and 21 refer to it.
 - Helper 5: opus, effort high (`pomocnik-high`) — "Stock market: CatBoost, XGBoost, TimesFM, Kronos".
+
+22\. **15:33** — The lead session told the user that most of the ideas from their lists had been tested and almost none had helped, while some of them, for example the order book, real trades, options and ESPI announcements, had not been tested at all, because the program does not have that data.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 0 min reported; the user spotted the contradiction and had to write another message.
+   - Tokens: 6,521 new (input, cache writes, output) and 718,392 read from cache; the turn with the wrong answer (15:31–15:34).
 
 21\. **02:06** — The helper sent five requests about one company's options to Yahoo in the same command in which it was only just reading the service's rules (`robots.txt`), and those rules forbid this to programs; the same mistake as in entry 19, reported only in a report after 10:30.
    - Model and effort: helper 4, Claude Opus 5.6, effort high.
