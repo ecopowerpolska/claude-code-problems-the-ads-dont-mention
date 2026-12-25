@@ -88,12 +88,17 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-23 — sesja `12efbdad-3d48-4457-b3a2-4723c7368391` (program giełdowy, krok 1)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10, 12, 14 i 15 jej samej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10, 12, 14, 15 i 20 jej samej.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpisy 2 i 3 dotyczą jego.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpisy 1 i 19 dotyczą jego.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”, potem kolejne części programu. Wpisy 11, 16 i 18 dotyczą jego.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8, 9, 13 i 17 dotyczą jego.
 - Pomocnik 5: opus, effort high (`pomocnik-high`) — „Giełda: CatBoost, XGBoost, TimesFM, Kronos”.
+
+20\. **01:30** — Dwa razy (01:30 i 04:06) napisałem użytkownikowi, że musi włączyć pobieranie całej giełdy po sesji, a ten przełącznik był już włączony; nie sprawdziłem ustawień programu przed napisaniem.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 0 min zgłoszonych; zbędne polecenie stało w dwóch wiadomościach, sprostowane 25.12 po 10:30.
+   - Tokeny: 8 643 nowe (wejście, zapis do pamięci podręcznej, wyjście) i 1 560 361 odczytanych z pamięci podręcznej; tury z obiema wiadomościami (01:28–01:31 i 04:05–04:07).
 
 19\. **01:23** — Pomocnik wysłał dwa pytania o dane do francuskiego serwisu z raportami spółek w tym samym poleceniu, w którym dopiero czytał jego zasady (`robots.txt`), a te zabraniają tego programom; zgłosił to dopiero w meldunku o 03:03.
    - Model i effort: pomocnik 2, Claude Opus 5.6, effort high.
