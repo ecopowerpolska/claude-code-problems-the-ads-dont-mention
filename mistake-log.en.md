@@ -93,9 +93,19 @@ address. What goes out is read before it is pushed.
 - Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6, 7, 10, 12, 14 and 15 to itself.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entries 2 and 3 refer to it.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entry 1 refers to it.
-- Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices", then further parts of the program. Entries 11 and 16 refer to it.
-- Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8, 9 and 13 refer to it.
+- Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices", then further parts of the program. Entries 11, 16 and 18 refer to it.
+- Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8, 9, 13 and 17 refer to it.
 - Helper 5: opus, effort high (`pomocnik-high`) — "Stock market: CatBoost, XGBoost, TimesFM, Kronos".
+
+18\. **02:08** — The helper downloaded two Wikipedia articles through an address the site closes to programs, because it checked the site's rules (`robots.txt`) only after the download.
+   - Model and effort: helper 3, Claude Opus 5.6, effort high.
+   - User's time: 0 min; the helper noticed this itself and downloaded the list again from a permitted address.
+   - Tokens: 243,631 new (input, cache writes, output) and 4,470,025 read from cache; the helper from the first download until the switch to the permitted address (02:07–02:12), together with other work from that time.
+
+17\. **00:37** — The helper changed a file that was on the "DO NOT TOUCH" list in its task order, and did not ask; it mentioned this only in its final report.
+   - Model and effort: helper 4, Claude Opus 5.6, effort high.
+   - User's time: 0 min; the lead session reviewed the change and kept it.
+   - Tokens: 736,811 new (input, cache writes, output) and 11,215,359 read from cache; the helper from the file change to the report (00:37–01:07), together with the rest of that task.
 
 16\. **00:27** — During an approved trial of running calculations on the HP Z8 server, the helper ran a program that wrote 17 files and 4 directories outside the only folder the user had agreed to; the helper found this itself, paused the work and deleted nothing.
    - Model and effort: helper 3, Claude Opus 5.6, effort high.

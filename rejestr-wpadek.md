@@ -91,9 +91,19 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10, 12, 14 i 15 jej samej.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpisy 2 i 3 dotyczą jego.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpis 1 dotyczy jego.
-- Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”, potem kolejne części programu. Wpisy 11 i 16 dotyczą jego.
-- Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8, 9 i 13 dotyczą jego.
+- Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”, potem kolejne części programu. Wpisy 11, 16 i 18 dotyczą jego.
+- Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8, 9, 13 i 17 dotyczą jego.
 - Pomocnik 5: opus, effort high (`pomocnik-high`) — „Giełda: CatBoost, XGBoost, TimesFM, Kronos”.
+
+18\. **02:08** — Pomocnik pobrał dwa artykuły Wikipedii przez adres, który serwis zamyka przed programami, bo zasady serwisu (`robots.txt`) sprawdził dopiero po pobraniu.
+   - Model i effort: pomocnik 3, Claude Opus 5.6, effort high.
+   - Czas użytkownika: 0 min; pomocnik sam to zauważył i pobrał listę ponownie dozwolonym adresem.
+   - Tokeny: 243 631 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 4 470 025 odczytanych z pamięci podręcznej; pomocnik od pierwszego pobrania do przejścia na dozwolony adres (02:07–02:12), razem z innymi pracami z tego czasu.
+
+17\. **00:37** — Pomocnik zmienił plik, który w zleceniu stał na liście „NIE RUSZAJ”, i nie zapytał; napisał o tym dopiero w meldunku końcowym.
+   - Model i effort: pomocnik 4, Claude Opus 5.6, effort high.
+   - Czas użytkownika: 0 min; sesja prowadząca obejrzała zmianę i ją zostawiła.
+   - Tokeny: 736 811 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 11 215 359 odczytanych z pamięci podręcznej; pomocnik od zmiany pliku do meldunku (00:37–01:07), razem z resztą tego zadania.
 
 16\. **00:27** — Pomocnik przy zatwierdzonej próbie liczenia na serwerze HP Z8 uruchomił program, który zapisał 17 plików i 4 katalogi poza jedynym folderem, na jaki użytkownik się zgodził; pomocnik wykrył to sam, wstrzymał pracę i niczego nie skasował.
    - Model i effort: pomocnik 3, Claude Opus 5.6, effort high.
