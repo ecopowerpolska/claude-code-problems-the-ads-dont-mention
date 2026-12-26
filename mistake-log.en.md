@@ -111,7 +111,17 @@ address. What goes out is read before it is pushed.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entries 1 and 19 refer to it.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices", then further parts of the program. Entries 11, 16 and 18 refer to it.
 - Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8, 9, 13, 17, 21, 28, 34 and 36 refer to it.
-- Helper 5: opus, effort high (`pomocnik-high`) — "Stock market: CatBoost, XGBoost, TimesFM, Kronos".
+- Helper 5: opus, effort high (`pomocnik-high`) — "Stock market: CatBoost, XGBoost, TimesFM, Kronos". Entries 37 and 38 refer to it.
+
+38\. **19:17** — Helper 5 ran a trial of the program on a copy of the database that was set to compute on the HP Z8, so the program connected to that computer, although the task orders and the user's rules forbid touching it without consent.
+   - Model and effort: helper 5, Claude Opus 5.6, effort high.
+   - User's time: 0 min; the program read the state of the computer, computed and changed nothing there, but may have woken it up.
+   - Tokens: 15,485 new (input, cache writes, output) and 1,322,911 read from cache; five turns from the trial to checking its effects (19:16:28–19:18:00).
+
+37\. **18:33** — Helper 5 started the full tests on 10 processes instead of the maximum of 4 allowed, because it had not checked beforehand how many start by default.
+   - Model and effort: helper 5, Claude Opus 5.6, effort high.
+   - User's time: 0 min; the computer was under heavier load for 3 min (18:30:20–18:33:00), then the helper stopped the tests and ran them on 3 processes.
+   - Tokens: 4,097 new (input, cache writes, output) and 685,806 read from cache; two turns from the start to stopping them (18:30:20–18:33:20).
 
 36\. **14:09** — Helper 4 again connected to GitHub with the command `git fetch`, although its task order forbade it and entry 34 describes the same mistake.
    - Model and effort: helper 4, Claude Opus 5.6, effort high.

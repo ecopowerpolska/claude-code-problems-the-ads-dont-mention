@@ -109,7 +109,17 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpisy 1 i 19 dotyczą jego.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”, potem kolejne części programu. Wpisy 11, 16 i 18 dotyczą jego.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8, 9, 13, 17, 21, 28, 34 i 36 dotyczą jego.
-- Pomocnik 5: opus, effort high (`pomocnik-high`) — „Giełda: CatBoost, XGBoost, TimesFM, Kronos”.
+- Pomocnik 5: opus, effort high (`pomocnik-high`) — „Giełda: CatBoost, XGBoost, TimesFM, Kronos”. Wpisy 37 i 38 dotyczą jego.
+
+38\. **19:17** — Pomocnik 5 uruchomił próbę programu na kopii bazy z ustawionym liczeniem na HP Z8, więc program połączył się z tym komputerem, choć zlecenia i zasady użytkownika zabraniają ruszania go bez zgody.
+   - Model i effort: pomocnik 5, Claude Opus 5.6, effort high.
+   - Czas użytkownika: 0 min; program odczytał stan komputera, niczego tam nie policzył ani nie zmienił, ale mógł go obudzić.
+   - Tokeny: 15 485 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 1 322 911 odczytanych z pamięci podręcznej; pięć tur od próby do sprawdzenia skutków (19:16:28–19:18:00).
+
+37\. **18:33** — Pomocnik 5 puścił pełne testy na 10 procesach zamiast najwyżej 4 dozwolonych, bo nie sprawdził wcześniej, ile ich startuje domyślnie.
+   - Model i effort: pomocnik 5, Claude Opus 5.6, effort high.
+   - Czas użytkownika: 0 min; komputer był mocniej obciążony przez 3 min (18:30:20–18:33:00), potem pomocnik zatrzymał testy i puścił je na 3 procesach.
+   - Tokeny: 4 097 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 685 806 odczytanych z pamięci podręcznej; dwie tury od uruchomienia do zatrzymania (18:30:20–18:33:20).
 
 36\. **14:09** — Pomocnik 4 znów połączył się z GitHubem poleceniem `git fetch`, choć zlecenie tego zabraniało, a taki sam błąd opisuje wpis 34.
    - Model i effort: pomocnik 4, Claude Opus 5.6, effort high.
