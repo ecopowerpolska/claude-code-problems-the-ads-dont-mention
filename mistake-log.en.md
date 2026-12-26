@@ -106,12 +106,27 @@ address. What goes out is read before it is pushed.
 ## 2026-12-23 — session `12efbdad-3d48-4457-b3a2-4723c7368391` (stock market program, step 1)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24, 25, 26, 27, 29, 30, 31, 33 and 35 to itself.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24, 25, 26, 27, 29, 30, 31, 33, 35, 39 and 40 to itself.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entries 2, 3 and 32 refer to it.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entries 1 and 19 refer to it.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices", then further parts of the program. Entries 11, 16 and 18 refer to it.
-- Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8, 9, 13, 17, 21, 28, 34 and 36 refer to it.
+- Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8, 9, 13, 17, 21, 28, 34, 36 and 41 refer to it.
 - Helper 5: opus, effort high (`pomocnik-high`) — "Stock market: CatBoost, XGBoost, TimesFM, Kronos". Entries 37 and 38 refer to it.
+
+41\. **21:56** — After the user had agreed to saving the code with the file editing tool and to a short command, helper 4 sent one long command changing the code, which the system rejected, and the work stopped again.
+   - Model and effort: helper 4, Claude Opus 5.6, effort high.
+   - User's time: 1 min; that is how long passed from the wrong command to stopping the work (21:56:14–21:56:40), and the user has to answer the consent question once more.
+   - Tokens: 23,200 new (input, cache writes, output) and 1,061,402 read from cache; turns from preparing the command to the report (21:55:20–21:56:45).
+
+40\. **21:23** — The lead session wrote the time 21:40 into the project state file without reading it from the clock; it was about 21:23.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 0 min; the entry was corrected after 2 min (21:23:42–21:25:42), before the user made use of it.
+   - Tokens: 9,377 new (input, cache writes, output) and 2,601,757 read from cache; lead session from the wrong entry to the correction (21:23:30–21:26:10), together with other saving steps.
+
+39\. **20:07** — The lead session handed the user a button that downloads 214 US companies and did not say that the list lacks NVIDIA, Alphabet, Meta and Tesla, among others; this came out only after the user asked.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium; the list was put into the program by helper 2, opus, effort high.
+   - User's time: 1 h 46 min (20:07:38–21:54:08), from the report about the button to the answer; other work on the program was going on during that time.
+   - Tokens: 29,503 new (input, cache writes, output) and 3,687,761 read from cache; lead session while checking the list and answering (21:52:00–21:54:30), without building the larger choice of companies.
 
 38\. **19:17** — Helper 5 ran a trial of the program on a copy of the database that was set to compute on the HP Z8, so the program connected to that computer, although the task orders and the user's rules forbid touching it without consent.
    - Model and effort: helper 5, Claude Opus 5.6, effort high.
