@@ -101,12 +101,37 @@ address. What goes out is read before it is pushed.
 ## 2026-12-23 — session `12efbdad-3d48-4457-b3a2-4723c7368391` (stock market program, step 1)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24, 25, 26, 27 and 29 to itself.
-- Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entries 2 and 3 refer to it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24, 25, 26, 27, 29, 30, 31 and 33 to itself.
+- Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entries 2, 3 and 32 refer to it.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entries 1 and 19 refer to it.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices", then further parts of the program. Entries 11, 16 and 18 refer to it.
-- Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8, 9, 13, 17, 21 and 28 refer to it.
+- Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8, 9, 13, 17, 21, 28 and 34 refer to it.
 - Helper 5: opus, effort high (`pomocnik-high`) — "Stock market: CatBoost, XGBoost, TimesFM, Kronos".
+
+34\. **23:22** — Helper 4 connected to GitHub with the command `git fetch`, although its task order forbade using the network outside the data trial.
+   - Model and effort: helper 4, Claude Opus 5.6, effort high.
+   - User's time: 0 min; the command only read the state of the repository and changed nothing.
+   - Tokens: 9,817 new (input, cache writes, output) and 138,381 read from cache; the single turn with this command (23:22:15–23:22:50).
+
+33\. **22:41** — The lead session clicked on a stock quotes page in a spot where an advertisement popped up and landed on another company's offer page, although the same thing had happened to it eight minutes earlier.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 1 min; that is how long it took to return to the chart (22:41:47–22:42:26), nothing was clicked on the advertiser's page.
+   - Tokens: 12,416 new (input, cache writes, output) and 1,153,741 read from cache; three turns from the click to the return (22:41:40–22:42:27).
+
+32\. **22:39** — Helper 1 made 20 searches instead of the 12 allowed in its task order and did not stop at the limit.
+   - Model and effort: helper 1, Claude Sonnet, effort medium.
+   - User's time: 0 min; the extra searches fitted into the same five-minute search.
+   - Tokens: 331,390 new (input, cache writes, output) and 5,070,934 read from cache; the whole search, including its permitted part (22:35:30–22:40:32).
+
+31\. **22:36** — The lead session wrote that the list of options of someone else's chart was saved in the documentation together with a description of the event overlay, while it had clicked only one event and did not know their types; this came out after the user's question.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 7 min; that is how long passed from the untrue report to the answer (22:36:16–22:43:31).
+   - Tokens: 50,179 new (input, cache writes, output) and 4,642,977 read from cache; reopening the page and reading the events (22:40:50–22:43:32).
+
+30\. **22:30** — The lead session built the chart in the stock market program without checking what features ready-made charts on GitHub have, and did not tell the user about it; this came out only after the user's question.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 10 min; that is how long the overdue check took (22:30:20–22:40:38), and the chart itself had to be rebuilt.
+   - Tokens: 118,928 new (input, cache writes, output) and 6,939,070 read from cache; the lead session during the overdue check (22:30:20–22:40:38), without the rebuild.
 
 29\. **21:29** — The lead session again queried the program's database for a column that the table does not have (`kod`), although entries 22 and 23 describe the same mistake.
    - Model and effort: lead session, Claude Opus 5.6, effort medium.

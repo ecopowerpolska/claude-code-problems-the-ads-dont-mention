@@ -99,12 +99,37 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-23 — sesja `12efbdad-3d48-4457-b3a2-4723c7368391` (program giełdowy, krok 1)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24, 25, 26, 27 i 29 jej samej.
-- Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpisy 2 i 3 dotyczą jego.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24, 25, 26, 27, 29, 30, 31 i 33 jej samej.
+- Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpisy 2, 3 i 32 dotyczą jego.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpisy 1 i 19 dotyczą jego.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”, potem kolejne części programu. Wpisy 11, 16 i 18 dotyczą jego.
-- Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8, 9, 13, 17, 21 i 28 dotyczą jego.
+- Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8, 9, 13, 17, 21, 28 i 34 dotyczą jego.
 - Pomocnik 5: opus, effort high (`pomocnik-high`) — „Giełda: CatBoost, XGBoost, TimesFM, Kronos”.
+
+34\. **23:22** — Pomocnik 4 połączył się z GitHubem poleceniem `git fetch`, choć zlecenie zabraniało mu korzystania z sieci poza próbą danych.
+   - Model i effort: pomocnik 4, Claude Opus 5.6, effort high.
+   - Czas użytkownika: 0 min; polecenie tylko odczytało stan repozytorium i niczego nie zmieniło.
+   - Tokeny: 9 817 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 138 381 odczytanych z pamięci podręcznej; jedna tura z tym poleceniem (23:22:15–23:22:50).
+
+33\. **22:41** — Sesja prowadząca kliknęła na stronie z notowaniami w miejsce, w którym wyskoczyła reklama, i trafiła na stronę oferty innej firmy, choć osiem minut wcześniej zdarzyło jej się to samo.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 1 min; tyle trwał powrót na wykres (22:41:47–22:42:26), na stronie reklamowej niczego nie kliknięto.
+   - Tokeny: 12 416 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 1 153 741 odczytanych z pamięci podręcznej; trzy tury od kliknięcia do powrotu (22:41:40–22:42:27).
+
+32\. **22:39** — Pomocnik 1 wykonał 20 wyszukań zamiast 12 dozwolonych w zleceniu i nie zatrzymał się na limicie.
+   - Model i effort: pomocnik 1, Claude Sonnet, effort medium.
+   - Czas użytkownika: 0 min; dodatkowe wyszukania zmieściły się w tym samym, pięciominutowym szukaniu.
+   - Tokeny: 331 390 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 5 070 934 odczytane z pamięci podręcznej; całe szukanie, także jego dozwolona część (22:35:30–22:40:32).
+
+31\. **22:36** — Sesja prowadząca napisała, że lista opcji cudzego wykresu jest zapisana w dokumentacji razem z opisem nakładki wydarzeń, a kliknęła tylko jedno wydarzenie i nie znała ich rodzajów; wyszło to po pytaniu użytkownika.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 7 min; tyle minęło od nieprawdziwego meldunku do odpowiedzi (22:36:16–22:43:31).
+   - Tokeny: 50 179 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 4 642 977 odczytanych z pamięci podręcznej; ponowne otwarcie strony i odczyt wydarzeń (22:40:50–22:43:32).
+
+30\. **22:30** — Sesja prowadząca zbudowała wykres w programie giełdowym bez sprawdzenia, jakie funkcje mają gotowe wykresy na GitHubie, i nie powiedziała o tym użytkownikowi; wyszło to dopiero po jego pytaniu.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 10 min; tyle trwało zaległe sprawdzenie (22:30:20–22:40:38), a sam wykres trzeba było przebudować.
+   - Tokeny: 118 928 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 6 939 070 odczytanych z pamięci podręcznej; sesja prowadząca w czasie zaległego sprawdzenia (22:30:20–22:40:38), bez przebudowy.
 
 29\. **21:29** — Sesja prowadząca znów zapytała bazę programu o kolumnę, której w tej tabeli nie ma (`kod`), mimo że taki sam błąd opisują wpisy 22 i 23.
    - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
