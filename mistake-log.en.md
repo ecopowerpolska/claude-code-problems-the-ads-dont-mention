@@ -106,12 +106,17 @@ address. What goes out is read before it is pushed.
 ## 2026-12-23 — session `12efbdad-3d48-4457-b3a2-4723c7368391` (stock market program, step 1)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24, 25, 26, 27, 29, 30, 31, 33, 35, 39 and 40 to itself.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24, 25, 26, 27, 29, 30, 31, 33, 35, 39, 40 and 43 to itself.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entries 2, 3 and 32 refer to it.
-- Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entries 1 and 19 refer to it.
+- Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entries 1, 19 and 43 refer to it.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices", then further parts of the program. Entries 11, 16, 18 and 42 refer to it.
 - Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8, 9, 13, 17, 21, 28, 34, 36 and 41 refer to it.
 - Helper 5: opus, effort high (`pomocnik-high`) — "Stock market: CatBoost, XGBoost, TimesFM, Kronos". Entries 37 and 38 refer to it.
+
+43\. **23:01** — The lead session handed the user a window for choosing companies in which the full-screen button did not work, although the user had reported the same bug in another program and had it fixed there on 2026-11-21; it also did not work in three other windows.
+   - Model and effort: the window was built by helper 2, Claude Opus 5.6, effort high; it was accepted by the lead session, Claude Opus 5.6, effort medium.
+   - User's time: 24 min (23:01–23:25), from handing over the version to installing the fix; the user had to take a screenshot, describe the bug and close the program.
+   - Tokens: 95,305 new (input, cache writes, output) and 6,510,491 read from cache; lead session from the report to installing the fix (23:16:00–23:26:00), together with the start of completing the documentation.
 
 42\. **21:54** — After the user had agreed to saving the changes with the file editing tool, helper 3 changed files three times with a terminal command and mentioned only one such case in its report.
    - Model and effort: helper 3, Claude Opus 5.6, effort high.

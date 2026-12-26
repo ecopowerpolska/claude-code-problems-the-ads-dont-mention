@@ -104,12 +104,17 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-23 — sesja `12efbdad-3d48-4457-b3a2-4723c7368391` (program giełdowy, krok 1)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24, 25, 26, 27, 29, 30, 31, 33, 35, 39 i 40 jej samej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24, 25, 26, 27, 29, 30, 31, 33, 35, 39, 40 i 43 jej samej.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpisy 2, 3 i 32 dotyczą jego.
-- Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpisy 1 i 19 dotyczą jego.
+- Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpisy 1, 19 i 43 dotyczą jego.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”, potem kolejne części programu. Wpisy 11, 16, 18 i 42 dotyczą jego.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8, 9, 13, 17, 21, 28, 34, 36 i 41 dotyczą jego.
 - Pomocnik 5: opus, effort high (`pomocnik-high`) — „Giełda: CatBoost, XGBoost, TimesFM, Kronos”. Wpisy 37 i 38 dotyczą jego.
+
+43\. **23:01** — Sesja prowadząca oddała użytkownikowi okno wyboru spółek, w którym guzik powiększenia na cały ekran nie działał, choć ten sam błąd użytkownik zgłosił i miał naprawiony w innym programie 2026-11-21; tak samo nie działał w trzech innych oknach.
+   - Model i effort: okno zbudował pomocnik 2, Claude Opus 5.6, effort high; odebrała je sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 24 min (23:01–23:25), od oddania wersji do wgrania poprawki; użytkownik musiał zrobić zrzut, opisać błąd i zamknąć program.
+   - Tokeny: 95 305 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 6 510 491 odczytanych z pamięci podręcznej; sesja prowadząca od zgłoszenia do wgrania poprawki (23:16:00–23:26:00), razem z początkiem uzupełniania dokumentacji.
 
 42\. **21:54** — Pomocnik 3 po zgodzie użytkownika na zapis zmian narzędziem do edycji plików zmienił pliki trzy razy poleceniem w terminalu, a w meldunku podał tylko jeden taki przypadek.
    - Model i effort: pomocnik 3, Claude Opus 5.6, effort high.
