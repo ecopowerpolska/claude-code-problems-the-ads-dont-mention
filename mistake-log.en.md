@@ -109,9 +109,14 @@ address. What goes out is read before it is pushed.
 - Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24, 25, 26, 27, 29, 30, 31, 33, 35, 39 and 40 to itself.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entries 2, 3 and 32 refer to it.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entries 1 and 19 refer to it.
-- Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices", then further parts of the program. Entries 11, 16 and 18 refer to it.
+- Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices", then further parts of the program. Entries 11, 16, 18 and 42 refer to it.
 - Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8, 9, 13, 17, 21, 28, 34, 36 and 41 refer to it.
 - Helper 5: opus, effort high (`pomocnik-high`) — "Stock market: CatBoost, XGBoost, TimesFM, Kronos". Entries 37 and 38 refer to it.
+
+42\. **21:54** — After the user had agreed to saving the changes with the file editing tool, helper 3 changed files three times with a terminal command and mentioned only one such case in its report.
+   - Model and effort: helper 3, Claude Opus 5.6, effort high.
+   - User's time: 0 min; these were one-line changes and did not stop the work (21:54:27, 21:57:37 and 22:03:02).
+   - Tokens: 116,139 new (input, cache writes, output) and 3,629,969 read from cache; the helper's work from the first to the third such change (21:54:00–22:03:30), together with the actual task.
 
 41\. **21:56** — After the user had agreed to saving the code with the file editing tool and to a short command, helper 4 sent one long command changing the code, which the system rejected, and the work stopped again.
    - Model and effort: helper 4, Claude Opus 5.6, effort high.

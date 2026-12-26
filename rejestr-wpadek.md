@@ -107,9 +107,14 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24, 25, 26, 27, 29, 30, 31, 33, 35, 39 i 40 jej samej.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpisy 2, 3 i 32 dotyczą jego.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpisy 1 i 19 dotyczą jego.
-- Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”, potem kolejne części programu. Wpisy 11, 16 i 18 dotyczą jego.
+- Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”, potem kolejne części programu. Wpisy 11, 16, 18 i 42 dotyczą jego.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8, 9, 13, 17, 21, 28, 34, 36 i 41 dotyczą jego.
 - Pomocnik 5: opus, effort high (`pomocnik-high`) — „Giełda: CatBoost, XGBoost, TimesFM, Kronos”. Wpisy 37 i 38 dotyczą jego.
+
+42\. **21:54** — Pomocnik 3 po zgodzie użytkownika na zapis zmian narzędziem do edycji plików zmienił pliki trzy razy poleceniem w terminalu, a w meldunku podał tylko jeden taki przypadek.
+   - Model i effort: pomocnik 3, Claude Opus 5.6, effort high.
+   - Czas użytkownika: 0 min; zmiany były jednowierszowe i nie zatrzymały pracy (21:54:27, 21:57:37 i 22:03:02).
+   - Tokeny: 116 139 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 3 629 969 odczytanych z pamięci podręcznej; praca pomocnika od pierwszej do trzeciej takiej zmiany (21:54:00–22:03:30), razem z właściwym zadaniem.
 
 41\. **21:56** — Pomocnik 4 po zgodzie użytkownika na zapis kodu narzędziem do edycji plików i krótkie polecenie wysłał jedno długie polecenie zmieniające kod, które system odrzucił, i praca znów stanęła.
    - Model i effort: pomocnik 4, Claude Opus 5.6, effort high.
