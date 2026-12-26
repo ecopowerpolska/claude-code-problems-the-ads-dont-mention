@@ -104,12 +104,22 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-23 — sesja `12efbdad-3d48-4457-b3a2-4723c7368391` (program giełdowy, krok 1)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24, 25, 26, 27, 29, 30, 31 i 33 jej samej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24, 25, 26, 27, 29, 30, 31, 33 i 35 jej samej.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpisy 2, 3 i 32 dotyczą jego.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpisy 1 i 19 dotyczą jego.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”, potem kolejne części programu. Wpisy 11, 16 i 18 dotyczą jego.
-- Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8, 9, 13, 17, 21, 28 i 34 dotyczą jego.
+- Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8, 9, 13, 17, 21, 28, 34 i 36 dotyczą jego.
 - Pomocnik 5: opus, effort high (`pomocnik-high`) — „Giełda: CatBoost, XGBoost, TimesFM, Kronos”.
+
+36\. **14:09** — Pomocnik 4 znów połączył się z GitHubem poleceniem `git fetch`, choć zlecenie tego zabraniało, a taki sam błąd opisuje wpis 34.
+   - Model i effort: pomocnik 4, Claude Opus 5.6, effort high.
+   - Czas użytkownika: 0 min; polecenie tylko odczytało stan repozytorium i niczego nie zmieniło.
+   - Tokeny: 5 766 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 619 144 odczytane z pamięci podręcznej; tura z tym poleceniem i odpowiedź (14:09:15–14:11:07).
+
+35\. **13:15** — Sesja prowadząca oddała użytkownikowi nieczytelny formularz dodawania kluczy z mylącym napisem przy guziku, a potem podawała mu błędne i za długie instrukcje, odsyłając do kroków, które już zrobił.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 13 min; od uwagi, że instrukcji nie da się zrozumieć, do samodzielnego dodania kluczy (13:03:22–13:15:54).
+   - Tokeny: 347 936 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 14 514 296 odczytanych z pamięci podręcznej; sesja prowadząca w tym czasie, bez późniejszej poprawy formularza.
 
 34\. **23:22** — Pomocnik 4 połączył się z GitHubem poleceniem `git fetch`, choć zlecenie zabraniało mu korzystania z sieci poza próbą danych.
    - Model i effort: pomocnik 4, Claude Opus 5.6, effort high.

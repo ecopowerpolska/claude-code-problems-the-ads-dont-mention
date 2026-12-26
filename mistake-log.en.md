@@ -106,12 +106,22 @@ address. What goes out is read before it is pushed.
 ## 2026-12-23 — session `12efbdad-3d48-4457-b3a2-4723c7368391` (stock market program, step 1)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24, 25, 26, 27, 29, 30, 31 and 33 to itself.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24, 25, 26, 27, 29, 30, 31, 33 and 35 to itself.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entries 2, 3 and 32 refer to it.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entries 1 and 19 refer to it.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices", then further parts of the program. Entries 11, 16 and 18 refer to it.
-- Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8, 9, 13, 17, 21, 28 and 34 refer to it.
+- Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8, 9, 13, 17, 21, 28, 34 and 36 refer to it.
 - Helper 5: opus, effort high (`pomocnik-high`) — "Stock market: CatBoost, XGBoost, TimesFM, Kronos".
+
+36\. **14:09** — Helper 4 again connected to GitHub with the command `git fetch`, although its task order forbade it and entry 34 describes the same mistake.
+   - Model and effort: helper 4, Claude Opus 5.6, effort high.
+   - User's time: 0 min; the command only read the state of the repository and changed nothing.
+   - Tokens: 5,766 new (input, cache writes, output) and 619,144 read from cache; the turn with this command and the reply (14:09:15–14:11:07).
+
+35\. **13:15** — The lead session gave the user an unreadable form for adding keys, with a misleading caption next to a button, and then gave wrong and overlong instructions, sending the user back to steps already completed.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 13 min; from the remark that the instructions could not be understood to the user adding the keys on their own (13:03:22–13:15:54).
+   - Tokens: 347,936 new (input, cache writes, output) and 14,514,296 read from cache; the lead session during that time, without the later fix of the form.
 
 34\. **23:22** — Helper 4 connected to GitHub with the command `git fetch`, although its task order forbade using the network outside the data trial.
    - Model and effort: helper 4, Claude Opus 5.6, effort high.
