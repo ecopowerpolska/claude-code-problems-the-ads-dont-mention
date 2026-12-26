@@ -64,6 +64,11 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 6: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i pomysły do Księgowości”.
 - Pomocnik 7: opus, effort high (`pomocnik-high`) — „Jeden guzik „Aktualizuj wszystko””.
 
+7\. **03:18** — Sesja prowadząca wydała i zainstalowała użytkownikowi wersję 0.4.1 bez przejścia programu klikaniem, z błędami, które mogły zmienić kwoty: stare kwoty VAT po zmianie miesiąca i zgubiona amortyzacja środka przejętego z biura.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium; kod pisali pomocnicy na opusie, effort high.
+   - Czas użytkownika: 16 h 44 min (od 25.12, 10:30, do 26.12, 03:14), od instalacji wersji z błędami do instalacji poprawionej; w tym czasie trwały też inne prace nad programem.
+   - Tokeny: 17 886 408 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 203 315 198 odczytanych z pamięci podręcznej; sesja z pomocnikami od wykrycia błędów do 03:18, razem z budową „Pomocy” i wydaniem, bo części nie da się oddzielić.
+
 6\. **19:21** — Sesja prowadząca przez cały czas budowy programu prowadziła tylko dokumentację techniczną, nie zleciła instrukcji używania programu i nie powiedziała użytkownikowi, że jej nie ma.
    - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
    - Czas użytkownika: 45 h 19 min (od 23.12, 22:01, do 25.12, 19:20), od polecenia budowania dokumentacji na bieżąco do pytania użytkownika; w tym czasie trwały inne prace nad programem.

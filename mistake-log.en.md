@@ -66,6 +66,11 @@ address. What goes out is read before it is pushed.
 - Helper 6: sonnet, effort medium (`pomocnik-medium`) — "Repositories and ideas for the accounting program".
 - Helper 7: opus, effort high (`pomocnik-high`) — "One 'Update everything' button".
 
+7\. **03:18** — The lead session released and installed version 0.4.1 for the user without clicking through the program, with errors that could change amounts: old VAT amounts left after changing the month, and lost depreciation of a fixed asset taken over from the accounting office.
+   - Model and effort: lead session, Claude Opus 5.6, medium effort; the code was written by helpers on opus, high effort.
+   - User's time: 16 h 44 min (from 25 Dec, 10:30, to 26 Dec, 03:14), from installing the version with errors to installing the corrected one; other work on the program was also going on during that time.
+   - Tokens: 17,886,408 new (input, cache writes, output) and 203,315,198 read from cache; the session with its helpers from finding the errors to 03:18, together with building the "Help" page and the release, because the parts cannot be separated.
+
 6\. **19:21** — Throughout the building of the program the lead session kept only technical documentation, did not commission a user manual and did not tell the user that there was none.
    - Model and effort: lead session, Claude Opus 5.6, medium effort.
    - User's time: 45 h 19 min (from 23 Dec, 22:01, to 25 Dec, 19:20), from the instruction to build documentation continuously to the user's question; other work on the program was going on during that time.
