@@ -108,8 +108,13 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpisy 2, 3 i 32 dotyczą jego.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpisy 1, 19, 43 i 44 dotyczą jego.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”, potem kolejne części programu. Wpisy 11, 16, 18 i 42 dotyczą jego.
-- Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8, 9, 13, 17, 21, 28, 34, 36 i 41 dotyczą jego.
+- Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8, 9, 13, 17, 21, 28, 34, 36, 41 i 46 dotyczą jego.
 - Pomocnik 5: opus, effort high (`pomocnik-high`) — „Giełda: CatBoost, XGBoost, TimesFM, Kronos”. Wpisy 37 i 38 dotyczą jego.
+
+46\. **23:59** — Wyszło na jaw drugie szukanie po całym dysku: pomocnik 4 uruchomił je 2026-12-25 o 18:49, działało w tle ponad 29 godzin i nikt go nie zatrzymał.
+   - Model i effort: pomocnik 4, Claude Opus 5.6, effort high.
+   - Czas użytkownika: 0 min; znalezione przy sprawdzaniu wpisu 44 i zatrzymane o 00:00.
+   - Tokeny: 27 483 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 961 661 odczytanych z pamięci podręcznej; pomocnik od uruchomienia polecenia do przejścia w tło (18:49:20–18:52:00), samo czekanie w tle tokenów nie zużywało.
 
 45\. **23:57** — Sesja prowadząca odpowiedziała użytkownikowi, że żaden pomocnik nic nie robi i żaden proces nie działa w tle, choć od 19:28 działało polecenie pomocnika; błędne sprawdzenie uznała za dowód.
    - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.

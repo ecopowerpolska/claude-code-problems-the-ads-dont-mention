@@ -110,8 +110,13 @@ address. What goes out is read before it is pushed.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entries 2, 3 and 32 refer to it.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entries 1, 19, 43 and 44 refer to it.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices", then further parts of the program. Entries 11, 16, 18 and 42 refer to it.
-- Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8, 9, 13, 17, 21, 28, 34, 36 and 41 refer to it.
+- Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8, 9, 13, 17, 21, 28, 34, 36, 41 and 46 refer to it.
 - Helper 5: opus, effort high (`pomocnik-high`) — "Stock market: CatBoost, XGBoost, TimesFM, Kronos". Entries 37 and 38 refer to it.
+
+46\. **23:59** — A second search across the whole disk came to light: helper 4 had started it on 2026-12-25 at 18:49, it ran in the background for over 29 hours and nobody stopped it.
+   - Model and effort: helper 4, Claude Opus 5.6, effort high.
+   - User's time: 0 min; found while checking entry 44 and stopped at 00:00.
+   - Tokens: 27,483 new (input, cache writes, output) and 961,661 read from cache; the helper from starting the command to its move to the background (18:49:20–18:52:00), the waiting itself used no tokens.
 
 45\. **23:57** — The lead session told the user that no helper was doing anything and no process was running in the background, although a helper's command had been running since 19:28; it took a faulty check as proof.
    - Model and effort: lead session, Claude Opus 5.6, effort medium.
