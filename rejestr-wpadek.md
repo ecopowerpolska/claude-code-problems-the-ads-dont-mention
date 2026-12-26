@@ -104,12 +104,22 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-23 — sesja `12efbdad-3d48-4457-b3a2-4723c7368391` (program giełdowy, krok 1)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24, 25, 26, 27, 29, 30, 31, 33, 35, 39, 40 i 43 jej samej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — rozpoznanie, plan, zlecenia i kontrola. Wpis 1 dotyczy jej jako prowadzącej pomocnika 2, wpisy 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24, 25, 26, 27, 29, 30, 31, 33, 35, 39, 40, 43 i 45 jej samej.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria i dane giełdowe”, potem dwa kolejne szukania. Wpisy 2, 3 i 32 dotyczą jego.
-- Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpisy 1, 19 i 43 dotyczą jego.
+- Pomocnik 2: opus, effort high (`pomocnik-high`) — „Giełda: podstawa projektu”, potem scalenie części. Wpisy 1, 19, 43 i 44 dotyczą jego.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Giełda: pobieranie kursów”, potem kolejne części programu. Wpisy 11, 16, 18 i 42 dotyczą jego.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Giełda: moduł dodawania API”, potem kolejne części programu. Wpisy 8, 9, 13, 17, 21, 28, 34, 36 i 41 dotyczą jego.
 - Pomocnik 5: opus, effort high (`pomocnik-high`) — „Giełda: CatBoost, XGBoost, TimesFM, Kronos”. Wpisy 37 i 38 dotyczą jego.
+
+45\. **23:57** — Sesja prowadząca odpowiedziała użytkownikowi, że żaden pomocnik nic nie robi i żaden proces nie działa w tle, choć od 19:28 działało polecenie pomocnika; błędne sprawdzenie uznała za dowód.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 1 min (23:57–23:58); użytkownik musiał wkleić wiersz z ekranu, żeby odpowiedź została sprawdzona drugi raz.
+   - Tokeny: 12 057 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 2 536 505 odczytanych z pamięci podręcznej; sesja prowadząca od błędnego sprawdzenia do zatrzymania polecenia (23:56:30–23:59:00).
+
+44\. **19:28** — Pomocnik 2 szukał jednego pliku po całym dysku razem z podłączonym serwerem plików; polecenie działało w tle 4 h 30 min, także po oddaniu pracy, a ani on, ani sesja prowadząca go nie zatrzymali.
+   - Model i effort: pomocnik 2, Claude Opus 5.6, effort high.
+   - Czas użytkownika: 1 min; użytkownik sam zauważył wiszące polecenie, zatrzymano je o 23:58.
+   - Tokeny: 52 183 nowych (wejście, zapis do pamięci podręcznej, wyjście) i 701 636 odczytanych z pamięci podręcznej; pomocnik od uruchomienia polecenia do przejścia w tło (19:28:00–19:30:30), samo czekanie w tle tokenów nie zużywało.
 
 43\. **23:01** — Sesja prowadząca oddała użytkownikowi okno wyboru spółek, w którym guzik powiększenia na cały ekran nie działał, choć ten sam błąd użytkownik zgłosił i miał naprawiony w innym programie 2026-11-21; tak samo nie działał w trzech innych oknach.
    - Model i effort: okno zbudował pomocnik 2, Claude Opus 5.6, effort high; odebrała je sesja prowadząca, Claude Opus 5.6, effort medium.

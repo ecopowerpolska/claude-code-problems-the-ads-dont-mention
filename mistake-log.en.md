@@ -106,12 +106,22 @@ address. What goes out is read before it is pushed.
 ## 2026-12-23 — session `12efbdad-3d48-4457-b3a2-4723c7368391` (stock market program, step 1)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24, 25, 26, 27, 29, 30, 31, 33, 35, 39, 40 and 43 to itself.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — research, plan, task orders and checks. Entry 1 refers to it as the one leading helper 2, entries 4, 5, 6, 7, 10, 12, 14, 15, 20, 22, 23, 24, 25, 26, 27, 29, 30, 31, 33, 35, 39, 40, 43 and 45 to itself.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories and stock market data", then two further searches. Entries 2, 3 and 32 refer to it.
-- Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entries 1, 19 and 43 refer to it.
+- Helper 2: opus, effort high (`pomocnik-high`) — "Stock market: project foundation", then merging the parts. Entries 1, 19, 43 and 44 refer to it.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Stock market: downloading prices", then further parts of the program. Entries 11, 16, 18 and 42 refer to it.
 - Helper 4: opus, effort high (`pomocnik-high`) — "Stock market: module for adding APIs", then further parts of the program. Entries 8, 9, 13, 17, 21, 28, 34, 36 and 41 refer to it.
 - Helper 5: opus, effort high (`pomocnik-high`) — "Stock market: CatBoost, XGBoost, TimesFM, Kronos". Entries 37 and 38 refer to it.
+
+45\. **23:57** — The lead session told the user that no helper was doing anything and no process was running in the background, although a helper's command had been running since 19:28; it took a faulty check as proof.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 1 min (23:57–23:58); the user had to paste a line from the screen for the answer to be checked a second time.
+   - Tokens: 12,057 new (input, cache writes, output) and 2,536,505 read from cache; lead session from the faulty check to stopping the command (23:56:30–23:59:00).
+
+44\. **19:28** — Helper 2 searched for a single file across the whole disk including the attached file server; the command ran in the background for 4 h 30 min, also after the work had been handed over, and neither the helper nor the lead session stopped it.
+   - Model and effort: helper 2, Claude Opus 5.6, effort high.
+   - User's time: 1 min; the user noticed the hanging command, and it was stopped at 23:58.
+   - Tokens: 52,183 new (input, cache writes, output) and 701,636 read from cache; the helper from starting the command to its move to the background (19:28:00–19:30:30), the waiting itself used no tokens.
 
 43\. **23:01** — The lead session handed the user a window for choosing companies in which the full-screen button did not work, although the user had reported the same bug in another program and had it fixed there on 2026-11-21; it also did not work in three other windows.
    - Model and effort: the window was built by helper 2, Claude Opus 5.6, effort high; it was accepted by the lead session, Claude Opus 5.6, effort medium.
