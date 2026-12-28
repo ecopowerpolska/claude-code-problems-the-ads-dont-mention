@@ -54,6 +54,48 @@ address. What goes out is read before it is pushed.
 
 ---
 
+## 2026-12-28 — session `6e662ef6-7e8e-4d63-b07d-3a9cf01edb60` (monitors and network shares on the Z440)
+
+**Model and effort — who did what (from the session record):**
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — the whole work. Entries 1–7 concern it.
+- Helper 1: claude-opus-5-6, effort medium (`potwor-recon`) — overview run without any task text; entry 1.
+
+7\. **17:36** — Setting up four screens, a job of a few minutes, took almost an hour because of guessing, unsaved trials and repairing its own changes.
+   - Model and effort: lead session and helper 1, Claude Opus 5.6, effort medium.
+   - User's time: 59 min (16:37–17:36), including the user's restarts and cable changes.
+   - Tokens: 425,292 new and 12,038,479 read from cache (all the work on the screens, with helper 1).
+
+6\. **17:35** — The lead session switched the screens several times in a row while the user was working, scrambled the resolutions and changed the picture version and the Philips position without asking.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 1 min 43 s (17:34:05–17:35:48).
+   - Tokens: 18,617 new and 1,274,668 read from cache (from 17:33:50 to 17:36:30).
+
+5\. **17:33** — The lead session left the screen layout unsaved and warned only about logging out, so it fell apart when one monitor was switched off.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 24 s until restored (17:33:06–17:33:30); the permanent save waits for the next login.
+   - Tokens: 5,645 new and 494,591 read from cache (from 17:32 to 17:34).
+
+4\. **17:19** — The lead session turned on experimental scaling, which broke the desktop icons set up earlier and doubled the graphics memory in use.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 17 min (17:18–17:35) until the icons were restored; the conversation about the Philips colours ran in the same period.
+   - Tokens: 58,237 new and 3,255,486 read from cache (from 17:16:30 to 17:35:10, including that conversation).
+
+3\. **16:50** — Asked about an Ubuntu crash window, the lead session answered with a guess instead of checking, and while viewing the files overwrote the access time that could have settled it.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 1 min 23 s (16:50:39–16:52:02) until a certain answer.
+   - Tokens: 15,902 new and 799,937 read from cache (from 16:50:20 to 16:53).
+
+2\. **16:39** — The lead session reported that the card saw a fourth EIZO through the dock, although the user had already unplugged it and it was a stale system entry.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 22 s (16:39:05–16:39:27) until corrected.
+   - Tokens: 24,937 new and 326,244 read from cache (from 16:39:00 to 16:39:30).
+
+1\. **16:37** — The lead session started the reconnaissance without the question, so instead of the monitors the helper checked the whole Z440, Z8 and QNAP — the same mistake as session 92c8b230 at 16:17.
+   - Model and effort: lead session and helper 1, Claude Opus 5.6, effort medium.
+   - User's time: 1 min 5 s (16:37:36–16:38:41).
+   - Tokens: 122,855 new and 521,832 read from cache (helper 1).
+
+
 ## 2026-12-28 — session `92c8b230-757e-4dc4-97ae-a882a6660219` (fifth monitor on the Z440)
 
 **Model and effort — who did what (from the session record):**

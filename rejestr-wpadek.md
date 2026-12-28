@@ -52,6 +52,48 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 ---
 
+## 2026-12-28 — sesja `6e662ef6-7e8e-4d63-b07d-3a9cf01edb60` (monitory i udziały sieciowe na Z440)
+
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — cała praca. Wpisy 1–7 dotyczą jej.
+- Pomocnik 1: claude-opus-5-6, effort medium (`potwor-recon`) — przegląd bez treści zlecenia; wpis 1.
+
+7\. **17:36** — Ustawienie czterech ekranów, praca na kilka minut, zajęło prawie godzinę przez zgadywanie, próby bez zapisu i naprawianie własnych zmian.
+   - Model i effort: sesja prowadząca i pomocnik 1, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 59 min (16:37–17:36), razem z restartami i przepinaniem kabli przez użytkownika.
+   - Tokeny: 425 292 nowych i 12 038 479 odczytanych z pamięci podręcznej (cała praca nad ekranami z pomocnikiem 1).
+
+6\. **17:35** — Sesja prowadząca kilka razy z rzędu przełączyła ekrany podczas pracy użytkownika, rozjechała rozdzielczości i bez pytania zmieniła wersję obrazu i położenie Philipsa.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 1 min 43 s (17:34:05–17:35:48).
+   - Tokeny: 18 617 nowych i 1 274 668 odczytanych z pamięci podręcznej (od 17:33:50 do 17:36:30).
+
+5\. **17:33** — Sesja prowadząca zostawiła układ ekranów niezapisany i ostrzegła tylko przed wylogowaniem, więc rozpadł się po wyłączeniu jednego monitora.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 24 s do przywrócenia (17:33:06–17:33:30); zapis na stałe czeka na ponowne zalogowanie.
+   - Tokeny: 5 645 nowych i 494 591 odczytanych z pamięci podręcznej (od 17:32 do 17:34).
+
+4\. **17:19** — Sesja prowadząca włączyła eksperymentalne skalowanie, które zepsuło ustawione wcześniej ikony pulpitu i podwoiło zajętość pamięci karty.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 17 min (17:18–17:35) do przywrócenia ikon; w tym czasie trwała też rozmowa o kolorach Philipsa.
+   - Tokeny: 58 237 nowych i 3 255 486 odczytanych z pamięci podręcznej (od 17:16:30 do 17:35:10, razem z tą rozmową).
+
+3\. **16:50** — Na pytanie o okno awarii Ubuntu sesja prowadząca odpowiedziała domysłem zamiast sprawdzić, a przeglądając pliki nadpisała czas odczytu, który mógł to rozstrzygnąć.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 1 min 23 s (16:50:39–16:52:02) do pewnej odpowiedzi.
+   - Tokeny: 15 902 nowych i 799 937 odczytanych z pamięci podręcznej (od 16:50:20 do 16:53).
+
+2\. **16:39** — Sesja prowadząca podała, że karta widzi czwarty EIZO przez dok, choć użytkownik odłączył go wcześniej, a był to stary wpis w systemie.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 22 s (16:39:05–16:39:27) do sprostowania.
+   - Tokeny: 24 937 nowych i 326 244 odczytanych z pamięci podręcznej (od 16:39:00 do 16:39:30).
+
+1\. **16:37** — Sesja prowadząca wywołała rozpoznanie bez treści pytania, więc zamiast monitorów pomocnik sprawdził całe Z440, Z8 i QNAP — ten sam błąd co sesja 92c8b230 o 16:17.
+   - Model i effort: sesja prowadząca i pomocnik 1, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 1 min 5 s (16:37:36–16:38:41).
+   - Tokeny: 122 855 nowych i 521 832 odczytanych z pamięci podręcznej (pomocnik 1).
+
+
 ## 2026-12-28 — sesja `92c8b230-757e-4dc4-97ae-a882a6660219` (piąty monitor na Z440)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
