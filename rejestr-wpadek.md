@@ -55,11 +55,16 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-28 — sesja `5ea75be1-c14d-46c4-96d7-b3fe5aa456f2` (program giełdowy)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie prac i diagnoza. Wpis 1 dotyczy jej.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie prac i diagnoza. Wpisy 1–2 dotyczą jej.
 - Pomocnik 1: opus, effort high (`pomocnik-high`) — „Opis działalności w Spółce”; żaden wpis.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Podział zakładki Ustawienia”; żaden wpis.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Graf obserwowanych według branż”; żaden wpis.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Dodawanie spółek z filtrami”; żaden wpis.
+
+2\. **22:34** — Sesja prowadząca napisała użytkownikowi, że przejrzała poprawkę prognoz linijka po linijce i że to koniec zmian, a przeoczyła, że zastępczy kurs trafi na stałe do bazy SQL; wykrył to pomocnik.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 6 min (22:34–22:40), do wyniku testów po dołożonym zabezpieczeniu.
+   - Tokeny: 56 358 nowych i 5 101 685 odczytanych z pamięci podręcznej (od 22:34:27 do 22:40:59, sesja prowadząca i pomocnik).
 
 1\. **22:01** — Sesja prowadząca napisała, że prognozy spółki z Shenzhen nie da się policzyć, dopóki źródło nie uzupełni kursu, i proponowała tylko zmianę komunikatu, choć kurs był w tej samej odpowiedzi źródła.
    - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.

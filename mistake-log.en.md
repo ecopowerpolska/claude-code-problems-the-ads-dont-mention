@@ -57,11 +57,16 @@ address. What goes out is read before it is pushed.
 ## 2026-12-28 — session `5ea75be1-c14d-46c4-96d7-b3fe5aa456f2` (stock market program)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — running the work and the diagnosis. Entry 1 concerns it.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — running the work and the diagnosis. Entries 1–2 concern it.
 - Helper 1: opus, effort high (`pomocnik-high`) — "Company description in the Company tab"; no entry.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Splitting the Settings tab"; no entry.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Graph of watched companies by industry"; no entry.
 - Helper 4: opus, effort high (`pomocnik-high`) — "Adding companies with filters"; no entry.
+
+2\. **22:34** — The lead session told the user that it had reviewed the forecast fix line by line and that this was the end of the changes, but it had missed that the substitute price would be stored permanently in the SQL database; a helper caught it.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 6 min (22:34–22:40), until the test result after the added safeguard.
+   - Tokens: 56,358 new and 5,101,685 read from cache (from 22:34:27 to 22:40:59, lead session and helper).
 
 1\. **22:01** — The lead session wrote that the forecast for a Shenzhen company could not be computed until the source filled in the price, and offered only to change the message, although the price was in the same response from the source.
    - Model and effort: lead session, Claude Opus 5.6, effort medium.
