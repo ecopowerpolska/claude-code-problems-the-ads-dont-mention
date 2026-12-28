@@ -54,6 +54,19 @@ address. What goes out is read before it is pushed.
 
 ---
 
+## 2026-12-28 — session `92c8b230-757e-4dc4-97ae-a882a6660219` (fifth monitor on the Z440)
+
+**Model and effort — who did what (from the session record):**
+- Lead session: Claude Sonnet 5.6 (`claude-sonnet-5-6`), effort medium — delegation and report. Entry 1 concerns it.
+- Helper 1: claude-sonnet-5-6, effort medium (`potwor-recon`) — overview run without any task text; entry 1.
+- Helper 2: claude-sonnet-5-6, effort medium (`potwor-recon`) — monitor readout.
+
+1\. **16:17** — The lead session started the reconnaissance without the user's question, so an unrequested general overview of the Z440, QNAP and Z8 ran.
+   - Model and effort: lead session and helper 1, Claude Sonnet 5.6, effort medium.
+   - User's time: 43 s (from the first delegation to the second, correct one).
+   - Tokens: 100,313 new and 80,818 read from cache (helper 1).
+
+
 ## 2026-12-24 — session `75649924-a95b-41e9-b63a-27cec563712a` (standalone accounting program)
 
 **Model and effort — who did what (from the session record):**

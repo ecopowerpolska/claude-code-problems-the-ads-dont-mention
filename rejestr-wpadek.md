@@ -52,6 +52,19 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 ---
 
+## 2026-12-28 — sesja `92c8b230-757e-4dc4-97ae-a882a6660219` (piąty monitor na Z440)
+
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Sonnet 5.6 (`claude-sonnet-5-6`), effort medium — zlecenia i meldunek. Wpis 1 dotyczy jej.
+- Pomocnik 1: claude-sonnet-5-6, effort medium (`potwor-recon`) — przegląd bez treści zlecenia; wpis 1.
+- Pomocnik 2: claude-sonnet-5-6, effort medium (`potwor-recon`) — odczyt monitorów.
+
+1\. **16:17** — Sesja prowadząca wywołała rozpoznanie bez treści pytania użytkownika, więc poszedł niezamówiony ogólny przegląd Z440, QNAP i Z8.
+   - Model i effort: sesja prowadząca i pomocnik 1, Claude Sonnet 5.6, effort medium.
+   - Czas użytkownika: 43 s (od pierwszego do drugiego, właściwego zlecenia).
+   - Tokeny: 100 313 nowych i 80 818 odczytanych z pamięci podręcznej (pomocnik 1).
+
+
 ## 2026-12-24 — sesja `75649924-a95b-41e9-b63a-27cec563712a` (samodzielny program księgowy)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
