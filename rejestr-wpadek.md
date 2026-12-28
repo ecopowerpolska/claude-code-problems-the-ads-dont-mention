@@ -52,6 +52,20 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 ---
 
+## 2026-12-28 — sesja `5ea75be1-c14d-46c4-96d7-b3fe5aa456f2` (program giełdowy)
+
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — prowadzenie prac i diagnoza. Wpis 1 dotyczy jej.
+- Pomocnik 1: opus, effort high (`pomocnik-high`) — „Opis działalności w Spółce”; żaden wpis.
+- Pomocnik 2: opus, effort high (`pomocnik-high`) — „Podział zakładki Ustawienia”; żaden wpis.
+- Pomocnik 3: opus, effort high (`pomocnik-high`) — „Graf obserwowanych według branż”; żaden wpis.
+- Pomocnik 4: opus, effort high (`pomocnik-high`) — „Dodawanie spółek z filtrami”; żaden wpis.
+
+1\. **22:01** — Sesja prowadząca napisała, że prognozy spółki z Shenzhen nie da się policzyć, dopóki źródło nie uzupełni kursu, i proponowała tylko zmianę komunikatu, choć kurs był w tej samej odpowiedzi źródła.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 14 min (22:01–22:15), do zlecenia naprawy.
+   - Tokeny: 15 845 nowych i 505 147 odczytanych z pamięci podręcznej (od 22:01:38 do 22:15:14).
+
 ## 2026-12-28 — sesja `6e662ef6-7e8e-4d63-b07d-3a9cf01edb60` (monitory i udziały sieciowe na Z440)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**

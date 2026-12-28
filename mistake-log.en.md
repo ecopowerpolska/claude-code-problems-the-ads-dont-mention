@@ -54,6 +54,20 @@ address. What goes out is read before it is pushed.
 
 ---
 
+## 2026-12-28 — session `5ea75be1-c14d-46c4-96d7-b3fe5aa456f2` (stock market program)
+
+**Model and effort — who did what (from the session record):**
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — running the work and the diagnosis. Entry 1 concerns it.
+- Helper 1: opus, effort high (`pomocnik-high`) — "Company description in the Company tab"; no entry.
+- Helper 2: opus, effort high (`pomocnik-high`) — "Splitting the Settings tab"; no entry.
+- Helper 3: opus, effort high (`pomocnik-high`) — "Graph of watched companies by industry"; no entry.
+- Helper 4: opus, effort high (`pomocnik-high`) — "Adding companies with filters"; no entry.
+
+1\. **22:01** — The lead session wrote that the forecast for a Shenzhen company could not be computed until the source filled in the price, and offered only to change the message, although the price was in the same response from the source.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 14 min (22:01–22:15), until the repair was assigned.
+   - Tokens: 15,845 new and 505,147 read from cache (from 22:01:38 to 22:15:14).
+
 ## 2026-12-28 — session `6e662ef6-7e8e-4d63-b07d-3a9cf01edb60` (monitors and network shares on the Z440)
 
 **Model and effort — who did what (from the session record):**
