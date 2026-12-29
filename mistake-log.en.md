@@ -54,6 +54,20 @@ address. What goes out is read before it is pushed.
 
 ---
 
+## 2026-12-29 — session `bda2b727-00b3-4377-bfcd-bcf386407cb0` (stock market program: startup, company selection, graphs)
+
+**Model and effort — who did what (from the session record):**
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — diagnosis, assignments and checks; no entry.
+- Helper 1: opus, effort high (`pomocnik-high`) — "Fast startup of the stock market program"; no entry.
+- Helper 2: opus, effort high (`pomocnik-high`) — "xdg-desktop-portal-gnome crash"; no entry.
+- Helper 3: opus, effort high (`pomocnik-high`) — "Selecting several at once in filters"; no entry.
+- Helper 4: opus, effort high (`pomocnik-high`) — "Industry graph opened separately"; entry 1.
+
+1\. **16:21** — The helper was forbidden to use the network, the SQL database and models, yet its screenshot script, working on a copy of the data, downloaded quotes from Yahoo (34 times), connected to the SQL database and computed 60 forecasts, because it did not check before starting whether its network block worked.
+   - Model and effort: helper 4, Claude Opus 5.6, effort high.
+   - User's time: 7 min (16:21–16:28), from the start of the script to stopping the process.
+   - Tokens: 51,862 new and 2,274,260 read from cache (from 16:21:00 to 16:28:59, helper).
+
 ## 2026-12-28 — session `5ea75be1-c14d-46c4-96d7-b3fe5aa456f2` (stock market program)
 
 **Model and effort — who did what (from the session record):**

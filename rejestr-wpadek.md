@@ -52,6 +52,20 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 ---
 
+## 2026-12-29 — sesja `bda2b727-00b3-4377-bfcd-bcf386407cb0` (program giełdowy: start, wybór spółek, grafy)
+
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — diagnoza, zlecenia i kontrola; żaden wpis.
+- Pomocnik 1: opus, effort high (`pomocnik-high`) — „Szybki start programu giełdowego”; żaden wpis.
+- Pomocnik 2: opus, effort high (`pomocnik-high`) — „Awaria xdg-desktop-portal-gnome”; żaden wpis.
+- Pomocnik 3: opus, effort high (`pomocnik-high`) — „Wybór kilku naraz w filtrach”; żaden wpis.
+- Pomocnik 4: opus, effort high (`pomocnik-high`) — „Graf branży otwierany osobno”; wpis 1.
+
+1\. **16:21** — Pomocnik miał zakaz sieci, bazy SQL i modeli, a jego skrypt do zrzutów pobrał na kopii danych notowania z Yahoo (34 razy), połączył się z bazą SQL i policzył 60 prognoz, bo nie sprawdził przed startem, czy blokada sieci działa.
+   - Model i effort: pomocnik 4, Claude Opus 5.6, effort high.
+   - Czas użytkownika: 7 min (16:21–16:28), od startu skryptu do zatrzymania procesu.
+   - Tokeny: 51 862 nowych i 2 274 260 odczytanych z pamięci podręcznej (od 16:21:00 do 16:28:59, pomocnik).
+
 ## 2026-12-28 — sesja `5ea75be1-c14d-46c4-96d7-b3fe5aa456f2` (program giełdowy)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
