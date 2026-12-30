@@ -54,6 +54,16 @@ address. What goes out is read before it is pushed.
 
 ---
 
+## 2026-12-30 — session `43d857f0-fa00-470d-9fae-d605bebf70e8` (two local Codex agents in the "Piaskownica" (sandbox) tab)
+
+**Model and effort — who did what (from the session log):**
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high — plan, build, tests and saving, no helpers; entry 1.
+
+1\. **23:37** — Wasted time: in the plan for two new Codex agents I demanded decisions from the user about libraries and the effort list, although both matters were already settled by the existing local Codex and by their own instruction; I withdrew them only after they objected.
+- Model and effort: Claude Opus 5.6, effort high (lead session).
+- User's time: 4 minutes 40 seconds (20:52:24–20:57:04), from the plan with the questions to their withdrawal.
+- Tokens: 4 responses of the lead session — new 21,024 (input 10, cache write 21,014), cache read 748,007, output 7,788.
+
 ## 2026-12-30 — session `abd43c51-769e-4798-b9bd-bc8bfd5d250d` (SQL database: file 146)
 
 **Model and effort — who did what (from the session log):**

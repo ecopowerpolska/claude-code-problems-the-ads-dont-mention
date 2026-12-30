@@ -52,6 +52,16 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 ---
 
+## 2026-12-30 — sesja `43d857f0-fa00-470d-9fae-d605bebf70e8` (dwa Codexy lokalne w Piaskownicy)
+
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high — plan, budowa, testy i zapis, bez pomocników; wpis 1.
+
+1\. **23:37** — Zmarnowany czas: w planie dwóch nowych Codexów zażądałem od użytkownika decyzji o bibliotekach i liście effortów, choć obie sprawy rozstrzygały gotowy Codex lokalny i jego własne polecenie; wycofałem je dopiero po jego sprzeciwie.
+- Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).
+- Czas użytkownika: 4 minuty 40 sekund (20:52:24–20:57:04), od planu z pytaniami do ich wycofania.
+- Tokeny: 4 odpowiedzi sesji prowadzącej — nowe 21 024 (wejście 10, zapis do pamięci podręcznej 21 014), odczyt z pamięci podręcznej 748 007, wyjście 7 788.
+
 ## 2026-12-30 — sesja `abd43c51-769e-4798-b9bd-bc8bfd5d250d` (baza SQL: plik 146)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
