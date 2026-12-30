@@ -52,6 +52,19 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 ---
 
+## 2026-12-30 — sesja `abd43c51-769e-4798-b9bd-bc8bfd5d250d` (baza SQL: plik 146)
+
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — zlecenia, odbiór i pytania do pomocników zewnętrznych; wpis 1.
+- Pomocnik 1: opus, effort high (`pomocnik-high`) — „Plik 146: próba i ocena”; żaden wpis.
+- Pomocnik 2: opus, effort high (`pomocnik-high`) — „Zakładka: jakość cennika i usterki”; żaden wpis.
+- Pomocnik 3: opus, effort high (`pomocnik-high`) — „Kopia na GitHub w częściach”; żaden wpis.
+
+1\. **14:18** — Niesłuchanie: wysłałem Codexowi lokalnemu zlecenie bez zakazu instalowania i uruchamiania, mimo polecenia użytkownika, żeby pytania nie pozwalały mu robić rzeczy niedozwolonych, i model uruchomił `apt-get install postgresql` (system odmówił); zauważył to użytkownik, nie ja.
+- Model i effort: Claude Opus 5.6, effort medium (sesja prowadząca).
+- Czas użytkownika: 22 minuty (13:56–14:18), od wysłania zlecenia do wpisu.
+- Tokeny: 19 odpowiedzi sesji prowadzącej — nowe 60 224 (wejście 46, zapis do pamięci podręcznej 60 178), odczyt z pamięci podręcznej 5 765 342, wyjście 18 984.
+
 ## 2026-12-30 — sesja `c7e9b630-271c-4164-988a-bd9f6d1aa096` (program Księgowość: pozostałe zadania i moduł „Przetargi”)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
