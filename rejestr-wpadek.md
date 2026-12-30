@@ -110,9 +110,14 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-30 — sesja `e4afb668-0c50-4c8d-849e-ce431455328c` (program giełdowy: dokończenie prac)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — odczyt stanu, zlecenia i odbiór; wpisy 1 i 3–10.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — odczyt stanu, zlecenia i odbiór; wpisy 1 i 3–11.
 - Pomocnik 1: opus, effort high (`pomocnik-high`), wznowiony — „Szybki start programu giełdowego”, dziś sprawdziany źródeł i awarie; wpis 2.
-- Pomocnicy 2–6: opus, effort high (`pomocnik-high`), wznowieni — „Surowce z wykresem i prognozą”, „Surowce i łańcuch dostaw spółek”, „Opisy spółek po polsku przez Google”, „Wybór kilku naraz w filtrach”, „Graf branży otwierany osobno”; wpis 7 („Wybór kilku naraz w filtrach”).
+- Pomocnicy 2–6: opus, effort high (`pomocnik-high`), wznowieni — „Surowce z wykresem i prognozą”, „Surowce i łańcuch dostaw spółek”, „Opisy spółek po polsku przez Google”, „Wybór kilku naraz w filtrach”, „Graf branży otwierany osobno”; wpis 7 („Wybór kilku naraz w filtrach”), wpis 11 („Opisy spółek po polsku przez Google” i „Graf branży otwierany osobno”).
+
+11\. **19:07** — Przeszkadzanie w pracy użytkownika: pomocnik przez 46 sekund czytał prawdziwą bazę otwartego programu giełdowego i w tym czasie program trzy razy zgłosił, że baza jest zablokowana; o 18:41 inny pomocnik kopiował tę samą bazę i program zgłosił ten sam błąd raz; sesja prowadząca nie zakazała wcześniej czytania prawdziwej bazy przy otwartym programie.
+   - Model i effort: pomocnicy „Opisy spółek po polsku przez Google” i „Graf branży otwierany osobno”, opus, effort high; sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 1 min 2 s: 46 s (19:07:47–19:08:33) i 16 s o 18:41, gdy baza była zajęta.
+   - Tokeny: 58 213 nowych, 6 886 napisanych i 326 616 odczytanych z pamięci podręcznej (od 19:07:50 do 19:08:55, pierwszy pomocnik).
 
 10\. **18:46** — Niesłuchanie: sesja prowadząca znów zaczęła odpowiedź od „Masz rację”, choć użytkownik wiele razy zakazał przyznawania mu racji zamiast wykonywania poleceń, a jego słowa rozumiała na jego niekorzyść.
    - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.

@@ -112,9 +112,14 @@ address. What goes out is read before it is pushed.
 ## 2026-12-30 — session `e4afb668-0c50-4c8d-849e-ce431455328c` (stock market program: finishing the work)
 
 **Model and effort — who did what (from the session log):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — reading the state, assigning and accepting work; entries 1 and 3–10.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — reading the state, assigning and accepting work; entries 1 and 3–11.
 - Helper 1: opus, effort high (`pomocnik-high`), resumed — "Fast start of the stock market program", today source checks and crashes; entry 2.
-- Helpers 2–6: opus, effort high (`pomocnik-high`), resumed — "Commodities with chart and forecast", "Commodities and company supply chain", "Company descriptions in Polish via Google", "Selecting several at once in filters", "Industry graph opened separately"; entry 7 ("Selecting several at once in filters").
+- Helpers 2–6: opus, effort high (`pomocnik-high`), resumed — "Commodities with chart and forecast", "Commodities and company supply chain", "Company descriptions in Polish via Google", "Selecting several at once in filters", "Industry graph opened separately"; entry 7 ("Selecting several at once in filters"), entry 11 ("Company descriptions in Polish via Google" and "Industry graph opened separately").
+
+11\. **19:07** — Disrupting the user's work: for 46 seconds a helper read the real database of the open stock market program, and during that time the program reported three times that the database was locked; at 18:41 another helper copied the same database and the program reported the same error once; the lead session had not forbidden reading the real database while the program was open.
+   - Model and effort: helpers "Company descriptions in Polish via Google" and "Industry graph opened separately", opus, effort high; lead session, Claude Opus 5.6, effort medium.
+   - User's time: 1 min 2 s: 46 s (19:07:47–19:08:33) and 16 s at 18:41, while the database was busy.
+   - Tokens: 58,213 new, 6,886 written and 326,616 read from cache (from 19:07:50 to 19:08:55, the first helper).
 
 10\. **18:46** — Not listening: the lead session again began a reply with “You are right”, although the user had many times forbidden agreeing with them instead of carrying out instructions, and it interpreted their words to their disadvantage.
    - Model and effort: lead session, Claude Opus 5.6, effort medium.
