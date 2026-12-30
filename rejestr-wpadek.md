@@ -55,10 +55,15 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-30 — sesja `abd43c51-769e-4798-b9bd-bc8bfd5d250d` (baza SQL: plik 146)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — zlecenia, odbiór i pytania do pomocników zewnętrznych; wpisy 1–5.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — zlecenia, odbiór i pytania do pomocników zewnętrznych; wpisy 1–6.
 - Pomocnik 1: opus, effort high (`pomocnik-high`) — „Plik 146: próba i ocena”; żaden wpis.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Zakładka: jakość cennika i usterki”; żaden wpis.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Kopia na GitHub w częściach”; żaden wpis.
+
+6\. **20:55** — Nieprawdziwa informacja: powtórzyłem użytkownikowi bez sprawdzenia za inną sesją, że zapis złota to pierwszy zapis kursów na produkcji, choć notowania 180 spółek są w bazie od 23.12.2026, a tego samego dnia dostałem od pomocnika ich odczyt z produkcji.
+- Model i effort: Claude Opus 5.6, effort medium (sesja prowadząca).
+- Czas użytkownika: 7 minut 26 sekund (20:47:39–20:55:05), od błędnej wypowiedzi do sprostowania.
+- Tokeny: 2 odpowiedzi sesji prowadzącej — nowe 147 548 (wejście 6, zapis do pamięci podręcznej 147 542), odczyt z pamięci podręcznej 192 821, wyjście 1 228.
 
 5\. **18:58** — Ukryte pytanie: pytanie o zgodę na wgranie plików 148 i 149 postawiłem na końcu długiego meldunku i użytkownik nie miał szansy go zobaczyć.
 - Model i effort: Claude Opus 5.6, effort medium (sesja prowadząca).

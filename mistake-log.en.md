@@ -57,10 +57,15 @@ address. What goes out is read before it is pushed.
 ## 2026-12-30 — session `abd43c51-769e-4798-b9bd-bc8bfd5d250d` (SQL database: file 146)
 
 **Model and effort — who did what (from the session log):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — assigning and accepting work, questions to external helpers; entries 1–5.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — assigning and accepting work, questions to external helpers; entries 1–6.
 - Helper 1: opus, effort high (`pomocnik-high`) — "File 146: trial and assessment"; no entries.
 - Helper 2: opus, effort high (`pomocnik-high`) — "Panel tab: price list quality and defects"; no entries.
 - Helper 3: opus, effort high (`pomocnik-high`) — "Backup to GitHub in parts"; no entries.
+
+6\. **20:55** — False information: I repeated to the user, unchecked, another session's statement that the gold import was the first write of prices to production, although quotes for 180 companies have been in the database since 23.12.2026 and a helper had given me a reading of them from production that same day.
+- Model and effort: Claude Opus 5.6, effort medium (lead session).
+- User's time: 7 minutes 26 seconds (20:47:39–20:55:05), from the false statement to the correction.
+- Tokens: 2 lead session responses — new 147,548 (input 6, cache write 147,542), cache read 192,821, output 1,228.
 
 5\. **18:58** — Hidden question: I put the question asking for consent to deploy files 148 and 149 at the end of a long report, and the user had no chance to see it.
 - Model and effort: Claude Opus 5.6, effort medium (lead session).
