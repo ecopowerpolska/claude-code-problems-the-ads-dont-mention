@@ -102,9 +102,24 @@ address. What goes out is read before it is pushed.
 ## 2026-12-30 — session `e4afb668-0c50-4c8d-849e-ce431455328c` (stock market program: finishing the work)
 
 **Model and effort — who did what (from the session log):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — reading the state, assigning and accepting work; entries 1 and 3–7.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — reading the state, assigning and accepting work; entries 1 and 3–10.
 - Helper 1: opus, effort high (`pomocnik-high`), resumed — "Fast start of the stock market program", today source checks and crashes; entry 2.
 - Helpers 2–6: opus, effort high (`pomocnik-high`), resumed — "Commodities with chart and forecast", "Commodities and company supply chain", "Company descriptions in Polish via Google", "Selecting several at once in filters", "Industry graph opened separately"; entry 7 ("Selecting several at once in filters").
+
+10\. **18:46** — Not listening: the lead session again began a reply with “You are right”, although the user had many times forbidden agreeing with them instead of carrying out instructions, and it interpreted their words to their disadvantage.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 2 minutes (18:46–18:48), from the reply to accepting the remark.
+   - Tokens: 11,378 new and 870,049 read from cache (from 18:46 to 18:48, lead session).
+
+9\. **18:41** — Untrue information: asked how to overlay gold on a share chart, the lead session answered that this was already in the program and gave the steps without trying them; the program had no gold prices downloaded, the line did not appear, and the program did not show why.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 5 minutes (18:41–18:46), from the wrong answer to giving the cause.
+   - Tokens: 31,942 new and 2,209,628 read from cache (from 18:41 to 18:46, lead session).
+
+8\. **17:16** — Withholding information to the user's disadvantage: the lead session delivered the choice of hourly and minute candles and encouraged downloading them without saying that forecasts are calculated only from daily candles; this came out only after the user asked.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 1 h 22 min (17:16–18:38), from the first report to the correction.
+   - Tokens: 231,691 new and 6,206,928 read from cache (from 17:16 to 18:38, including other work done in that time).
 
 7\. **15:20** — Untrue information to the user's disadvantage: a helper wrote that the sources give no candles shorter than a day for the Beijing exchange, and the lead session passed this on to the user without checking; after the user objected, a trial returned one-minute, five-minute and hourly candles from the same library; the user calls this sabotaging the project and deception.
    - Model and effort: lead session, Claude Opus 5.6, effort medium; helper "Selecting several at once in filters", opus, effort high.

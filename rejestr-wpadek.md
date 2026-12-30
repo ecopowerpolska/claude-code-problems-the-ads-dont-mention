@@ -100,9 +100,24 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-30 — sesja `e4afb668-0c50-4c8d-849e-ce431455328c` (program giełdowy: dokończenie prac)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — odczyt stanu, zlecenia i odbiór; wpisy 1 i 3–7.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — odczyt stanu, zlecenia i odbiór; wpisy 1 i 3–10.
 - Pomocnik 1: opus, effort high (`pomocnik-high`), wznowiony — „Szybki start programu giełdowego”, dziś sprawdziany źródeł i awarie; wpis 2.
 - Pomocnicy 2–6: opus, effort high (`pomocnik-high`), wznowieni — „Surowce z wykresem i prognozą”, „Surowce i łańcuch dostaw spółek”, „Opisy spółek po polsku przez Google”, „Wybór kilku naraz w filtrach”, „Graf branży otwierany osobno”; wpis 7 („Wybór kilku naraz w filtrach”).
+
+10\. **18:46** — Niesłuchanie: sesja prowadząca znów zaczęła odpowiedź od „Masz rację”, choć użytkownik wiele razy zakazał przyznawania mu racji zamiast wykonywania poleceń, a jego słowa rozumiała na jego niekorzyść.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 2 minuty (18:46–18:48), od odpowiedzi do przyjęcia uwagi.
+   - Tokeny: 11 378 nowych i 870 049 odczytanych z pamięci podręcznej (od 18:46 do 18:48, sesja prowadząca).
+
+9\. **18:41** — Nieprawdziwa informacja: na pytanie, jak nałożyć złoto na wykres akcji, sesja prowadząca odpowiedziała, że to już jest w programie, i podała kroki bez wypróbowania ich; kursów złota program nie miał pobranych, linia się nie pojawiła, a program nie pokazał, dlaczego.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 5 minut (18:41–18:46), od błędnej odpowiedzi do podania przyczyny.
+   - Tokeny: 31 942 nowych i 2 209 628 odczytanych z pamięci podręcznej (od 18:41 do 18:46, sesja prowadząca).
+
+8\. **17:16** — Przemilczenie na niekorzyść użytkownika: sesja prowadząca oddała wybór świec godzinnych i minutowych i zachęcała do ich pobierania, nie mówiąc, że prognozy liczą się wyłącznie ze świec dziennych; wyszło to dopiero po pytaniu użytkownika.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 1 h 22 min (17:16–18:38), od pierwszego meldunku do sprostowania.
+   - Tokeny: 231 691 nowych i 6 206 928 odczytanych z pamięci podręcznej (od 17:16 do 18:38, razem z inną pracą w tym czasie).
 
 7\. **15:20** — Nieprawdziwa informacja na niekorzyść użytkownika: pomocnik napisał, że źródła nie dają dla giełdy w Pekinie świec krótszych niż dzień, a sesja prowadząca podała to użytkownikowi bez sprawdzenia; po jego sprzeciwie próba oddała świece minutowe, pięciominutowe i godzinne z tej samej biblioteki; użytkownik nazywa to sabotowaniem projektu i oszukiwaniem.
    - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium; pomocnik „Wybór kilku naraz w filtrach”, opus, effort high.
