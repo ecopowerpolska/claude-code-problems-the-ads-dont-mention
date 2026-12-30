@@ -55,10 +55,15 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-30 — sesja `abd43c51-769e-4798-b9bd-bc8bfd5d250d` (baza SQL: plik 146)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — zlecenia, odbiór i pytania do pomocników zewnętrznych; wpisy 1–6.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — zlecenia, odbiór i pytania do pomocników zewnętrznych; wpisy 1–7.
 - Pomocnik 1: opus, effort high (`pomocnik-high`) — „Plik 146: próba i ocena”; żaden wpis.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Zakładka: jakość cennika i usterki”; żaden wpis.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Kopia na GitHub w częściach”; żaden wpis.
+
+7\. **22:54** — Zrzucenie pracy na użytkownika: kazałem mu ręcznie przepisać do programu Księgowość adres serwera, port, nazwę bazy, użytkownika, ścieżkę certyfikatu i hasło, choć wszystkie te dane były na komputerze i mogłem zapisać je sam; zrobiłem to dopiero po jego sprzeciwie.
+- Model i effort: Claude Opus 5.6, effort medium (sesja prowadząca).
+- Czas użytkownika: 14 minut 4 sekundy (22:37:46–22:51:50), od listy do przepisania do zapisania danych przez komputer.
+- Tokeny: 6 odpowiedzi sesji prowadzącej — nowe 24 801 (wejście 14, zapis do pamięci podręcznej 24 787), odczyt z pamięci podręcznej 1 535 650, wyjście 5 137.
 
 6\. **20:55** — Nieprawdziwa informacja: powtórzyłem użytkownikowi bez sprawdzenia za inną sesją, że zapis złota to pierwszy zapis kursów na produkcji, choć notowania 180 spółek są w bazie od 23.12.2026, a tego samego dnia dostałem od pomocnika ich odczyt z produkcji.
 - Model i effort: Claude Opus 5.6, effort medium (sesja prowadząca).
