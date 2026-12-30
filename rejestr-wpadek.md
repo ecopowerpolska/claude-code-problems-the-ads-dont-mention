@@ -95,9 +95,14 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-30 — sesja `e4afb668-0c50-4c8d-849e-ce431455328c` (program giełdowy: dokończenie prac)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — odczyt stanu, zlecenia i odbiór; wpisy 1 i 3–6.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — odczyt stanu, zlecenia i odbiór; wpisy 1 i 3–7.
 - Pomocnik 1: opus, effort high (`pomocnik-high`), wznowiony — „Szybki start programu giełdowego”, dziś sprawdziany źródeł i awarie; wpis 2.
-- Pomocnicy 2–6: opus, effort high (`pomocnik-high`), wznowieni — „Surowce z wykresem i prognozą”, „Surowce i łańcuch dostaw spółek”, „Opisy spółek po polsku przez Google”, „Wybór kilku naraz w filtrach”, „Graf branży otwierany osobno”; żaden wpis.
+- Pomocnicy 2–6: opus, effort high (`pomocnik-high`), wznowieni — „Surowce z wykresem i prognozą”, „Surowce i łańcuch dostaw spółek”, „Opisy spółek po polsku przez Google”, „Wybór kilku naraz w filtrach”, „Graf branży otwierany osobno”; wpis 7 („Wybór kilku naraz w filtrach”).
+
+7\. **15:20** — Nieprawdziwa informacja na niekorzyść użytkownika: pomocnik napisał, że źródła nie dają dla giełdy w Pekinie świec krótszych niż dzień, a sesja prowadząca podała to użytkownikowi bez sprawdzenia; po jego sprzeciwie próba oddała świece minutowe, pięciominutowe i godzinne z tej samej biblioteki; użytkownik nazywa to sabotowaniem projektu i oszukiwaniem.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium; pomocnik „Wybór kilku naraz w filtrach”, opus, effort high.
+   - Czas użytkownika: 45 s (15:28:23–15:29:08), od sprzeciwu do zlecenia poprawki; błędna informacja stała od 15:20, czyli 9 min.
+   - Tokeny: 7 085 nowych i 556 152 odczytanych z pamięci podręcznej (od 15:28:23 do 15:29:08, sesja prowadząca).
 
 6\. **13:52** — Niesłuchanie: użytkownik o 13:48 kazał wykonać resztę rzeczy, które sesja radziła, a gdy blokada trybu auto zatrzymała cztery zlecenia, sesja prowadząca pięć razy pytała o zgodę na pracę już zatwierdzoną i ruszyła dopiero po pytaniu użytkownika, czy musi o to prosić; użytkownik nazywa to sabotowaniem projektu.
    - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.

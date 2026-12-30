@@ -97,9 +97,14 @@ address. What goes out is read before it is pushed.
 ## 2026-12-30 — session `e4afb668-0c50-4c8d-849e-ce431455328c` (stock market program: finishing the work)
 
 **Model and effort — who did what (from the session log):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — reading the state, assigning and accepting work; entries 1 and 3–6.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — reading the state, assigning and accepting work; entries 1 and 3–7.
 - Helper 1: opus, effort high (`pomocnik-high`), resumed — "Fast start of the stock market program", today source checks and crashes; entry 2.
-- Helpers 2–6: opus, effort high (`pomocnik-high`), resumed — "Commodities with chart and forecast", "Commodities and company supply chain", "Company descriptions in Polish via Google", "Selecting several at once in filters", "Industry graph opened separately"; no entries.
+- Helpers 2–6: opus, effort high (`pomocnik-high`), resumed — "Commodities with chart and forecast", "Commodities and company supply chain", "Company descriptions in Polish via Google", "Selecting several at once in filters", "Industry graph opened separately"; entry 7 ("Selecting several at once in filters").
+
+7\. **15:20** — Untrue information to the user's disadvantage: a helper wrote that the sources give no candles shorter than a day for the Beijing exchange, and the lead session passed this on to the user without checking; after the user objected, a trial returned one-minute, five-minute and hourly candles from the same library; the user calls this sabotaging the project and deception.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium; helper "Selecting several at once in filters", opus, effort high.
+   - User's time: 45 s (15:28:23–15:29:08), from the objection to ordering the fix; the wrong information had stood since 15:20, that is 9 min.
+   - Tokens: 7,085 new and 556,152 read from cache (from 15:28:23 to 15:29:08, lead session).
 
 6\. **13:52** — Not listening: at 13:48 the user ordered the rest of what the session had advised to be carried out, and when the auto mode block stopped four assignments, the lead session asked five times for consent to work already approved and started only after the user asked whether they had to beg for it; the user calls this sabotaging the project.
    - Model and effort: lead session, Claude Opus 5.6, effort medium.
