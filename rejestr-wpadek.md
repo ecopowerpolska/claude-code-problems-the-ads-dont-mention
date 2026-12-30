@@ -145,9 +145,14 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-30 — sesja `e4afb668-0c50-4c8d-849e-ce431455328c` (program giełdowy: dokończenie prac)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — odczyt stanu, zlecenia i odbiór; wpisy 1 i 3–13.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — odczyt stanu, zlecenia i odbiór; wpisy 1 i 3–14.
 - Pomocnik 1: opus, effort high (`pomocnik-high`), wznowiony — „Szybki start programu giełdowego”, dziś sprawdziany źródeł i awarie; wpis 2.
 - Pomocnicy 2–6: opus, effort high (`pomocnik-high`), wznowieni — „Surowce z wykresem i prognozą”, „Surowce i łańcuch dostaw spółek”, „Opisy spółek po polsku przez Google”, „Wybór kilku naraz w filtrach”, „Graf branży otwierany osobno”; wpis 7 („Wybór kilku naraz w filtrach”), wpis 11 („Opisy spółek po polsku przez Google” i „Graf branży otwierany osobno”).
+
+14\. **23:59** — Działanie bez zgody: sesja prowadząca i pomocnik sami wybrali giełdy, spółki, lata i progi do wielogodzinnych testów modeli prognozujących i nie zapytali o nie użytkownika przed liczeniem; użytkownik dowiedział się o tym, gdy sam zapytał, i przerwał test.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium; pomocnik 1, Claude Opus 5.6, effort high.
+   - Czas użytkownika: 2 min 2 s (23:59:20–00:01:22), od pytania do polecenia przerwania.
+   - Tokeny: 1 922 510 nowych, 109 429 napisanych i 19 460 663 odczytanych z pamięci podręcznej (pomocnik 1 od 19:30 do 00:01:30, cały ten czas przy testach).
 
 13\. **20:52** — Nieprawdziwa informacja: sesja prowadząca napisała użytkownikowi, że po otwarciu programu historia dzienna ok. 2785 spółek sama zacznie trafiać do bazy SQL; nie sprawdziła tego w kodzie, a program dopisuje te świece do wysyłki dopiero przy następnym pobraniu całej giełdy, tak samo jak godzinne świece 137 spółek.
    - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.

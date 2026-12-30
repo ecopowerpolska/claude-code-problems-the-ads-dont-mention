@@ -147,9 +147,14 @@ address. What goes out is read before it is pushed.
 ## 2026-12-30 — session `e4afb668-0c50-4c8d-849e-ce431455328c` (stock market program: finishing the work)
 
 **Model and effort — who did what (from the session log):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — reading the state, assigning and accepting work; entries 1 and 3–13.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — reading the state, assigning and accepting work; entries 1 and 3–14.
 - Helper 1: opus, effort high (`pomocnik-high`), resumed — "Fast start of the stock market program", today source checks and crashes; entry 2.
 - Helpers 2–6: opus, effort high (`pomocnik-high`), resumed — "Commodities with chart and forecast", "Commodities and company supply chain", "Company descriptions in Polish via Google", "Selecting several at once in filters", "Industry graph opened separately"; entry 7 ("Selecting several at once in filters"), entry 11 ("Company descriptions in Polish via Google" and "Industry graph opened separately").
+
+14\. **23:59** — Acting without consent: the lead session and a helper chose by themselves the exchanges, companies, years and thresholds for many hours of tests of the forecasting models and did not ask the user about them before computing; the user learned of it only by asking, and stopped the test.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium; helper 1, Claude Opus 5.6, effort high.
+   - User's time: 2 min 2 s (23:59:20–00:01:22), from the question to the order to stop.
+   - Tokens: 1,922,510 new, 109,429 written and 19,460,663 read from cache (helper 1 from 19:30 to 00:01:30, all of that time on the tests).
 
 13\. **20:52** — Untrue information: the lead session told the user that once the program was opened, the daily history of about 2,785 companies would start going to the SQL database by itself; it did not check this in the code, and the program adds those candles to the upload only at the next download of a whole exchange, the same as the hourly candles of 137 companies.
    - Model and effort: lead session, Claude Opus 5.6, effort medium.
