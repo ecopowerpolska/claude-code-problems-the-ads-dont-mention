@@ -74,9 +74,24 @@ address. What goes out is read before it is pushed.
 ## 2026-12-30 — session `e4afb668-0c50-4c8d-849e-ce431455328c` (stock market program: finishing the work)
 
 **Model and effort — who did what (from the session log):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — reading the state, assigning and accepting work; entries 1 and 3.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — reading the state, assigning and accepting work; entries 1 and 3–6.
 - Helper 1: opus, effort high (`pomocnik-high`), resumed — "Fast start of the stock market program", today source checks and crashes; entry 2.
 - Helpers 2–6: opus, effort high (`pomocnik-high`), resumed — "Commodities with chart and forecast", "Commodities and company supply chain", "Company descriptions in Polish via Google", "Selecting several at once in filters", "Industry graph opened separately"; no entries.
+
+6\. **13:52** — Not listening: at 13:48 the user ordered the rest of what the session had advised to be carried out, and when the auto mode block stopped four assignments, the lead session asked five times for consent to work already approved and started only after the user asked whether they had to beg for it; the user calls this sabotaging the project.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 12 min 31 s (13:52:28–14:04:59), from the first repeated question to starting the four assignments.
+   - Tokens: 59,362 new and 2,812,734 read from cache (from 13:52:28 to 14:04:59, including other work done in that time).
+
+5\. **12:35** — Interpretation to the user's disadvantage: the lead session twice advised switching to Google's official translation API with the user's key, although free translation worked in the user's panel and checking it took one sentence; the refusals were caused by the way the program sent its questions; the user calls this sabotaging the project.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 1 min 14 s (13:48:38–13:49:52), from the user's objection to the successful trial; the wrong advice had stood since 12:35, that is 1 h 14 min.
+   - Tokens: 26,905 new and 515,307 read from cache (from 13:48:38 to 13:49:52, including other work done in that time).
+
+4\. **12:12** — Failing to interpret the user's need: the lead session proposed seven extra currencies with the Czech koruna first, without saying what they were for, and did not order the list by importance to the world economy, although the program is meant for stock market forecasts; the user calls this sabotaging the project.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 51 s (14:16:46–14:17:37), from the user's question to ordering the fix; the mistake had stood since 12:12, that is 2 h 5 min.
+   - Tokens: 5,378 new and 752,078 read from cache (from 14:16:46 to 14:17:37, including other work done in that time).
 
 3\. **12:02** — Interpretation to the user's disadvantage and untrue information: the user wanted the Beijing stock exchange, and the lead session twice advised "not now" without giving the full reason; asked for the reason, it claimed there was nowhere to get past prices for free, although it had not finished looking, and only the AKShare library pointed out by the user returned a list of 360 companies and history going back to 2020; the user plainly calls this a lie.
    - Model and effort: lead session, Claude Opus 5.6, effort medium.
