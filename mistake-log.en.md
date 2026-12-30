@@ -54,6 +54,18 @@ address. What goes out is read before it is pushed.
 
 ---
 
+## 2026-12-30 — session `63b0ce66-f14d-43f3-a775-0cf47d72e664` (Księgowość accounting program: finishing 0.6.2, the "Przetargi" (tenders) module)
+
+**Model and effort — who did what (from the session record):**
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — assignments and the plan of the "Przetargi" module. Entry 1 refers to it.
+- Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Repositories for tenders and competitions"; no entry.
+- Helper 2: opus, effort high (`pomocnik-high`) — "Finishing and releasing Księgowość 0.6.2"; no entry.
+
+1\. **12:10** — In the plan of the "Przetargi" module I described only the input from email and left out manual uploading of data, and I moved the downloading of tender notices to the end of the work on my own, without asking the user.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 4 min (12:10–12:14), from the wrong plan to the entry; the user had to correct it twice.
+   - Tokens: 8,580 new and 1,281,470 read from cache (from 12:09:57 to 12:13:48, lead session).
+
 ## 2026-12-29 — session `bda2b727-00b3-4377-bfcd-bcf386407cb0` (stock market program: startup, company selection, graphs)
 
 **Model and effort — who did what (from the session record):**

@@ -52,6 +52,18 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 ---
 
+## 2026-12-30 — sesja `63b0ce66-f14d-43f3-a775-0cf47d72e664` (program Księgowość: dokończenie 0.6.2, moduł „Przetargi”)
+
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — zlecenia i plan modułu „Przetargi”. Wpis 1 dotyczy jej.
+- Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Repozytoria do przetargów i konkursów”; żaden wpis.
+- Pomocnik 2: opus, effort high (`pomocnik-high`) — „Dokończenie i wydanie Księgowości 0.6.2”; żaden wpis.
+
+1\. **12:10** — W planie modułu „Przetargi” opisałem tylko wejście z poczty i pominąłem ręczne wgrywanie danych, a pobieranie ogłoszeń sam przesunąłem na koniec prac, bez pytania użytkownika.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 4 min (12:10–12:14), od błędnego planu do wpisu; użytkownik musiał poprawiać go dwa razy.
+   - Tokeny: 8 580 nowych i 1 281 470 odczytanych z pamięci podręcznej (od 12:09:57 do 12:13:48, sesja prowadząca).
+
 ## 2026-12-29 — sesja `bda2b727-00b3-4377-bfcd-bcf386407cb0` (program giełdowy: start, wybór spółek, grafy)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
