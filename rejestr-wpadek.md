@@ -72,9 +72,14 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-30 — sesja `e4afb668-0c50-4c8d-849e-ce431455328c` (program giełdowy: dokończenie prac)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — odczyt stanu, zlecenia i odbiór; wpis 1.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — odczyt stanu, zlecenia i odbiór; wpisy 1 i 3.
 - Pomocnik 1: opus, effort high (`pomocnik-high`), wznowiony — „Szybki start programu giełdowego”, dziś sprawdziany źródeł i awarie; wpis 2.
 - Pomocnicy 2–6: opus, effort high (`pomocnik-high`), wznowieni — „Surowce z wykresem i prognozą”, „Surowce i łańcuch dostaw spółek”, „Opisy spółek po polsku przez Google”, „Wybór kilku naraz w filtrach”, „Graf branży otwierany osobno”; żaden wpis.
+
+3\. **12:02** — Nadinterpretacja na niekorzyść użytkownika i nieprawdziwa informacja: użytkownik chciał giełdy w Pekinie, a sesja prowadząca dwa razy radziła „nie teraz” bez pełnego powodu, zapytana o powód twierdziła, że nie ma skąd wziąć za darmo dawnych kursów, choć szukania nie dokończyła, i dopiero biblioteka AKShare wskazana przez użytkownika oddała listę 360 spółek i historię od 2020 roku; użytkownik nazywa to wprost kłamstwem.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 8 min (13:48–13:56), od pytania o powód do udanej próby; błędna rada stała od 12:02, czyli 1 h 54 min.
+   - Tokeny: 72 039 nowych i 2 144 899 odczytanych z pamięci podręcznej (od 13:48:38 do 13:56:31, razem z inną pracą w tym czasie).
 
 2\. **12:22** — Niesłuchanie: pomocnik miał w zleceniu zakaz ruszania komputera HP Z8, a uruchomił próbę na kopii bazy z włączonym liczeniem na HP Z8, przez co program obudził ten komputer i zaczął na nim naukę modelu.
    - Model i effort: pomocnik 1, Claude Opus 5.6, effort high.

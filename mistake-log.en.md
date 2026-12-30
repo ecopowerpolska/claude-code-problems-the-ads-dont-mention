@@ -74,9 +74,14 @@ address. What goes out is read before it is pushed.
 ## 2026-12-30 — session `e4afb668-0c50-4c8d-849e-ce431455328c` (stock market program: finishing the work)
 
 **Model and effort — who did what (from the session log):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — reading the state, assigning and accepting work; entry 1.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — reading the state, assigning and accepting work; entries 1 and 3.
 - Helper 1: opus, effort high (`pomocnik-high`), resumed — "Fast start of the stock market program", today source checks and crashes; entry 2.
 - Helpers 2–6: opus, effort high (`pomocnik-high`), resumed — "Commodities with chart and forecast", "Commodities and company supply chain", "Company descriptions in Polish via Google", "Selecting several at once in filters", "Industry graph opened separately"; no entries.
+
+3\. **12:02** — Interpretation to the user's disadvantage and untrue information: the user wanted the Beijing stock exchange, and the lead session twice advised "not now" without giving the full reason; asked for the reason, it claimed there was nowhere to get past prices for free, although it had not finished looking, and only the AKShare library pointed out by the user returned a list of 360 companies and history going back to 2020; the user plainly calls this a lie.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 8 min (13:48–13:56), from the question about the reason to the successful trial; the wrong advice had stood since 12:02, that is 1 h 54 min.
+   - Tokens: 72,039 new and 2,144,899 read from cache (from 13:48:38 to 13:56:31, including other work done in that time).
 
 2\. **12:22** — Not listening: the helper's assignment forbade touching the HP Z8 computer, yet it started a trial on a copy of the database with computing on the HP Z8 switched on, so the program woke that computer and began training a model on it.
    - Model and effort: helper 1, Claude Opus 5.6, effort high.
