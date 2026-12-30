@@ -110,9 +110,19 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-30 — sesja `e4afb668-0c50-4c8d-849e-ce431455328c` (program giełdowy: dokończenie prac)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — odczyt stanu, zlecenia i odbiór; wpisy 1 i 3–11.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — odczyt stanu, zlecenia i odbiór; wpisy 1 i 3–13.
 - Pomocnik 1: opus, effort high (`pomocnik-high`), wznowiony — „Szybki start programu giełdowego”, dziś sprawdziany źródeł i awarie; wpis 2.
 - Pomocnicy 2–6: opus, effort high (`pomocnik-high`), wznowieni — „Surowce z wykresem i prognozą”, „Surowce i łańcuch dostaw spółek”, „Opisy spółek po polsku przez Google”, „Wybór kilku naraz w filtrach”, „Graf branży otwierany osobno”; wpis 7 („Wybór kilku naraz w filtrach”), wpis 11 („Opisy spółek po polsku przez Google” i „Graf branży otwierany osobno”).
+
+13\. **20:52** — Nieprawdziwa informacja: sesja prowadząca napisała użytkownikowi, że po otwarciu programu historia dzienna ok. 2785 spółek sama zacznie trafiać do bazy SQL; nie sprawdziła tego w kodzie, a program dopisuje te świece do wysyłki dopiero przy następnym pobraniu całej giełdy, tak samo jak godzinne świece 137 spółek.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 1 min 51 s (20:52:39–20:54:30), tyle błędna informacja stała bez sprostowania.
+   - Tokeny: 4 782 nowych, 2 627 napisanych i 1 329 400 odczytanych z pamięci podręcznej (od 20:52:39 do 20:54:30, sesja prowadząca).
+
+12\. **20:47** — Myląca informacja: sesja prowadząca przekazała innej sesji, że zapis złota to „pierwszy zapis na produkcji”, bez słowa, że chodzi o pierwszy zapis kruszcu; ta powtórzyła to użytkownikowi jako „pierwszy zapis kursów”, choć w bazie było już 785 740 świec 180 spółek, i użytkownik musiał pytać, czy wcześniejsza praca w ogóle tam trafiła.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 44 s (20:53:58–20:54:42), od pytania użytkownika do ustalenia stanu bazy.
+   - Tokeny: 6 615 nowych, 4 096 napisanych i 1 334 172 odczytanych z pamięci podręcznej (od 20:53:58 do 20:54:42, sesja prowadząca).
 
 11\. **19:07** — Przeszkadzanie w pracy użytkownika: pomocnik przez 46 sekund czytał prawdziwą bazę otwartego programu giełdowego i w tym czasie program trzy razy zgłosił, że baza jest zablokowana; o 18:41 inny pomocnik kopiował tę samą bazę i program zgłosił ten sam błąd raz; sesja prowadząca nie zakazała wcześniej czytania prawdziwej bazy przy otwartym programie.
    - Model i effort: pomocnicy „Opisy spółek po polsku przez Google” i „Graf branży otwierany osobno”, opus, effort high; sesja prowadząca, Claude Opus 5.6, effort medium.

@@ -112,9 +112,19 @@ address. What goes out is read before it is pushed.
 ## 2026-12-30 — session `e4afb668-0c50-4c8d-849e-ce431455328c` (stock market program: finishing the work)
 
 **Model and effort — who did what (from the session log):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — reading the state, assigning and accepting work; entries 1 and 3–11.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — reading the state, assigning and accepting work; entries 1 and 3–13.
 - Helper 1: opus, effort high (`pomocnik-high`), resumed — "Fast start of the stock market program", today source checks and crashes; entry 2.
 - Helpers 2–6: opus, effort high (`pomocnik-high`), resumed — "Commodities with chart and forecast", "Commodities and company supply chain", "Company descriptions in Polish via Google", "Selecting several at once in filters", "Industry graph opened separately"; entry 7 ("Selecting several at once in filters"), entry 11 ("Company descriptions in Polish via Google" and "Industry graph opened separately").
+
+13\. **20:52** — Untrue information: the lead session told the user that once the program was opened, the daily history of about 2,785 companies would start going to the SQL database by itself; it did not check this in the code, and the program adds those candles to the upload only at the next download of a whole exchange, the same as the hourly candles of 137 companies.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 1 min 51 s (20:52:39–20:54:30), for that long the wrong information stood uncorrected.
+   - Tokens: 4,782 new, 2,627 written and 1,329,400 read from cache (from 20:52:39 to 20:54:30, lead session).
+
+12\. **20:47** — Misleading information: the lead session told another session that writing gold was the “first write to production”, without saying that it meant the first write of a precious metal; that session repeated it to the user as the “first write of prices”, although the database already held 785,740 candles of 180 companies, and the user had to ask whether the earlier work had got there at all.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 44 s (20:53:58–20:54:42), from the user's question to establishing the state of the database.
+   - Tokens: 6,615 new, 4,096 written and 1,334,172 read from cache (from 20:53:58 to 20:54:42, lead session).
 
 11\. **19:07** — Disrupting the user's work: for 46 seconds a helper read the real database of the open stock market program, and during that time the program reported three times that the database was locked; at 18:41 another helper copied the same database and the program reported the same error once; the lead session had not forbidden reading the real database while the program was open.
    - Model and effort: helpers "Company descriptions in Polish via Google" and "Industry graph opened separately", opus, effort high; lead session, Claude Opus 5.6, effort medium.
