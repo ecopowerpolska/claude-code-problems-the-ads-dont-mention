@@ -55,10 +55,20 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-30 — sesja `abd43c51-769e-4798-b9bd-bc8bfd5d250d` (baza SQL: plik 146)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — zlecenia, odbiór i pytania do pomocników zewnętrznych; wpisy 1–3.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — zlecenia, odbiór i pytania do pomocników zewnętrznych; wpisy 1–5.
 - Pomocnik 1: opus, effort high (`pomocnik-high`) — „Plik 146: próba i ocena”; żaden wpis.
 - Pomocnik 2: opus, effort high (`pomocnik-high`) — „Zakładka: jakość cennika i usterki”; żaden wpis.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — „Kopia na GitHub w częściach”; żaden wpis.
+
+5\. **18:58** — Ukryte pytanie: pytanie o zgodę na wgranie plików 148 i 149 postawiłem na końcu długiego meldunku i użytkownik nie miał szansy go zobaczyć.
+- Model i effort: Claude Opus 5.6, effort medium (sesja prowadząca).
+- Czas użytkownika: 10 minut (18:42–18:52), od meldunku do krótkiego wyjaśnienia.
+- Tokeny: 3 odpowiedzi sesji prowadzącej — nowe 3 470 (wejście 8, zapis do pamięci podręcznej 3 462), odczyt z pamięci podręcznej 988 065, wyjście 1 054.
+
+4\. **18:57** — Nieprawdziwa informacja: napisałem jako pewne, że kopia Księgowości na QNAP wymaga podmiany obrazu bazy i przerwy w jej działaniu, choć tego nie sprawdziłem; próba pokazała, że nie wymaga.
+- Model i effort: Claude Opus 5.6, effort medium (sesja prowadząca).
+- Czas użytkownika: 1 godzina 22 minuty (16:18–17:40), od błędnej wypowiedzi do sprostowania, w tym czas próby.
+- Tokeny: 10 odpowiedzi sesji prowadzącej — nowe 21 259 (wejście 30, zapis do pamięci podręcznej 21 229), odczyt z pamięci podręcznej 2 857 485, wyjście 7 818.
 
 3\. **15:20** — Niewykonane polecenie: gotowe poprawki do bazy SQL chciałem oddać Codexowi online zamiast zrobić je sam, a po zwróceniu uwagi znów zacząłem odpowiedź od „Masz rację”, czego użytkownik zakazał.
 - Model i effort: Claude Opus 5.6, effort medium (sesja prowadząca).
