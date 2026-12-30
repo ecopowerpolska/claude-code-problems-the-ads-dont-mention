@@ -78,9 +78,14 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-30 — sesja `c7e9b630-271c-4164-988a-bd9f6d1aa096` (program Księgowość: pozostałe zadania i moduł „Przetargi”)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — odczyt stanu, okno wyboru, zlecenia i odbiór; wpisy 1–2.
+- Sesja prowadząca: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — odczyt stanu, okno wyboru, zlecenia i odbiór; wpisy 1–3.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`), wznowiony — „Repozytoria do przetargów i konkursów”; żaden wpis.
 - Pomocnik 2: opus, effort high (`pomocnik-high`), wznowiony — „Dokończenie i wydanie Księgowości 0.6.2”; żaden wpis.
+
+3\. **18:32** — Niewykonane polecenie i zawężenie go na niekorzyść użytkownika: polecenie z 2026-12-29 (pola „metoda wyceny”, „ustalanie wyniku” itd. mają mieć rozwijalną listę najczęstszych opcji dla wielkości spółki) sesja `8b968a8a` zleciła pomocnikowi tylko dla strony zasad rachunkowości, a te same pola na stronie „Sprawozdanie” zostały gołym tekstem; użytkownik znalazł to sam 2026-12-30 w wydanym programie.
+- Model i effort: zlecenie z 2026-12-29 — sesja prowadząca `8b968a8a`, Claude Opus 5.6 (`claude-opus-5-6`), effort medium; ustalenie przyczyny i zlecenie naprawy — Claude Fable 5.2, effort medium (sesja prowadząca).
+- Czas użytkownika: 4 minuty (18:28–18:32), od zgłoszenia do zlecenia naprawy; sama naprawa w toku.
+- Tokeny: 10 odpowiedzi sesji prowadzącej — nowe 23 241, odczyt z pamięci podręcznej 1 884 483, wyjście 8 906.
 
 2\. **14:02** — Niesłuchanie: po wytknięciu błędu zacząłem odpowiedź od „Masz rację”, mimo że użytkownik wielokrotnie zakazał przyznawania mu racji zamiast pracy bez błędów.
 - Model i effort: Claude Fable 5.2, effort medium (sesja prowadząca).

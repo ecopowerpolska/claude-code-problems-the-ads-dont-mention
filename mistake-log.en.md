@@ -80,9 +80,14 @@ address. What goes out is read before it is pushed.
 ## 2026-12-30 — session `c7e9b630-271c-4164-988a-bd9f6d1aa096` (Księgowość accounting program: remaining tasks and the "Przetargi" (tenders) module)
 
 **Model and effort — who did what (from the session log):**
-- Lead session: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — reading the state, the choice window, assigning and accepting work; entries 1–2.
+- Lead session: Claude Fable 5.2 (`claude-fable-5-2`), effort medium — reading the state, the choice window, assigning and accepting work; entries 1–3.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`), resumed — "Repositories for tenders and competitions"; no entries.
 - Helper 2: opus, effort high (`pomocnik-high`), resumed — "Finishing and releasing Księgowość 0.6.2"; no entries.
+
+3\. **18:32** — Instruction not carried out and narrowed to the user's disadvantage: the instruction of 2026-12-29 (the fields "valuation method", "determining the financial result" etc. are to have a drop-down list of the most common options for the company's size) was passed by session `8b968a8a` to a helper only for the accounting-policy page, while the same fields on the "Sprawozdanie" (financial statement) page stayed plain text; the user found this himself on 2026-12-30 in the released program.
+- Model and effort: the order of 2026-12-29 — lead session `8b968a8a`, Claude Opus 5.6 (`claude-opus-5-6`), effort medium; finding the cause and ordering the fix — Claude Fable 5.2, effort medium (lead session).
+- User's time: 4 minutes (18:28–18:32), from the report to the order for the fix; the fix itself is in progress.
+- Tokens: 10 lead-session responses — new 23,241, cache read 1,884,483, output 8,906.
 
 2\. **14:02** — Not listening: after a mistake was pointed out, I began my reply with "You are right", although the user had repeatedly forbidden conceding that he is right in place of working without mistakes.
 - Model and effort: Claude Fable 5.2, effort medium (lead session).
