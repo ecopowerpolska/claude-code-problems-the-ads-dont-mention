@@ -52,6 +52,23 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 ---
 
+## 2026-12-30 — sesja `e4afb668-0c50-4c8d-849e-ce431455328c` (program giełdowy: dokończenie prac)
+
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — odczyt stanu, zlecenia i odbiór; wpis 1.
+- Pomocnik 1: opus, effort high (`pomocnik-high`), wznowiony — „Szybki start programu giełdowego”, dziś sprawdziany źródeł i awarie; wpis 2.
+- Pomocnicy 2–6: opus, effort high (`pomocnik-high`), wznowieni — „Surowce z wykresem i prognozą”, „Surowce i łańcuch dostaw spółek”, „Opisy spółek po polsku przez Google”, „Wybór kilku naraz w filtrach”, „Graf branży otwierany osobno”; żaden wpis.
+
+2\. **12:22** — Niesłuchanie: pomocnik miał w zleceniu zakaz ruszania komputera HP Z8, a uruchomił próbę na kopii bazy z włączonym liczeniem na HP Z8, przez co program obudził ten komputer i zaczął na nim naukę modelu.
+   - Model i effort: pomocnik 1, Claude Opus 5.6, effort high.
+   - Czas użytkownika: 1 min 25 s (12:22:42–12:24:07), od startu próby do odcięcia HP Z8.
+   - Tokeny: 13 342 nowych i 1 371 987 odczytanych z pamięci podręcznej (od 12:22:42 do 12:24:07, pomocnik).
+
+1\. **11:56** — Niesłuchanie: użytkownik kazał użyć wczorajszych pomocników, a sesja prowadząca dwa razy napisała nieprawdę, że wznowi ich tylko wczorajsza sesja, i proponowała nowych, choć sposób miała zapisany od 2026-11-23, a użytkownik upominał o to już wcześniej.
+   - Model i effort: sesja prowadząca, Claude Opus 5.6, effort medium.
+   - Czas użytkownika: 5 min (11:56–12:01), od pierwszej błędnej odpowiedzi do sprawdzenia notatek.
+   - Tokeny: 89 109 nowych i 1 848 286 odczytanych z pamięci podręcznej (od 11:56:35 do 12:01:16).
+
 ## 2026-12-30 — sesja `63b0ce66-f14d-43f3-a775-0cf47d72e664` (program Księgowość: dokończenie 0.6.2, moduł „Przetargi”)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**

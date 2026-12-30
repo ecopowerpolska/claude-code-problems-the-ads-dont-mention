@@ -54,6 +54,23 @@ address. What goes out is read before it is pushed.
 
 ---
 
+## 2026-12-30 — session `e4afb668-0c50-4c8d-849e-ce431455328c` (stock market program: finishing the work)
+
+**Model and effort — who did what (from the session log):**
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort medium — reading the state, assigning and accepting work; entry 1.
+- Helper 1: opus, effort high (`pomocnik-high`), resumed — "Fast start of the stock market program", today source checks and crashes; entry 2.
+- Helpers 2–6: opus, effort high (`pomocnik-high`), resumed — "Commodities with chart and forecast", "Commodities and company supply chain", "Company descriptions in Polish via Google", "Selecting several at once in filters", "Industry graph opened separately"; no entries.
+
+2\. **12:22** — Not listening: the helper's assignment forbade touching the HP Z8 computer, yet it started a trial on a copy of the database with computing on the HP Z8 switched on, so the program woke that computer and began training a model on it.
+   - Model and effort: helper 1, Claude Opus 5.6, effort high.
+   - User's time: 1 min 25 s (12:22:42–12:24:07), from the start of the trial to cutting off the HP Z8.
+   - Tokens: 13,342 new and 1,371,987 read from cache (from 12:22:42 to 12:24:07, helper).
+
+1\. **11:56** — Not listening: the user told it to use yesterday's helpers, and the lead session twice stated the untruth that only yesterday's session could resume them, and proposed new ones, although it had had the method written down since 2026-11-23 and the user had already called this out before.
+   - Model and effort: lead session, Claude Opus 5.6, effort medium.
+   - User's time: 5 min (11:56–12:01), from the first wrong answer to checking the notes.
+   - Tokens: 89,109 new and 1,848,286 read from cache (from 11:56:35 to 12:01:16).
+
 ## 2026-12-30 — session `63b0ce66-f14d-43f3-a775-0cf47d72e664` (Księgowość accounting program: finishing 0.6.2, the "Przetargi" (tenders) module)
 
 **Model and effort — who did what (from the session record):**
