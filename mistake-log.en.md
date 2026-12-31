@@ -57,8 +57,13 @@ address. What goes out is read before it is pushed.
 ## 2026-12-31 — session `1f8ace14-eb8b-4ee4-9acf-c6fba2fac823` (accounting program: task list, invoice scans)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high — answers, investigation and the repair order; no entry.
-- Helper 1: opus, effort high (`pomocnik-high`) — "Excel export and scan reading", started on 2026-12-29 in another session, resumed here for the repair; entry 1.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high — answers, investigation, orders for the helper and checking its results; entry 2.
+- Helper 1: opus, effort high (`pomocnik-high`) — "Excel export and scan reading", started on 2026-12-29 in another session, resumed here: releases 0.7.1, 0.7.2 and 0.7.3 and saving the project state; entry 1.
+
+2\. **13:14** — False information: I announced to the user a comparison of VAT with the JPK files from the accounting office and asked for consent to it before checking that there are no such files in the folder the user gave.
+- Model and effort: Claude Opus 5.6, effort high (lead session).
+- User's time: 5 hours 3 minutes 49 seconds (13:14:54–18:18:43), from the announcement to the correction; the 0.7.1 repair was also running during that time.
+- Tokens: 11 lead session responses, including the check of 0.7.1 — new 166,263 (input 24, cache write 166,239), cache read 1,738,833, output 12,316.
 
 1\. **12:39** — Bug in a delivered program: reading a scan of a sales invoice filled in the purchase form and combined the user's company name with the buyer's tax number; once saved, the revenue would have entered the books as a cost.
 - Model and effort: Claude Opus 5.6, effort high (helper 1, work from 2026-12-29).

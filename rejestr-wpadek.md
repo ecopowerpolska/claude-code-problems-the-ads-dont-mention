@@ -55,8 +55,13 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-31 — sesja `1f8ace14-eb8b-4ee4-9acf-c6fba2fac823` (program Księgowość: lista zadań, skany faktur)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high — odpowiedzi, rozpoznanie i zlecenie naprawy; żaden wpis.
-- Pomocnik 1: opus, effort high (`pomocnik-high`) — „Eksport do Excela i odczyt skanów”, powołany 2026-12-29 w innej sesji, tu wznowiony do naprawy; wpis 1.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high — odpowiedzi, rozpoznanie, zlecenia dla pomocnika i kontrola jego wyników; wpis 2.
+- Pomocnik 1: opus, effort high (`pomocnik-high`) — „Eksport do Excela i odczyt skanów”, powołany 2026-12-29 w innej sesji, tu wznowiony: wydania 0.7.1, 0.7.2 i 0.7.3 oraz zapis stanu; wpis 1.
+
+2\. **13:14** — Nieprawdziwa informacja: zapowiedziałem użytkownikowi porównanie VAT z plikami JPK z biura i poprosiłem o zgodę na nie, zanim sprawdziłem, że w podanym folderze takich plików nie ma.
+- Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).
+- Czas użytkownika: 5 godzin 3 minuty 49 sekund (13:14:54–18:18:43), od zapowiedzi do sprostowania; w tym czasie trwała też naprawa 0.7.1.
+- Tokeny: 11 odpowiedzi sesji prowadzącej, razem ze sprawdzeniem 0.7.1 — nowe 166 263 (wejście 24, zapis do pamięci podręcznej 166 239), odczyt z pamięci podręcznej 1 738 833, wyjście 12 316.
 
 1\. **12:39** — Błąd w oddanym programie: odczyt skanu faktury sprzedaży wypełnił formularz zakupu i połączył nazwę firmy użytkownika z NIP-em nabywcy; po zapisaniu przychód wszedłby do ksiąg jako koszt.
 - Model i effort: Claude Opus 5.6, effort high (pomocnik 1, praca z 2026-12-29).
