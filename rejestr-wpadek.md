@@ -66,8 +66,28 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-31 — sesja `c50d2db6-9ac5-4f3f-a332-660a690b5d3a` (program giełdowy: raport o nauce modeli i lista braków)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high — raport, zadania i zapis; wpisy 1–2.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high — raport, zadania, dane do pobrania, naprawa okna i zapis; wpisy 1–6.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Przegląd bibliotek na GitHubie”; żaden wpis.
+
+6\. **13:11** — Błąd w oddanym programie: po kliknięciu guzika, który kazałem kliknąć, okno programu giełdowego przestało odpowiadać, bo 29 grudnia sam wybrałem tryb zapisu bazy, w którym praca w tle zatrzymuje okno.
+- Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).
+- Czas użytkownika: 22 minuty 3 sekundy (13:11:18–13:33:21), od zatrzymania okna do wydania poprawki.
+- Tokeny: 32 odpowiedzi sesji prowadzącej — nowe 353 102 (wejście 66, zapis do pamięci podręcznej 353 036), odczyt z pamięci podręcznej 9 237 195, wyjście 53 775.
+
+5\. **13:09** — Błąd w oddanym programie: realna rentowność obligacji USA pobierała się tylko do końca 2007 roku, bo kontrola odrzucała prawdziwy skok z grudnia 2008, a ja przed wydaniem sprawdziłem jedynie rok 2026.
+- Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).
+- Czas użytkownika: 16 minut 52 sekundy (13:09:48–13:26:40), od wydania do poprawki.
+- Tokeny: 22 odpowiedzi sesji prowadzącej — nowe 328 686 (wejście 44, zapis do pamięci podręcznej 328 642), odczyt z pamięci podręcznej 5 882 121, wyjście 45 508.
+
+4\. **12:54** — Zmarnowany czas: podzieliłem testy na osiem części z pustą listą, więc zamiast nich ruszył cały zestaw, uciął go limit czasu i wynik był nieważny.
+- Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).
+- Czas użytkownika: 3 minuty 33 sekundy (12:54:48–12:58:21), od błędnego przebiegu do następnej czynności.
+- Tokeny: 2 odpowiedzi sesji prowadzącej — nowe 9 523 (wejście 4, zapis do pamięci podręcznej 9 519), odczyt z pamięci podręcznej 603 688, wyjście 7 367.
+
+3\. **12:38** — Niesprawdzony wynik: wysłałem na GitHub urwany raport pomocnika o bibliotekach (89 słów zamiast 1289).
+- Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).
+- Czas użytkownika: 1 minuta 9 sekund (12:38:39–12:39:48), od wysłania do poprawki.
+- Tokeny: 1 odpowiedź sesji prowadzącej — nowe 3 582 (wejście 2, zapis do pamięci podręcznej 3 580), odczyt z pamięci podręcznej 331 060, wyjście 1 471.
 
 2\. **12:24** — Zignorowane pytanie: użytkownik zapytał wprost, czy chcę szkielet modułów i listę bibliotek, a ja zacząłem inną pracę bez odpowiedzi; odpowiedziałem dopiero po jego upomnieniu.
 - Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).

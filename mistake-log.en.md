@@ -68,8 +68,28 @@ address. What goes out is read before it is pushed.
 ## 2026-12-31 — session `c50d2db6-9ac5-4f3f-a332-660a690b5d3a` (stock market program: report on model training and list of gaps)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high — report, tasks and saving; entries 1–2.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high — report, tasks, downloadable data, window fix and saving; entries 1–6.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Review of libraries on GitHub"; no entry.
+
+6\. **13:11** — Bug in the delivered program: after the user clicked a button I had told them to click, the stock market program's window stopped responding, because on 29 December I had myself chosen a database write mode in which background work blocks the window.
+- Model and effort: Claude Opus 5.6, effort high (lead session).
+- User's time: 22 minutes 3 seconds (13:11:18–13:33:21), from the window freezing to the release of the fix.
+- Tokens: 32 lead session responses — new 353,102 (input 66, cache write 353,036), cache read 9,237,195, output 53,775.
+
+5\. **13:09** — Bug in the delivered program: the real yield of US bonds was downloaded only up to the end of 2007, because a check rejected a genuine jump from December 2008, and before the release I had checked only the year 2026.
+- Model and effort: Claude Opus 5.6, effort high (lead session).
+- User's time: 16 minutes 52 seconds (13:09:48–13:26:40), from the release to the fix.
+- Tokens: 22 lead session responses — new 328,686 (input 44, cache write 328,642), cache read 5,882,121, output 45,508.
+
+4\. **12:54** — Wasted time: I split the tests into eight parts with an empty list, so the whole suite started instead, the time limit cut it off and the result was invalid.
+- Model and effort: Claude Opus 5.6, effort high (lead session).
+- User's time: 3 minutes 33 seconds (12:54:48–12:58:21), from the faulty run to the next action.
+- Tokens: 2 lead session responses — new 9,523 (input 4, cache write 9,519), cache read 603,688, output 7,367.
+
+3\. **12:38** — Unchecked result: I sent a truncated helper report about libraries to GitHub (89 words instead of 1289).
+- Model and effort: Claude Opus 5.6, effort high (lead session).
+- User's time: 1 minute 9 seconds (12:38:39–12:39:48), from sending to the correction.
+- Tokens: 1 lead session response — new 3,582 (input 2, cache write 3,580), cache read 331,060, output 1,471.
 
 2\. **12:24** — Ignored question: the user asked directly whether I wanted a module skeleton and a list of libraries, and I started other work without answering; I answered only after being reminded.
 - Model and effort: Claude Opus 5.6, effort high (lead session).
