@@ -68,8 +68,14 @@ address. What goes out is read before it is pushed.
 ## 2026-12-31 — session `c50d2db6-9ac5-4f3f-a332-660a690b5d3a` (stock market program: report on model training and list of gaps)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high — report, tasks, downloadable data, window fix and saving; entries 1–6.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high — report, tasks, downloadable data, window fix, saving and analysis of model fine-tuning; entries 1–7.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Review of libraries on GitHub"; no entry.
+- Helper 2: sonnet, effort medium (`pomocnik-medium`) — "GitHub: ready-made fine-tuning of our models"; no entry.
+
+7\. **17:49** — False information and a bug in the delivered program: in the notes for version 2026.12.31.9 I wrote that the stock market program's window no longer stops, while it still stopped for several seconds, and in version .10 I added another read that blocked it.
+- Model and effort: Claude Opus 5.6, effort high (lead session).
+- User's time: 48 minutes 38 seconds (17:49:44–18:38:22), from the user's screenshot to the release of version .11; the analysis of model fine-tuning was also done in this time.
+- Tokens: 59 lead session responses — new 930,782 (input 130, cache write 930,652), cache read 14,422,946, output 102,779.
 
 6\. **13:11** — Bug in the delivered program: after the user clicked a button I had told them to click, the stock market program's window stopped responding, because on 29 December I had myself chosen a database write mode in which background work blocks the window.
 - Model and effort: Claude Opus 5.6, effort high (lead session).

@@ -66,8 +66,14 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-31 — sesja `c50d2db6-9ac5-4f3f-a332-660a690b5d3a` (program giełdowy: raport o nauce modeli i lista braków)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high — raport, zadania, dane do pobrania, naprawa okna i zapis; wpisy 1–6.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high — raport, zadania, dane do pobrania, naprawa okna, zapis i analiza douczania modeli; wpisy 1–7.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Przegląd bibliotek na GitHubie”; żaden wpis.
+- Pomocnik 2: sonnet, effort medium (`pomocnik-medium`) — „GitHub: gotowe douczanie naszych modeli”; żaden wpis.
+
+7\. **17:49** — Nieprawdziwa informacja i błąd w oddanym programie: w opisie wersji 2026.12.31.9 napisałem, że okno programu giełdowego już nie staje, a ono nadal stawało na kilka sekund, a w wersji .10 dołożyłem kolejny odczyt, który je zatrzymywał.
+- Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).
+- Czas użytkownika: 48 minut 38 sekund (17:49:44–18:38:22), od zrzutu użytkownika do wydania wersji .11; w tym czasie powstała też analiza douczania modeli.
+- Tokeny: 59 odpowiedzi sesji prowadzącej — nowe 930 782 (wejście 130, zapis do pamięci podręcznej 930 652), odczyt z pamięci podręcznej 14 422 946, wyjście 102 779.
 
 6\. **13:11** — Błąd w oddanym programie: po kliknięciu guzika, który kazałem kliknąć, okno programu giełdowego przestało odpowiadać, bo 29 grudnia sam wybrałem tryb zapisu bazy, w którym praca w tle zatrzymuje okno.
 - Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).
