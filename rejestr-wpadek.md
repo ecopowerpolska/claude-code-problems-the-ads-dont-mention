@@ -66,9 +66,14 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-31 — sesja `c50d2db6-9ac5-4f3f-a332-660a690b5d3a` (program giełdowy: raport o nauce modeli i lista braków)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high — raport, zadania, dane do pobrania, naprawa okna, zapis i analiza douczania modeli, moduł nauki modeli; wpisy 1–9.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high — raport, zadania, dane do pobrania, naprawa okna, zapis i analiza douczania modeli, moduł nauki modeli; wpisy 1–10.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Przegląd bibliotek na GitHubie”; żaden wpis.
 - Pomocnik 2: sonnet, effort medium (`pomocnik-medium`) — „GitHub: gotowe douczanie naszych modeli”; żaden wpis.
+
+10\. **19:20** — Nieprawdziwa informacja i samowolna decyzja: napisałem, że modeli TimesFM i Moirai „uczyć się nie da”, chociaż brakuje do nich tylko gotowego sposobu nauki od twórców, i pominąłem je w module bez pytania, mimo że użytkownik chciał uczyć wszystkie modele.
+- Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).
+- Czas użytkownika: 1 min 0 s (19:20:38–19:21:38), od nieprawdziwego zdania do sprostowania po pytaniu użytkownika.
+- Tokeny: 4 odpowiedzi sesji prowadzącej — nowe 7 115 (wejście 10, zapis do pamięci podręcznej 7 105), odczyt z pamięci podręcznej 864 316, wyjście 6 426.
 
 9\. **19:19** — Nieprawdziwa informacja: na pytanie użytkownika, po jakiej nauce i kto kazał robić testy, odpowiedziałem „żadnej nauki nie było”, chociaż uruchamiałem kod nauki na miniaturowych sztucznych modelach, co użytkownik wytknął mi moimi własnymi słowami.
 - Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).
