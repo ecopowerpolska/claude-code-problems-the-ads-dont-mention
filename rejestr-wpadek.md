@@ -71,12 +71,17 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-31 — sesja `c50d2db6-9ac5-4f3f-a332-660a690b5d3a` (program giełdowy: raport o nauce modeli i lista braków)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high — raport, zadania, dane do pobrania, naprawa okna, zapis i analiza douczania modeli, moduł nauki modeli, zlecenia dla pomocników; wpisy 1–15.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high — raport, zadania, dane do pobrania, naprawa okna, zapis i analiza douczania modeli, moduł nauki modeli, zlecenia dla pomocników; wpisy 1–16.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Przegląd bibliotek na GitHubie”; żaden wpis.
 - Pomocnik 2: sonnet, effort medium (`pomocnik-medium`) — „GitHub: gotowe douczanie naszych modeli”; żaden wpis.
-- Pomocnik 3: opus, effort high (`pomocnik-high`) — karta nauki: dziewięć sposobów na próbę i wybór danych, powołany w innej sesji, tu wznowiony; żaden wpis.
+- Pomocnik 3: opus, effort high (`pomocnik-high`) — karta nauki: dziewięć sposobów na próbę i wybór danych, powołany w innej sesji, tu wznowiony; wpis 16.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Własna nauka TimesFM 3.0”; wpis 13.
 - Pomocnik 5: opus, effort high (`pomocnik-high`) — „Własna nauka Moirai 2.0 small”; żaden wpis.
+
+16\. **22:23** — Błędy w oddanym kodzie: w karcie „Nauka modeli” nie przeszło 6 z 5269 testów, a część tych błędów była już w wersji, którą wcześniej wstawiłem do programu bez puszczenia testów.
+- Model i effort: Claude Opus 5.6, effort high (sesja prowadząca i pomocnik 3).
+- Czas użytkownika: 6 min 20 s (22:16:44–22:23:04), przebieg testów, który po poprawkach trzeba powtórzyć.
+- Tokeny: 3 odpowiedzi sesji prowadzącej od wyniku do wpisu — nowe 16 102 (z wyjściem 5 329), odczyt z pamięci podręcznej 896 622.
 
 15\. **21:38** — Nieprawdziwa informacja: napisałem użytkownikowi, że zabronił dziś przeszukiwania całego dysku, a takiego polecenia dziś nie wydał; to była zasada z pliku projektu i moja własna notatka.
 - Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).
