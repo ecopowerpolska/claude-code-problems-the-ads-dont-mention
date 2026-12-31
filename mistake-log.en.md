@@ -73,12 +73,17 @@ address. What goes out is read before it is pushed.
 ## 2026-12-31 — session `c50d2db6-9ac5-4f3f-a332-660a690b5d3a` (stock market program: report on model training and list of gaps)
 
 **Model and effort — who did what (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high — report, tasks, downloadable data, window fix, saving and analysis of model fine-tuning, model training module, assignments for the helpers; entries 1–16.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high — report, tasks, downloadable data, window fix, saving and analysis of model fine-tuning, model training module, assignments for the helpers; entries 1–17.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Review of libraries on GitHub"; no entry.
 - Helper 2: sonnet, effort medium (`pomocnik-medium`) — "GitHub: ready-made fine-tuning of our models"; no entry.
-- Helper 3: opus, effort high (`pomocnik-high`) — training card: nine trial methods and data selection, appointed in another session, resumed here; entry 16.
+- Helper 3: opus, effort high (`pomocnik-high`) — training card: nine trial methods and data selection, appointed in another session, resumed here; entries 16 and 17.
 - Helper 4: opus, effort high (`pomocnik-high`) — "Own training for TimesFM 3.0"; entry 13.
 - Helper 5: opus, effort high (`pomocnik-high`) — "Own training for Moirai 2.0 small"; no entry.
+
+17\. **23:48** — Instruction not carried out and a layout error: the user asked for a whole model training module, but I put it into the program as a card at the very bottom of the "Models" section, in a narrow column on the left with the right side of the window empty, and I did not look at it before delivering it.
+- Model and effort: Claude Opus 5.6, effort high (lead session and helper 3).
+- User's time: 7 min 32 s (23:41:10–23:48:42), from putting the version in to this entry; the fix is in progress.
+- Tokens: 9 lead session responses, including the check of the model list — new 146,771 (including output 14,963), cache read 2,062,459.
 
 16\. **22:23** — Errors in delivered code: 6 of 5269 tests failed for the "Model training" card, and some of these errors were already in the version I had put into the program earlier without the tests being run.
 - Model and effort: Claude Opus 5.6, effort high (lead session and helper 3).
