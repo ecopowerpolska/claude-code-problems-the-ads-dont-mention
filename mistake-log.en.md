@@ -54,6 +54,22 @@ address. What goes out is read before it is pushed.
 
 ---
 
+## 2026-12-31 — session `c50d2db6-9ac5-4f3f-a332-660a690b5d3a` (stock market program: report on model training and list of gaps)
+
+**Model and effort — who did what (from the session record):**
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high — report, tasks and saving; entries 1–2.
+- Helper 1: sonnet, effort medium (`pomocnik-medium`) — "Review of libraries on GitHub"; no entry.
+
+2\. **12:24** — Ignored question: the user asked directly whether I wanted a module skeleton and a list of libraries, and I started other work without answering; I answered only after being reminded.
+- Model and effort: Claude Opus 5.6, effort high (lead session).
+- User's time: 44 seconds (12:24:37–12:25:21), from the question to the answer.
+- Tokens: 3 lead session responses — new 38,459 (input 12, cache write 38,447), cache read 610,811, output 5,571.
+
+1\. **12:23** — False information: I wrote that the dollar index is on the chart, although the program's database did not contain a single candle for it; I checked this only when entering the tasks.
+- Model and effort: Claude Opus 5.6, effort high (lead session).
+- User's time: 2 minutes 31 seconds (12:23:22–12:25:53), from the false statement to the correction.
+- Tokens: 5 lead session responses — new 53,696 (input 16, cache write 53,680), cache read 1,028,722, output 17,791.
+
 ## 2026-12-30 — session `43d857f0-fa00-470d-9fae-d605bebf70e8` (two local Codex agents in the "Piaskownica" (sandbox) tab)
 
 **Model and effort — who did what (from the session log):**
