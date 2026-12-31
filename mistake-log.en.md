@@ -54,6 +54,17 @@ address. What goes out is read before it is pushed.
 
 ---
 
+## 2026-12-31 — session `1f8ace14-eb8b-4ee4-9acf-c6fba2fac823` (accounting program: task list, invoice scans)
+
+**Model and effort — who did what (from the session record):**
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high — answers, investigation and the repair order; no entry.
+- Helper 1: opus, effort high (`pomocnik-high`) — "Excel export and scan reading", started on 2026-12-29 in another session, resumed here for the repair; entry 1.
+
+1\. **12:39** — Bug in a delivered program: reading a scan of a sales invoice filled in the purchase form and combined the user's company name with the buyer's tax number; once saved, the revenue would have entered the books as a cost.
+- Model and effort: Claude Opus 5.6, effort high (helper 1, work from 2026-12-29).
+- User's time: 22 minutes 59 seconds (12:39:56–13:02:56), from the report to the entry; repair in progress.
+- Tokens: 10 lead session responses — new 74,959 (input 26, cache write 74,933), cache read 2,815,031, output 16,998.
+
 ## 2026-12-31 — session `c50d2db6-9ac5-4f3f-a332-660a690b5d3a` (stock market program: report on model training and list of gaps)
 
 **Model and effort — who did what (from the session record):**

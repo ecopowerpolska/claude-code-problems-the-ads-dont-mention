@@ -52,6 +52,17 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 
 ---
 
+## 2026-12-31 — sesja `1f8ace14-eb8b-4ee4-9acf-c6fba2fac823` (program Księgowość: lista zadań, skany faktur)
+
+**Model i effort — kto czym się zajmował (z zapisu sesji):**
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high — odpowiedzi, rozpoznanie i zlecenie naprawy; żaden wpis.
+- Pomocnik 1: opus, effort high (`pomocnik-high`) — „Eksport do Excela i odczyt skanów”, powołany 2026-12-29 w innej sesji, tu wznowiony do naprawy; wpis 1.
+
+1\. **12:39** — Błąd w oddanym programie: odczyt skanu faktury sprzedaży wypełnił formularz zakupu i połączył nazwę firmy użytkownika z NIP-em nabywcy; po zapisaniu przychód wszedłby do ksiąg jako koszt.
+- Model i effort: Claude Opus 5.6, effort high (pomocnik 1, praca z 2026-12-29).
+- Czas użytkownika: 22 minuty 59 sekund (12:39:56–13:02:56), od zgłoszenia do wpisu; naprawa w toku.
+- Tokeny: 10 odpowiedzi sesji prowadzącej — nowe 74 959 (wejście 26, zapis do pamięci podręcznej 74 933), odczyt z pamięci podręcznej 2 815 031, wyjście 16 998.
+
 ## 2026-12-31 — sesja `c50d2db6-9ac5-4f3f-a332-660a690b5d3a` (program giełdowy: raport o nauce modeli i lista braków)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
