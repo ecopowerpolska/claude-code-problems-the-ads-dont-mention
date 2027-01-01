@@ -67,12 +67,17 @@ danych, nazw maszyn, usług, plików, projektów ani planów. Pisze się ogólni
 ## 2026-12-31 — sesja `c50d2db6-9ac5-4f3f-a332-660a690b5d3a`
 
 **Model i effort — kto pracował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high; wpisy 1–28.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high; wpisy 1–29.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`); żaden wpis.
 - Pomocnik 2: sonnet, effort medium (`pomocnik-medium`); żaden wpis.
 - Pomocnik 3: opus, effort high (`pomocnik-high`); wpisy 16, 17, 18.
 - Pomocnik 4: opus, effort high (`pomocnik-high`); wpis 13.
 - Pomocnik 5: opus, effort high (`pomocnik-high`); żaden wpis.
+
+29\. **23:30** (2027-01-01) — Nieprawdziwa informacja przy wyjaśnianiu poprzedniej wpadki: podałem użytkownikowi złą liczbę braków i złe wyjaśnienie, bo sprawdziłem tylko jedno z dwóch miejsc, w których te dane leżą. Część danych była, tylko funkcja z nich nie korzystała.
+- Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).
+- Czas użytkownika: 2 min 49 s (23:27:38–23:30:28), od pytania użytkownika do wpisu; w tym czasie trwały też inne prace.
+- Tokeny: 11 odpowiedzi sesji prowadzącej, razem z inną pracą w tym czasie — nowe 49 547 (z wyjściem 12 805), odczyt z pamięci podręcznej 3 705 775.
 
 28\. **23:26** (2027-01-01) — Nieprawdziwa informacja: opisałem użytkownikowi, co uwzględnia funkcja, i kazałem ją uruchomić na całym zbiorze, a nie sprawdziłem, że dla prawie całego zbioru brakuje ważnej części danych, na których miała liczyć.
 - Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).

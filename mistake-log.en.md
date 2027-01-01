@@ -69,12 +69,17 @@ data, names of machines, services, files, projects or plans. One writes generall
 ## 2026-12-31 — session `c50d2db6-9ac5-4f3f-a332-660a690b5d3a`
 
 **Model and effort — who worked (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high; entries 1–28.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high; entries 1–29.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`); no entry.
 - Helper 2: sonnet, effort medium (`pomocnik-medium`); no entry.
 - Helper 3: opus, effort high (`pomocnik-high`); entries 16, 17, 18.
 - Helper 4: opus, effort high (`pomocnik-high`); entry 13.
 - Helper 5: opus, effort high (`pomocnik-high`); no entry.
+
+29\. **23:30** (2027-01-01) — False information while explaining the previous mistake: I gave the user a wrong number of gaps and a wrong explanation, because I had checked only one of the two places where the data is kept. Part of the data was there, the function just did not use it.
+- Model and effort: Claude Opus 5.6, effort high (lead session).
+- User's time: 2 min 49 s (23:27:38–23:30:28), from the user's question to this entry; other work was also going on.
+- Tokens: 11 lead session responses, including other work in that time — new 49,547 (including output 12,805), cache read 3,705,775.
 
 28\. **23:26** (2027-01-01) — False information: I described to the user what a function takes into account and told them to run it on the whole set, without checking that an important part of the data it was supposed to use was missing for almost the entire set.
 - Model and effort: Claude Opus 5.6, effort high (lead session).
