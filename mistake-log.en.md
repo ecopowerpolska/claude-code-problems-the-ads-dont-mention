@@ -69,12 +69,17 @@ data, names of machines, services, files, projects or plans. One writes generall
 ## 2026-12-31 — session `c50d2db6-9ac5-4f3f-a332-660a690b5d3a`
 
 **Model and effort — who worked (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high; entries 1–27.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high; entries 1–28.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`); no entry.
 - Helper 2: sonnet, effort medium (`pomocnik-medium`); no entry.
 - Helper 3: opus, effort high (`pomocnik-high`); entries 16, 17, 18.
 - Helper 4: opus, effort high (`pomocnik-high`); entry 13.
 - Helper 5: opus, effort high (`pomocnik-high`); no entry.
+
+28\. **23:26** (2027-01-01) — False information: I described to the user what a function takes into account and told them to run it on the whole set, without checking that an important part of the data it was supposed to use was missing for almost the entire set.
+- Model and effort: Claude Opus 5.6, effort high (lead session).
+- User's time: 24 min 32 s (23:02:19–23:26:51), from the user's question to this entry; other work was also going on.
+- Tokens: 17 lead session responses, including other work in that time — new 62,530 (including output 17,289), cache read 4,845,460.
 
 27\. **23:09** (2027-01-01) — An order carried out halfway and false information: the user told me to do two things that only make sense together, and I did them separately and did not assign the work of connecting them until the user asked about it. Then I gave them an outdated status of that work, because I had not checked it.
 - Model and effort: Claude Opus 5.6, effort high (lead session).
