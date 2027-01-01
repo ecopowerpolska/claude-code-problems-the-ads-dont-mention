@@ -67,12 +67,17 @@ danych, nazw maszyn, usług, plików, projektów ani planów. Pisze się ogólni
 ## 2026-12-31 — sesja `c50d2db6-9ac5-4f3f-a332-660a690b5d3a`
 
 **Model i effort — kto pracował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high; wpisy 1–26.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high; wpisy 1–27.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`); żaden wpis.
 - Pomocnik 2: sonnet, effort medium (`pomocnik-medium`); żaden wpis.
 - Pomocnik 3: opus, effort high (`pomocnik-high`); wpisy 16, 17, 18.
 - Pomocnik 4: opus, effort high (`pomocnik-high`); wpis 13.
 - Pomocnik 5: opus, effort high (`pomocnik-high`); żaden wpis.
+
+27\. **23:09** (2027-01-01) — Polecenie wykonane w połowie i nieprawdziwa informacja: użytkownik kazał zrobić dwie rzeczy, które mają sens tylko razem, a ja zrobiłem je osobno i nie zleciłem ich połączenia, dopóki sam o to nie zapytał. Potem podałem mu nieaktualny stan tej pracy, bo go nie sprawdziłem.
+- Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).
+- Czas użytkownika: 24 min 1 s (22:45:32–23:09:33), od pytania użytkownika do wpisu; w tym czasie trwały też inne prace.
+- Tokeny: 21 odpowiedzi sesji prowadzącej, razem z inną pracą w tym czasie — nowe 295 244 (z wyjściem 20 427), odczyt z pamięci podręcznej 5 699 712.
 
 26\. **23:00** (2027-01-01) — Zła kolejność i zła rada: kazałem użytkownikowi uruchomić długie obliczenia, choć nie było jeszcze przygotowane to, bez czego ich wynik jest mu nieprzydatny, i nie uprzedziłem go o tym. Gdy sam to zauważył, radziłem jeszcze te obliczenia dokończyć. Użytkownik uważa to za celowe spowalnianie pracy.
 - Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).
