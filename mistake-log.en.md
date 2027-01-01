@@ -69,12 +69,17 @@ data, names of machines, services, files, projects or plans. One writes generall
 ## 2026-12-31 — session `c50d2db6-9ac5-4f3f-a332-660a690b5d3a`
 
 **Model and effort — who worked (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high; entries 1–24.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high; entries 1–25.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`); no entry.
 - Helper 2: sonnet, effort medium (`pomocnik-medium`); no entry.
 - Helper 3: opus, effort high (`pomocnik-high`); entries 16, 17, 18.
 - Helper 4: opus, effort high (`pomocnik-high`); entry 13.
 - Helper 5: opus, effort high (`pomocnik-high`); no entry.
+
+25\. **22:23** (2027-01-01) — A bug in the delivered program: a function I had told the user to run did not work, because some of the files it needs were never sent to the second computer; the tests missed it because they only checked the first computer. I had also left out a step without which two other functions were blocked.
+- Model and effort: Claude Opus 5.6, effort high (lead session); helpers also wrote the code.
+- User's time: 2 min 27 s (22:21:26–22:23:53), from the report to this entry.
+- Tokens: 10 lead session responses — new 46,440 (including output 11,397), cache read 3,493,408.
 
 24\. **21:37** (2027-01-01) — Not listening, false information and holding up work: the user described right away how something used to work, and I contradicted them, falsely wrote that there were no records from those days, spent too long checking, and asked several times for approval of a fix instead of making it.
 - Model and effort: Claude Opus 5.6, effort high (lead session).
