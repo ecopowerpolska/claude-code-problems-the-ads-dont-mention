@@ -71,12 +71,17 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-31 — sesja `c50d2db6-9ac5-4f3f-a332-660a690b5d3a` (program giełdowy: raport o nauce modeli i lista braków)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high — raport, zadania, dane do pobrania, naprawa okna, zapis i analiza douczania modeli, moduł nauki modeli, zlecenia dla pomocników; wpisy 1–17.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high — raport, zadania, dane do pobrania, naprawa okna, zapis i analiza douczania modeli, moduł nauki modeli, zlecenia dla pomocników; wpisy 1–18.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Przegląd bibliotek na GitHubie”; żaden wpis.
 - Pomocnik 2: sonnet, effort medium (`pomocnik-medium`) — „GitHub: gotowe douczanie naszych modeli”; żaden wpis.
-- Pomocnik 3: opus, effort high (`pomocnik-high`) — karta nauki: dziewięć sposobów na próbę i wybór danych, powołany w innej sesji, tu wznowiony; wpisy 16 i 17.
+- Pomocnik 3: opus, effort high (`pomocnik-high`) — karta nauki: dziewięć sposobów na próbę i wybór danych, powołany w innej sesji, tu wznowiony; wpisy 16, 17 i 18.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Własna nauka TimesFM 3.0”; wpis 13.
 - Pomocnik 5: opus, effort high (`pomocnik-high`) — „Własna nauka Moirai 2.0 small”; żaden wpis.
+
+18\. **01:06** (2027-01-01) — Niesłuchanie i nieprawdziwa informacja: użytkownik kilka razy mówił, że modele mają uczyć się na wszystkich pobranych danych, a ja oddałem naukę, w której dane rynku bierze tylko jeden z 17 modeli, a pobranych notowań ziem rzadkich nie bierze żaden, choć na ekranie stało „wszystko, co pobrane”.
+- Model i effort: Claude Opus 5.6, effort high (sesja prowadząca i pomocnik 3).
+- Czas użytkownika: 16 min 19 s (00:49:54–01:06:13), od wydania wersji do wpisu; naprawa w toku.
+- Tokeny: 8 odpowiedzi sesji prowadzącej, razem z odpowiedziami na pytania o naukę — nowe 19 734 (z wyjściem 8 114), odczyt z pamięci podręcznej 3 213 927.
 
 17\. **23:48** — Niewykonane polecenie i błąd w wyglądzie: użytkownik prosił o cały moduł nauki modeli, a ja wstawiłem go do programu jako kartę na samym dole części „Modele”, w wąskiej kolumnie po lewej z pustą prawą stroną okna, i nie obejrzałem przed oddaniem, jak wygląda.
 - Model i effort: Claude Opus 5.6, effort high (sesja prowadząca i pomocnik 3).
