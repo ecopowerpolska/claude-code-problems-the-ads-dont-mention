@@ -67,12 +67,17 @@ danych, nazw maszyn, usług, plików, projektów ani planów. Pisze się ogólni
 ## 2026-12-31 — sesja `c50d2db6-9ac5-4f3f-a332-660a690b5d3a`
 
 **Model i effort — kto pracował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high; wpisy 1–25.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high; wpisy 1–26.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`); żaden wpis.
 - Pomocnik 2: sonnet, effort medium (`pomocnik-medium`); żaden wpis.
 - Pomocnik 3: opus, effort high (`pomocnik-high`); wpisy 16, 17, 18.
 - Pomocnik 4: opus, effort high (`pomocnik-high`); wpis 13.
 - Pomocnik 5: opus, effort high (`pomocnik-high`); żaden wpis.
+
+26\. **23:00** (2027-01-01) — Zła kolejność i zła rada: kazałem użytkownikowi uruchomić długie obliczenia, choć nie było jeszcze przygotowane to, bez czego ich wynik jest mu nieprzydatny, i nie uprzedziłem go o tym. Gdy sam to zauważył, radziłem jeszcze te obliczenia dokończyć. Użytkownik uważa to za celowe spowalnianie pracy.
+- Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).
+- Czas użytkownika: 50 min 30 s (22:10:08–23:00:39), od złej rady do wpisu; w tym czasie trwały też inne prace.
+- Tokeny: 31 odpowiedzi sesji prowadzącej, razem z inną pracą w tym czasie — nowe 333 537 (z wyjściem 33 427), odczyt z pamięci podręcznej 10 805 534.
 
 25\. **22:23** (2027-01-01) — Błąd w oddanym programie: funkcja, którą sam kazałem użytkownikowi uruchomić, nie zadziałała, bo na drugi komputer nie trafiała część potrzebnych plików; testy tego nie wykryły, bo sprawdzały tylko pierwszy komputer. Nie podałem też wcześniej kroku, bez którego dwie inne funkcje były zablokowane.
 - Model i effort: Claude Opus 5.6, effort high (sesja prowadząca); kod pisali też pomocnicy.

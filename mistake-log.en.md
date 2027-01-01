@@ -69,12 +69,17 @@ data, names of machines, services, files, projects or plans. One writes generall
 ## 2026-12-31 — session `c50d2db6-9ac5-4f3f-a332-660a690b5d3a`
 
 **Model and effort — who worked (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high; entries 1–25.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high; entries 1–26.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`); no entry.
 - Helper 2: sonnet, effort medium (`pomocnik-medium`); no entry.
 - Helper 3: opus, effort high (`pomocnik-high`); entries 16, 17, 18.
 - Helper 4: opus, effort high (`pomocnik-high`); entry 13.
 - Helper 5: opus, effort high (`pomocnik-high`); no entry.
+
+26\. **23:00** (2027-01-01) — Wrong order and wrong advice: I told the user to start long computations although the thing without which their result is useless to them was not ready yet, and I did not warn them. When they noticed it themselves, I still advised letting the computations finish. The user considers this deliberate slowing down of the work.
+- Model and effort: Claude Opus 5.6, effort high (lead session).
+- User's time: 50 min 30 s (22:10:08–23:00:39), from the wrong advice to this entry; other work was also going on.
+- Tokens: 31 lead session responses, including other work in that time — new 333,537 (including output 33,427), cache read 10,805,534.
 
 25\. **22:23** (2027-01-01) — A bug in the delivered program: a function I had told the user to run did not work, because some of the files it needs were never sent to the second computer; the tests missed it because they only checked the first computer. I had also left out a step without which two other functions were blocked.
 - Model and effort: Claude Opus 5.6, effort high (lead session); helpers also wrote the code.
