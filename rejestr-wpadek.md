@@ -71,12 +71,17 @@ użytkownika. Przed wypchnięciem czyta się to, co wychodzi.
 ## 2026-12-31 — sesja `c50d2db6-9ac5-4f3f-a332-660a690b5d3a` (program giełdowy: raport o nauce modeli i lista braków)
 
 **Model i effort — kto czym się zajmował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high — raport, zadania, dane do pobrania, naprawa okna, zapis i analiza douczania modeli, moduł nauki modeli, zlecenia dla pomocników; wpisy 1–19.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high — raport, zadania, dane do pobrania, naprawa okna, zapis i analiza douczania modeli, moduł nauki modeli, zlecenia dla pomocników; wpisy 1–20.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`) — „Przegląd bibliotek na GitHubie”; żaden wpis.
 - Pomocnik 2: sonnet, effort medium (`pomocnik-medium`) — „GitHub: gotowe douczanie naszych modeli”; żaden wpis.
 - Pomocnik 3: opus, effort high (`pomocnik-high`) — karta nauki: dziewięć sposobów na próbę i wybór danych, powołany w innej sesji, tu wznowiony; wpisy 16, 17 i 18.
 - Pomocnik 4: opus, effort high (`pomocnik-high`) — „Własna nauka TimesFM 3.0”; wpis 13.
 - Pomocnik 5: opus, effort high (`pomocnik-high`) — „Własna nauka Moirai 2.0 small”; żaden wpis.
+
+20\. **15:20** (2027-01-01) — Nieprawdziwa informacja i niewykonane polecenie: 31 grudnia podałem, że okno programu giełdowego nie zacina się już przy pobieraniu, a nie sprawdziłem wszystkich zakładek; dziś „Nauka modeli” zatrzymała okno w czasie pobierania (w próbie na kopii bazy 10,5 s), a zakładka Trafność staje na 15 s przy każdym wejściu.
+- Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).
+- Czas użytkownika: 8 min 12 s (15:11:51–15:20:03), od ponownego zgłoszenia do wpisu; poprawka jeszcze trwa.
+- Tokeny: 13 odpowiedzi sesji prowadzącej — nowe 107 420 (z wyjściem 19 358), odczyt z pamięci podręcznej 3 552 520.
 
 19\. **01:51** (2027-01-01) — Nieprawdziwa informacja: użytkownik kazał objąć zmianą każdy model, który umie uczyć się na dodatkowych danych, a ja napisałem, że modelu Kronos „nie da się”, choć nie sprawdziłem tego w jego kodzie; da się, a błąd wskazał pomocnik.
 - Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).
