@@ -69,12 +69,17 @@ data, names of machines, services, files, projects or plans. One writes generall
 ## 2026-12-31 — session `c50d2db6-9ac5-4f3f-a332-660a690b5d3a`
 
 **Model and effort — who worked (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high; entries 1–29.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high; entries 1–29, 31.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`); no entry.
 - Helper 2: sonnet, effort medium (`pomocnik-medium`); no entry.
 - Helper 3: opus, effort high (`pomocnik-high`); entries 16, 17, 18.
 - Helper 4: opus, effort high (`pomocnik-high`); entries 13, 30.
-- Helper 5: opus, effort high (`pomocnik-high`); no entry.
+- Helper 5: opus, effort high (`pomocnik-high`); entry 31.
+
+31\. **11:17** (2027-01-02) — I handed the user, as finished, a function that failed with an error on the first click, also on the user's own data. The tests did not show it, because they used data that does not occur in real use, and I had not run this path on a copy of the user's data.
+- Model and effort: Claude Opus 5.6, effort high (lead session; the faulty fragment was written by helper 5, effort high).
+- User's time: 4 min 14 s (11:13:32–11:17:46), from the error on the user's screen to this entry; other work was also going on.
+- Tokens: 7 lead session responses, including other work in that time — new 54,244 (including output 10,527), cache read 1,882,229.
 
 30\. **01:55** (2027-01-02) — Acting against a ban and a dangerous mistake in a command: a helper searched the user's whole disk although this was forbidden, and earlier it had prepared a command that would have closed the user's entire working session on the computer. A safeguard stopped it, not the helper.
 - Model and effort: Claude Opus 5.6, effort high (helper 4).
