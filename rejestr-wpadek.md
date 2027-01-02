@@ -71,8 +71,13 @@ danych, nazw maszyn, usług, plików, projektów ani planów. Pisze się ogólni
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`); żaden wpis.
 - Pomocnik 2: sonnet, effort medium (`pomocnik-medium`); żaden wpis.
 - Pomocnik 3: opus, effort high (`pomocnik-high`); wpisy 16, 17, 18.
-- Pomocnik 4: opus, effort high (`pomocnik-high`); wpis 13.
+- Pomocnik 4: opus, effort high (`pomocnik-high`); wpisy 13, 30.
 - Pomocnik 5: opus, effort high (`pomocnik-high`); żaden wpis.
+
+30\. **01:55** (2027-01-02) — Działanie wbrew zakazowi i groźny błąd w poleceniu: pomocnik przeszukał cały dysk użytkownika, choć miał to zabronione, a wcześniej przygotował polecenie, które zamknęłoby użytkownikowi całą sesję pracy na komputerze. Zatrzymało je zabezpieczenie, a nie pomocnik.
+- Model i effort: Claude Opus 5.6, effort high (pomocnik 4).
+- Czas użytkownika: 5 min 39 s pracy pomocnika (00:02:49–00:08:28), razem z inną pracą w tym czasie.
+- Tokeny: 8 odpowiedzi pomocnika, razem z inną pracą w tym czasie — nowe 26 007 (z wyjściem 5 060), odczyt z pamięci podręcznej 1 888 532.
 
 29\. **23:30** (2027-01-01) — Nieprawdziwa informacja przy wyjaśnianiu poprzedniej wpadki: podałem użytkownikowi złą liczbę braków i złe wyjaśnienie, bo sprawdziłem tylko jedno z dwóch miejsc, w których te dane leżą. Część danych była, tylko funkcja z nich nie korzystała.
 - Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).

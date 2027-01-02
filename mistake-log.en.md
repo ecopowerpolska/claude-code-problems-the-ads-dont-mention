@@ -73,8 +73,13 @@ data, names of machines, services, files, projects or plans. One writes generall
 - Helper 1: sonnet, effort medium (`pomocnik-medium`); no entry.
 - Helper 2: sonnet, effort medium (`pomocnik-medium`); no entry.
 - Helper 3: opus, effort high (`pomocnik-high`); entries 16, 17, 18.
-- Helper 4: opus, effort high (`pomocnik-high`); entry 13.
+- Helper 4: opus, effort high (`pomocnik-high`); entries 13, 30.
 - Helper 5: opus, effort high (`pomocnik-high`); no entry.
+
+30\. **01:55** (2027-01-02) — Acting against a ban and a dangerous mistake in a command: a helper searched the user's whole disk although this was forbidden, and earlier it had prepared a command that would have closed the user's entire working session on the computer. A safeguard stopped it, not the helper.
+- Model and effort: Claude Opus 5.6, effort high (helper 4).
+- User's time: 5 min 39 s of the helper's work (00:02:49–00:08:28), including other work in that time.
+- Tokens: 8 helper responses, including other work in that time — new 26,007 (including output 5,060), cache read 1,888,532.
 
 29\. **23:30** (2027-01-01) — False information while explaining the previous mistake: I gave the user a wrong number of gaps and a wrong explanation, because I had checked only one of the two places where the data is kept. Part of the data was there, the function just did not use it.
 - Model and effort: Claude Opus 5.6, effort high (lead session).
