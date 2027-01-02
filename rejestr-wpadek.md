@@ -67,12 +67,17 @@ danych, nazw maszyn, usług, plików, projektów ani planów. Pisze się ogólni
 ## 2026-12-31 — sesja `c50d2db6-9ac5-4f3f-a332-660a690b5d3a`
 
 **Model i effort — kto pracował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high; wpisy 1–29, 31–37.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high; wpisy 1–29, 31–38.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`); żaden wpis.
 - Pomocnik 2: sonnet, effort medium (`pomocnik-medium`); żaden wpis.
 - Pomocnik 3: opus, effort high (`pomocnik-high`); wpisy 16, 17, 18.
 - Pomocnik 4: opus, effort high (`pomocnik-high`); wpisy 13, 30.
 - Pomocnik 5: opus, effort high (`pomocnik-high`); wpis 31.
+
+38\. **15:43** (2027-01-02) — Działanie bez polecenia: przerwałem rozpoczęte, długie testy, choć użytkownik o to nie prosił. Jego uwagę o kolejności pracy potraktowałem jak polecenie zatrzymania i nie zapytałem. Praca przerwanych testów przepadła i trzeba było puścić je od początku.
+- Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).
+- Czas użytkownika: 0 min 47 s (15:41:55–15:42:43), od polecenia przerwania do ponownego startu; do tego dochodzi powtórzenie przerwanych testów.
+- Tokeny: 3 odpowiedzi sesji prowadzącej — nowe 7 944 (z wyjściem 4 131), odczyt z pamięci podręcznej 1 045 993.
 
 37\. **14:46** (2027-01-02) — Niewykonane polecenie i przemilczenie: użytkownik wielokrotnie prosił o konkretną funkcję. Napisałem kod, który robi tylko jej łatwiejszą część, i nie powiedziałem wprost, że najważniejszej brakuje. Dowiedział się o tym przypadkiem, z opisu przygotowanego dla kogoś innego.
 - Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).
