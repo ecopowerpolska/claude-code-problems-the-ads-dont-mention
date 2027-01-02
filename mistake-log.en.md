@@ -69,12 +69,22 @@ data, names of machines, services, files, projects or plans. One writes generall
 ## 2026-12-31 — session `c50d2db6-9ac5-4f3f-a332-660a690b5d3a`
 
 **Model and effort — who worked (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high; entries 1–29, 31–33.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high; entries 1–29, 31–35.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`); no entry.
 - Helper 2: sonnet, effort medium (`pomocnik-medium`); no entry.
 - Helper 3: opus, effort high (`pomocnik-high`); entries 16, 17, 18.
 - Helper 4: opus, effort high (`pomocnik-high`); entries 13, 30.
 - Helper 5: opus, effort high (`pomocnik-high`); entry 31.
+
+35\. **13:11** (2027-01-02) — False information: when the user asked why it was taking so long, I gave a time off the top of my head and the wrong number of fixes. Then I wrote that the extra tests had finished, although they had been stopped, and said something different in the next message. The user had to ask which was true.
+- Model and effort: Claude Opus 5.6, effort high (lead session).
+- User's time: 2 min 38 s (13:04:28–13:07:06); other work was also going on.
+- Tokens: 11 lead session responses, including other work in that time — new 24,870 (including output 7,632), cache read 4,449,574.
+
+34\. **13:11** (2027-01-02) — Ignored instruction and wasted resources: for the second time the same day, the same heavy test suite started alongside one that was already running, although the user had long ago ruled that tests must not overlap and I had assured the user of it. The cause was the same as in entry 32: an empty list in the command. After entry 32 I did not warn the helpers and put no lock in place; I added one only after this repeat.
+- Model and effort: Claude Opus 5.6, effort high (lead session; the faulty command was written by a helper, opus, effort high).
+- User's time: 5 min 46 s (13:00:00–13:05:46); other work was also going on.
+- Tokens: 8 lead session responses, including other work in that time — new 20,443 (including output 6,720), cache read 3,179,818; helper 5 responses — new 11,591 (including output 3,209), cache read 1,303,843.
 
 33\. **12:31** (2027-01-02) — Contradictory instructions and a misunderstood request: first I told the user not to interrupt anything, then to restart the program. When the user asked for the steps to check it, I described something else. The user had to ask two more times.
 - Model and effort: Claude Opus 5.6, effort high (lead session).
