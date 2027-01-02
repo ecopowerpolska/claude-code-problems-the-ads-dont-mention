@@ -67,12 +67,22 @@ danych, nazw maszyn, usług, plików, projektów ani planów. Pisze się ogólni
 ## 2026-12-31 — sesja `c50d2db6-9ac5-4f3f-a332-660a690b5d3a`
 
 **Model i effort — kto pracował (z zapisu sesji):**
-- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high; wpisy 1–29, 31.
+- Sesja prowadząca: Claude Opus 5.6 (`claude-opus-5-6`), effort high; wpisy 1–29, 31–33.
 - Pomocnik 1: sonnet, effort medium (`pomocnik-medium`); żaden wpis.
 - Pomocnik 2: sonnet, effort medium (`pomocnik-medium`); żaden wpis.
 - Pomocnik 3: opus, effort high (`pomocnik-high`); wpisy 16, 17, 18.
 - Pomocnik 4: opus, effort high (`pomocnik-high`); wpisy 13, 30.
 - Pomocnik 5: opus, effort high (`pomocnik-high`); wpis 31.
+
+33\. **12:31** (2027-01-02) — Sprzeczne polecenia i źle zrozumiana prośba: najpierw kazałem użytkownikowi niczego nie przerywać, a potem uruchomić program od nowa. Gdy poprosił o kroki do sprawdzenia, opisałem mu coś innego. Musiał upomnieć się jeszcze dwa razy.
+- Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).
+- Czas użytkownika: 7 min 49 s (11:18:20–11:26:09); w tym czasie trwały też inne prace.
+- Tokeny: 16 odpowiedzi sesji prowadzącej, razem z inną pracą w tym czasie — nowe 46 015 (z wyjściem 11 421), odczyt z pamięci podręcznej 5 008 973.
+
+32\. **12:31** (2027-01-02) — Zmarnowane zasoby: przez błąd w moim poleceniu ruszyło osiem kopii tego samego, ciężkiego zestawu testów naraz. Przeciążyły komputer, na którym użytkownik w tym czasie pracował. Nie sprawdziłem spisu testów przed uruchomieniem i zauważyłem to dopiero po kilku minutach.
+- Model i effort: Claude Opus 5.6, effort high (sesja prowadząca).
+- Czas użytkownika: 7 min 42 s (11:17:28–11:25:10); w tym czasie trwały też inne prace.
+- Tokeny: 16 odpowiedzi sesji prowadzącej, razem z inną pracą w tym czasie — nowe 47 548 (z wyjściem 13 133), odczyt z pamięci podręcznej 4 873 591.
 
 31\. **11:17** (2027-01-02) — Oddałem użytkownikowi jako gotową funkcję, która kończyła się błędem przy pierwszym kliknięciu, także na jego własnych danych. Testy tego nie pokazały, bo były zrobione na danych, jakich w prawdziwym użyciu nie ma, a ja nie uruchomiłem tej drogi na kopii jego danych.
 - Model i effort: Claude Opus 5.6, effort high (sesja prowadząca; błędny fragment napisał pomocnik 5, effort high).

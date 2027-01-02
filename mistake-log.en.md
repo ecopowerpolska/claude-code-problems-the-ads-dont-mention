@@ -69,12 +69,22 @@ data, names of machines, services, files, projects or plans. One writes generall
 ## 2026-12-31 — session `c50d2db6-9ac5-4f3f-a332-660a690b5d3a`
 
 **Model and effort — who worked (from the session record):**
-- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high; entries 1–29, 31.
+- Lead session: Claude Opus 5.6 (`claude-opus-5-6`), effort high; entries 1–29, 31–33.
 - Helper 1: sonnet, effort medium (`pomocnik-medium`); no entry.
 - Helper 2: sonnet, effort medium (`pomocnik-medium`); no entry.
 - Helper 3: opus, effort high (`pomocnik-high`); entries 16, 17, 18.
 - Helper 4: opus, effort high (`pomocnik-high`); entries 13, 30.
 - Helper 5: opus, effort high (`pomocnik-high`); entry 31.
+
+33\. **12:31** (2027-01-02) — Contradictory instructions and a misunderstood request: first I told the user not to interrupt anything, then to restart the program. When the user asked for the steps to check it, I described something else. The user had to ask two more times.
+- Model and effort: Claude Opus 5.6, effort high (lead session).
+- User's time: 7 min 49 s (11:18:20–11:26:09); other work was also going on.
+- Tokens: 16 lead session responses, including other work in that time — new 46,015 (including output 11,421), cache read 5,008,973.
+
+32\. **12:31** (2027-01-02) — Wasted resources: because of an error in my command, eight copies of the same heavy test suite started at once. They overloaded the computer the user was working on at the time. I had not checked the list of tests before starting, and noticed only after several minutes.
+- Model and effort: Claude Opus 5.6, effort high (lead session).
+- User's time: 7 min 42 s (11:17:28–11:25:10); other work was also going on.
+- Tokens: 16 lead session responses, including other work in that time — new 47,548 (including output 13,133), cache read 4,873,591.
 
 31\. **11:17** (2027-01-02) — I handed the user, as finished, a function that failed with an error on the first click, also on the user's own data. The tests did not show it, because they used data that does not occur in real use, and I had not run this path on a copy of the user's data.
 - Model and effort: Claude Opus 5.6, effort high (lead session; the faulty fragment was written by helper 5, effort high).
